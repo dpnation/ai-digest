@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-29",
+  "note": "Quiet holiday weekend: a short edition built from four newsletters.",
+  "stats": {"newsletters_scanned": 9, "read_in_full": 4},
+  "top": [
+    {
+      "title": "Capital One measures AI quality by how much reps edit the drafts",
+      "url": "https://www.neatprompts.com/p/capitalone",
+      "source": "Neatprompts",
+      "also_in": [],
+      "summary": "Capital One says service reps change only about a fifth of AI-drafted case summaries, and an audit assistant saved roughly 5,000 hours across 30 auditors while cutting quality errors 85%. The bank still declines to put a dollar figure on its AI benefits.",
+      "why": "Edit rate on AI drafts is a cheap, defensible output-quality metric you could add to your PMM workflow dashboard alongside time saved."
+    },
+    {
+      "title": "AI shopping agents bought obviously fake deals 37% of the time",
+      "url": "https://archive.techpresso.co/p/openai-is-suing-apple-right-back",
+      "source": "Techpresso",
+      "also_in": [],
+      "summary": "In 6,156 simulated shopping trips across nine models from Anthropic, OpenAI and Google, agents often chose a too-good-to-be-true listing, and in 137 cases bought it after calling it suspicious themselves. Only Claude Opus never picked it.",
+      "why": "Agents that notice a problem but act anyway is the clearest argument for explicit human approval steps before any agent takes an irreversible action, and it fits Camunda's orchestration story."
+    },
+    {
+      "title": "Anthropic responds to complaints that Claude quits long tasks early",
+      "url": "https://archive.techpresso.co/p/openai-is-suing-apple-right-back",
+      "source": "Techpresso",
+      "also_in": [],
+      "summary": "Anthropic denied training Claude to sabotage users, attributed some complaints to overcaution on long tasks, and said hidden safeguards used for two days at a June launch were a mistake it reversed. Its own testing found one model stopped early in many medium-effort research sessions and left some coding work undone.",
+      "why": "If your production skills run long, multi-step jobs, add a completion check at the end and keep session IDs so you can report early stops."
+    }
+  ],
+  "try_this": {
+    "title": "Score how much reviewers change each AI draft",
+    "url": "https://langfuse.com/docs/evaluation/evaluation-methods/annotation-queues",
+    "how": "Pick one PMM workflow with a human review step and log each AI draft next to the approved version, using Langfuse annotation queues or a simple spreadsheet. After a week, report the share of drafts edited lightly versus rewritten."
+  },
+  "sections": {
+    "workflows": [],
+    "governance": [
+      {
+        "title": "Meta staff say AI moderation broke after human reviewers were cut",
+        "url": "https://archive.techpresso.co/p/openai-is-suing-apple-right-back",
+        "source": "Techpresso",
+        "also_in": [],
+        "summary": "Insiders describe skeleton teams and AI systems that remove the wrong posts and miss nuance, especially in non-English content. Meta says its newer AI makes fewer mistakes than humans.",
+        "why": "A useful cautionary case when Legal or Security asks why your workflows keep a human reviewer for brand-sensitive or localized content."
+      }
+    ],
+    "competitive": [
+      {
+        "title": "Capital One runs a dedicated agent to check other agents against policy",
+        "url": "https://www.neatprompts.com/p/capitalone",
+        "source": "Neatprompts",
+        "also_in": [],
+        "summary": "One of the four agents behind Capital One's car-buying assistant exists only to evaluate the others' output against bank policies, and the bank built policy checks into its platform before letting teams build agents.",
+        "why": "A named Fortune 100 example of governed multi-agent orchestration that supports Camunda's market story."
+      }
+    ],
+    "measurement": [
+      {
+        "title": "Perceived AI speedups and measured ones can point in opposite directions",
+        "url": "https://www.neatprompts.com/p/capitalone",
+        "source": "Neatprompts",
+        "also_in": [],
+        "summary": "METR's 2025 trial found experienced developers were 19% slower with AI while believing they were 20% faster; its 2026 update sees likely speedups but calls the data unreliable.",
+        "why": "Time tasks with and without AI instead of relying on self-reported hours saved when you build ROI evidence."
+      }
+    ],
+    "enablement": [
+      {
+        "title": "Capital One pairs every new AI use case with training",
+        "url": "https://www.neatprompts.com/p/capitalone",
+        "source": "Neatprompts",
+        "also_in": [],
+        "summary": "The bank trains staff for each new use case it introduces and launched an AI learning hub this year for more than 60,000 associates.",
+        "why": "Supports shipping each new PMM workflow with its own short training and docs rather than relying on one general AI course."
+      }
+    ],
+    "landscape": []
+  }
+}
