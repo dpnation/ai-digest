@@ -1,0 +1,145 @@
+{
+  "date": "2026-11-30",
+  "note": "",
+  "stats": {"newsletters_scanned": 30, "read_in_full": 8},
+  "top": [
+    {
+      "title": "Workers say AI saves them 11 hours a week; only 13% see it at company level",
+      "url": "https://www.thedeepview.com/articles/ai-s-workplace-success-requires-a-cultural-reset",
+      "source": "The Deep View",
+      "also_in": ["AI For Work"],
+      "summary": "Glean's Work AI Index finds about 75% of knowledge workers report personal productivity gains, but only 13% say their organization benefits. Glean's research lead blames 'coordination neglect' and says teams that track quality against existing business KPIs, not new AI metrics, report better results.",
+      "why": "Supports reporting PMM workflow impact on KPIs the business already tracks (launch cycle time, sales usage, content accuracy) rather than hours saved alone."
+    },
+    {
+      "title": "A $20 support-ticket agent surfaced $1M in expansion deals at HappyFox",
+      "url": "https://www.saastr.com/how-happyfox-closed-1m-in-expansion-on-a-20-ai-agent-spend-with-ceo-shalin-jain/",
+      "source": "The AI Report",
+      "also_in": [],
+      "summary": "HappyFox had thousands of customers mentioning buying intent in support tickets that nobody acted on. A cheap agent now flags those signals when a ticket closes and routes them to sales.",
+      "why": "The same pattern works for competitive intelligence: scan closed tickets or call notes for competitor mentions and route them into the CI signal workflow."
+    },
+    {
+      "title": "The Rundown's growth team has Claude cut, caption and fact-check video ads",
+      "url": "https://therundownai.beehiiv.com/p/encryption-may-be-ai-next-math-target",
+      "source": "The Rundown AI",
+      "also_in": [],
+      "summary": "Claude transcribes creator footage, picks the best take, adds captions and on-brand graphics from a written design guide, and checks every caption against the transcript. A human reviews each cut in a small internal app and leaves notes on the timeline.",
+      "why": "A concrete marketing workflow with a written brand guide as input, an automatic accuracy check, and a human approval step: the same shape you'd use for PMM asset production."
+    }
+  ],
+  "try_this": {
+    "title": "Make the model quote its evidence before it answers",
+    "url": "https://www.anthropic.com/news/prompting-long-context",
+    "how": "On an analyst report or long call transcript, ask Claude to first quote the relevant passages with their locations, then answer only from those quotes and say when evidence is missing. Use it in one CI or research workflow this week and spot-check the quotes against the source."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "Google reportedly will require AI agents to use MCP servers to reach Workspace apps",
+        "url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps",
+        "source": "The Deep View",
+        "also_in": [],
+        "summary": "Google is changing how agents get into Gmail and other Workspace apps, routing them through MCP servers, and some developers are pushing back.",
+        "why": "Check whether any PMM workflows that read Gmail, Drive or Docs through other connectors will need to move to Google's MCP route."
+      },
+      {
+        "title": "Wrapping every API endpoint as an MCP tool wastes tokens",
+        "url": "https://www.nijho.lt/post/designing-functions-for-ai/",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "The author argues that tools for AI should be designed around the tasks a model performs, not mirrored one-to-one from a REST API.",
+        "why": "Useful guidance if you build or request custom MCP connectors for marketing systems: fewer, task-shaped tools are cheaper and more reliable."
+      },
+      {
+        "title": "Code-drawn illustrations beat image models for diagrams",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "Simon Willison shows frontier models producing explanatory diagrams, posters and UI visuals as editable code (SVG, HTML) that can be tweaked precisely.",
+        "why": "A practical route for architecture and process diagrams in technical PMM content, where image models tend to garble labels."
+      },
+      {
+        "title": "Claude artifacts can now be installed as desktop apps",
+        "url": "",
+        "source": "The Deep View",
+        "also_in": [],
+        "summary": "Anthropic now lets users install Claude artifacts as standalone apps on Mac and Windows.",
+        "why": "An easier way to hand a small internal tool, such as an intake form or message checker, to marketing colleagues."
+      }
+    ],
+    "governance": [
+      {
+        "title": "Japan drafts binding AI safety rules with incident reporting and penalties",
+        "url": "https://theparameter.ai/a/japan-ai-law-amendment-penalties/",
+        "source": "The AI Report",
+        "also_in": [],
+        "summary": "Japan's draft amendment would require major AI providers to report incidents and face penalties for violations.",
+        "why": "Another jurisdiction moving from voluntary to binding rules, worth noting for Legal as vendor obligations tighten."
+      },
+      {
+        "title": "Claude Ship starts agent approvals in observe mode",
+        "url": "https://app.therundown.ai/guides/claude-ship-review-fix-approve",
+        "source": "The Rundown AI",
+        "also_in": [],
+        "summary": "Anthropic's PR review and approval agent is set up with an approvals policy that first runs in observe mode, a manual trigger and a spend cap, and is widened only when its calls match human reviewers.",
+        "why": "A good rollout pattern for any agent that approves or publishes: shadow mode first, compare with human decisions, then grant autonomy."
+      }
+    ],
+    "competitive": [
+      {
+        "title": "Microsoft rolls OpenAI's newest model into Copilot Studio and Cowork",
+        "url": "https://x.com/MSFTCopilot/status/2125318629600231489",
+        "source": "The Deep View",
+        "also_in": [],
+        "summary": "GPT-6.2 Sol is rolling out across Copilot Chat, Copilot Cowork, Copilot Studio and the Office apps.",
+        "why": "Copilot Studio is a common agent builder in Camunda accounts; model upgrades there sharpen the 'build agents where you already work' pitch you need to counter with orchestration and governance."
+      },
+      {
+        "title": "Persistent cloud agents and agent identity defined 2026, Deep View says",
+        "url": "https://www.thedeepview.com/articles/the-4-ai-trends-of-2026-that-matter-for-2027",
+        "source": "The Deep View",
+        "also_in": [],
+        "summary": "Recorded at Microsoft Ignite, the episode names four trends: efficiency over token use, a shift from local to persistent cloud agents, rising security stakes as agents get business context, and shaky AI economics.",
+        "why": "Long-running agents that need identity, access control and auditability fit Camunda's agentic orchestration story."
+      },
+      {
+        "title": "Linq raises $90M for agent messaging infrastructure",
+        "url": "https://aistartupsnews.com/news/a16z-leads-linq-s-90m-series-b-valuing-ai-agent-infrastructure-at-1b/",
+        "source": "The AI Report",
+        "also_in": [],
+        "summary": "Andreessen Horowitz led a Series B that values Linq at $1B for infrastructure that lets AI agents message people and systems.",
+        "why": "Another well-funded entrant in the agent infrastructure layer to add to your watch list."
+      }
+    ],
+    "measurement": [],
+    "enablement": [
+      {
+        "title": "People who delegate to humans adopt agents faster",
+        "url": "https://www.thedeepview.com/articles/ai-s-workplace-success-requires-a-cultural-reset",
+        "source": "The Deep View",
+        "also_in": ["AI For Work"],
+        "summary": "Glean's Rebecca Hinds says the ability to delegate work to people predicts agent adoption, and treating AI as a teammate rather than a search box helps. She warns that putting agents on the org chart leads people to deflect blame.",
+        "why": "Frame enablement around delegation (briefing, reviewing, giving feedback) and keep a named human owner on every workflow."
+      }
+    ],
+    "landscape": [
+      {
+        "title": "OpenAI countersues Apple over suppliers and trade secrets",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "source": "The AI Report",
+        "also_in": ["TLDR AI", "The Rundown AI", "The Neuron"],
+        "summary": "OpenAI accuses Apple of pressuring suppliers not to build its devices and of obtaining hardware details through a former employee, in response to Apple's own trade-secret suit.",
+        "why": ""
+      },
+      {
+        "title": "DeepMind says AI helping improve AI drove Gemini's recent gains",
+        "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+        "source": "The Rundown AI",
+        "also_in": ["The Neuron", "The Deep View"],
+        "summary": "DeepMind's Koray Kavukcuoglu told the FT that AI-assisted research contributed to Gemini's capability jump and faster release pace, while saying Google won't fully hand research to AI.",
+        "why": "Faster model release cycles mean more frequent re-testing of production workflows when models change."
+      }
+    ]
+  }
+}
