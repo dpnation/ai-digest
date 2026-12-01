@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily AI Digest — December 1, 2026</title>
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* dpnation brand: Ink #0D0D0D, Canvas #F7F6F3, Mist #EBEBEB, Smoke #7A7A7A, Spark #FF8C69 */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+           background: #F7F6F3; color: #0D0D0D; line-height: 1.6; }
+    a { color: inherit; }
+
+    header { background: #0D0D0D; color: #FFFFFF; padding: 2.25rem 2rem 1.75rem; border-bottom: 3px solid #FF8C69; }
+    .header-inner { max-width: 1100px; margin: 0 auto; }
+    .header-eyebrow { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.72rem; font-weight: 500;
+                       letter-spacing: 0.14em; text-transform: lowercase; color: #FF8C69; margin-bottom: 0.5rem; }
+    header h1 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 2rem; font-weight: 800;
+                 letter-spacing: -0.01em; margin-bottom: 0.3rem; }
+    .header-date { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.8rem; color: #EBEBEB; }
+
+    main { max-width: 1100px; margin: 2.25rem auto; padding: 0 1.5rem; }
+    .slow { font-size: 0.9rem; color: #7A7A7A; margin-bottom: 1.5rem; }
+
+    .topic-section { margin-bottom: 2.75rem; }
+    .topic-heading { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.05rem; font-weight: 700;
+                      border-bottom: 1px solid #EBEBEB; padding-bottom: 0.5rem; margin-bottom: 1.1rem; }
+
+    /* Top stories */
+    .top-list { display: flex; flex-direction: column; gap: 1rem; }
+    .top-card { background: #FFFFFF; border: 1px solid #EBEBEB; border-left: 4px solid #FF8C69; border-radius: 8px;
+                 padding: 1.25rem 1.4rem; display: flex; gap: 1.2rem; }
+    .top-num { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 1.4rem; font-weight: 500;
+                color: #FF8C69; line-height: 1.2; }
+    .top-body { display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+    .top-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+    .top-title a, .card-title a, .try h3 a { text-decoration: none; }
+    .top-title a:hover, .card-title a:hover, .try h3 a:hover { color: #FF8C69; }
+    .what { font-size: 0.92rem; }
+    .why { font-size: 0.88rem; color: #3A3A3A; background: #F7F6F3; border-radius: 6px; padding: 0.55rem 0.75rem; }
+    .why-label, .try-label { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.66rem; letter-spacing: 0.08em;
+                  text-transform: lowercase; color: #FF8C69; display: block; margin-bottom: 0.1rem; }
+
+    /* Try this */
+    .try { background: #0D0D0D; color: #FFFFFF; border-radius: 8px; padding: 1.2rem 1.4rem; margin-bottom: 2.75rem; }
+    .try h3 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.02rem; margin-bottom: 0.3rem; }
+    .try p { font-size: 0.9rem; color: #EBEBEB; }
+
+    /* Cards */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+    .card { background: #FFFFFF; border-radius: 8px; padding: 1.15rem 1.3rem 1rem; border: 1px solid #EBEBEB;
+             display: flex; flex-direction: column; gap: 0.45rem;
+             transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease; }
+    .card:hover { box-shadow: 0 6px 18px rgba(13,13,13,0.08); border-color: #FF8C69; transform: translateY(-1px); }
+    .card-source { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.68rem; font-weight: 500;
+                    letter-spacing: 0.08em; text-transform: lowercase; color: #7A7A7A; }
+    .also { color: #A0A0A0; }
+    .card-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 0.97rem; font-weight: 700; line-height: 1.4; }
+    .card-summary { font-size: 0.85rem; color: #4A4A4A; line-height: 1.55; }
+    .card-why { font-size: 0.82rem; color: #7A7A7A; line-height: 1.5; flex: 1; border-left: 2px solid #FF8C69; padding-left: 0.6rem; }
+    .read-more { font-size: 0.8rem; font-weight: 600; color: #0D0D0D; text-decoration: none;
+                  border-bottom: 2px solid #FF8C69; align-self: flex-start; margin-top: auto; }
+    .read-more:hover { color: #FF8C69; }
+
+    footer { text-align: center; padding: 2rem 1rem; font-family: "JetBrains Mono", ui-monospace, monospace;
+              font-size: 0.75rem; color: #7A7A7A; border-top: 1px solid #EBEBEB; margin-top: 1rem; }
+    footer a { color: #0D0D0D; text-decoration: none; border-bottom: 1px solid #FF8C69; }
+    .archive { margin-top: 0.6rem; }
+
+    @media (max-width: 600px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.5rem; }
+      .top-card { flex-direction: column; gap: 0.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
+      <h1><a href="../index.html" style="text-decoration:none">Daily AI Digest</a></h1>
+      <div class="header-date">Tuesday, December 1, 2026 · 11 stories · 18 newsletters read</div>
+    </div>
+  </header>
+
+  <main>
+    
+      <section class="topic-section">
+        <h2 class="topic-heading">🔝 Top stories</h2>
+        <div class="top-list">
+        <article class="top-card">
+          <div class="top-num">01</div>
+          <div class="top-body">
+            <div class="card-source">The Rundown AI <span class="also">also in TLDR, The AI Report, The Neuron, Bloomberg Technology</span></div>
+            <h3 class="top-title"><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener">Anthropic pushes next model&#x27;s training to January and spells out the AI law it wants</a></h3>
+            <p class="what">Dario Amodei says pretraining of Anthropic&#x27;s next frontier model slips from November to at least January to harden security and alignment, with 100+ staff moving to safety work and a 14-day wait before a new model helps build its successor. He also proposed a frontier AI law with mandatory third-party testing and a 60-90 day wait between generations.</p>
+            <p class="why"><span class="why-label">why it matters</span>Plan Claude-based PMM workflows around the current model lineup for Q1, and expect Legal and IT to cite this when they ask how vendor safety commitments factor into tool approval.</p>
+            <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">02</div>
+          <div class="top-body">
+            <div class="card-source">The Neuron <span class="also">also in TLDR, Bloomberg Technology, The Rundown AI</span></div>
+            <h3 class="top-title"><a href="https://www.aboutamazon.com/news/aws/amazon-connect-new-agentic-ai-capabilities" target="_blank" rel="noopener">AWS puts agents inside office docs and customer service workflows at re:Invent</a></h3>
+            <p class="what">AWS Quick adds Docs, Sheets and Slides apps where agents edit the same files people do (Docs preview in December, Sheets and Slides in January). Amazon Connect&#x27;s new Resolutions feature lets an agent pull records, check policy and issue a refund, handing off to a human only when judgment is needed.</p>
+            <p class="why"><span class="why-label">why it matters</span>Connect Resolutions is the agent-plus-human-escalation pattern at the center of Camunda&#x27;s agentic orchestration story; worth a CI note on how AWS frames handoffs, policy checks and auditability.</p>
+            <a href="https://www.aboutamazon.com/news/aws/amazon-connect-new-agentic-ai-capabilities" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">03</div>
+          <div class="top-body">
+            <div class="card-source">TLDR</div>
+            <h3 class="top-title"><a href="https://www.oneusefulthing.org/p/the-organizational-ai-gap" target="_blank" rel="noopener">Mollick: AI is still single-player, so companies don&#x27;t get an organizational edge</a></h3>
+            <p class="what">Ethan Mollick argues that capability keeps rising while organizations fail to capture it, because AI use is one person to one AI. A company with 10,000 people using powerful AI just has 10,000 private accounts, not shared processes.</p>
+            <p class="why"><span class="why-label">why it matters</span>This is the case for your role: shared, versioned PMM workflows and skills turn individual AI use into team capability, and it&#x27;s a useful framing for enablement pitches and leadership updates.</p>
+            <a href="https://www.oneusefulthing.org/p/the-organizational-ai-gap" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="try">
+        <div class="try-label">🛠️ try this</div>
+        <h3><a href="https://ruben.substack.com/p/quit-claude-chat" target="_blank" rel="noopener">Run a goal-driven competitor tracker in Claude Code</a></h3>
+        <p>In Claude Code, give /goal a finish line such as: a spreadsheet of 15 orchestration and automation vendors with pricing, main product and one recent news item, every row citing the links used, plus a one-page summary. Check five random rows against their sources before trusting it, and compare the time spent against your current manual refresh.</p>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">Ruben Hassid</div>
+            <h3 class="card-title"><a href="https://ruben.substack.com/p/quit-claude-chat" target="_blank" rel="noopener">A non-coder&#x27;s playbook for moving marketing work into Claude Code</a></h3>
+            <p class="card-summary">Ruben Hassid lists 13 Claude Code tips for people who don&#x27;t code, including Projects that now run as one ongoing conversation with per-task threads (beta for Team and Enterprise), /goal for multi-round work with a checker, scheduled local tasks and reusable skills like a handoff doc.</p>
+            <p class="card-why">The handoff-doc and /goal patterns map directly onto documenting and maintaining production PMM workflows, and the list is a ready-made starter guide for teammates.</p>
+            <a href="https://ruben.substack.com/p/quit-claude-chat" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🛡️ AI Guardrails &amp; Governance</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The AI Report</div>
+            <h3 class="card-title"><a href="https://coag.gov/ai/" target="_blank" rel="noopener">Colorado finalizes AI discrimination and chatbot rules, effective January 1</a></h3>
+            <p class="card-summary">Colorado&#x27;s final rules require AI chatbot operators to disclose AI interactions, estimate user age, block explicit content and run suicide-response protocols, starting January 1, 2027.</p>
+            <p class="card-why">If any customer-facing marketing assistant or chatbot reaches Colorado users, the AI-disclosure requirement belongs in your guardrail checklist now.</p>
+            <a href="https://coag.gov/ai/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">The Neuron</div>
+            <h3 class="card-title"><a href="https://www.theneurondaily.com/p/anthropic-and-openai-want-ai-speed-limits" target="_blank" rel="noopener">Three questions to ask before putting work data into an AI tool</a></h3>
+            <p class="card-summary">Using a new &#x27;encrypted&#x27; LLM demo that shares one key across all users as the example, The Neuron argues that &#x27;encrypted&#x27; says little on its own: ask who holds the keys, how long content is kept and whether it trains models. It includes a prompt that answers all three from a privacy policy with quoted evidence.</p>
+            <p class="card-why">A simple, repeatable intake check you could add to your AI tool request form so marketers screen tools before Security has to.</p>
+            <a href="https://www.theneurondaily.com/p/anthropic-and-openai-want-ai-speed-limits" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🎯 Competitive Intel &amp; Orchestration Market</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">Bloomberg Technology</div>
+            <h3 class="card-title"><a href="https://www.bloomberg.com/newsletters/tech-in-depth/latest" target="_blank" rel="noopener">Salesforce returns to buying its way into new markets</a></h3>
+            <p class="card-summary">Salesforce has announced more than 10 acquisitions in each of the past two years, the most in its history, as Marc Benioff leans on deals again to expand the platform.</p>
+            <p class="card-why">Track Salesforce&#x27;s buys for agent, automation and workflow capabilities that could pull it closer to orchestration deals Camunda competes in.</p>
+            <a href="https://www.bloomberg.com/newsletters/tech-in-depth/latest" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">📊 Measuring AI Impact</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR <span class="also">· also in AI For Work</span></div>
+            <h3 class="card-title"><a href="https://benjamincongdon.me/blog/2026/11/30/Revisiting-Tokenmaxxing/" target="_blank" rel="noopener">Measure AI by net benefit, not token volume</a></h3>
+            <p class="card-summary">Benjamin Congdon argues that maximizing token use is the wrong goal for an AI strategy, but that chasing positive marginal ROI ends up looking similar because so much low-hanging automation is still unclaimed.</p>
+            <p class="card-why">Supports reporting outcome metrics (time saved, output quality) rather than usage counts on your AI adoption dashboard.</p>
+            <a href="https://benjamincongdon.me/blog/2026/11/30/Revisiting-Tokenmaxxing/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🌐 Frontier Labs &amp; AI Landscape</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Rundown AI <span class="also">· also in The Neuron, Bloomberg Technology</span></div>
+            <h3 class="card-title"><a href="https://openai.com/index/people-must-remain-in-control-of-the-future/" target="_blank" rel="noopener">OpenAI proposes capping how far AI can outpace humans</a></h3>
+            <p class="card-summary">Sam Altman and Greg Brockman call for industry-wide capability ceilings that rise only as safeguards are proven, suggesting perplexity plus other tests as a rough capability gauge, but name no first threshold or enforcer.</p>
+            
+            <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">TLDR</div>
+            <h3 class="card-title"><a href="https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html" target="_blank" rel="noopener">Google plans to turn Search into a personal agent in 2027</a></h3>
+            <p class="card-summary">Google wants Search to become a proactive &#x27;personal knowledge agent&#x27; that knows users&#x27; interests and subscriptions and eventually acts for them, shifting from finding to doing.</p>
+            <p class="card-why">If agents increasingly do the researching, technical buyers&#x27; first read of Camunda may come through an agent&#x27;s summary, which raises the stakes on clear, structured product content.</p>
+            <a href="https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">The AI Report <span class="also">· also in The Rundown AI, The Neuron</span></div>
+            <h3 class="card-title"><a href="https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/" target="_blank" rel="noopener">Cursor becomes Grok Build; integrations switch December 7</a></h3>
+            <p class="card-summary">SpaceXSI is retiring the Cursor brand and merging it into Grok Build, with a rebuilt multi-agent window and support for Anthropic and Google models. Slack and GitHub users must move to the new integration starting December 7.</p>
+            <p class="card-why">Developer tool churn affects the audience Camunda markets to; update any developer-persona content or comparisons that reference Cursor.</p>
+            <a href="https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+  </main>
+
+  <footer>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 1, 2026
+    <div class="archive">past days: <a href="../archive/2026-11-30.html">2026-11-30</a> · <a href="../archive/2026-11-29.html">2026-11-29</a> · <a href="../archive/2026-11-28.html">2026-11-28</a> · <a href="../archive/2026-11-27.html">2026-11-27</a> · <a href="../archive/2026-11-26.html">2026-11-26</a> · <a href="../archive/2026-11-25.html">2026-11-25</a> · <a href="../archive/2026-11-24.html">2026-11-24</a> · <a href="../archive/index.html">all briefings →</a></div>
+  </footer>
+</body>
+</html>
