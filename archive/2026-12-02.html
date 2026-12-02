@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily AI Digest — December 2, 2026</title>
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* dpnation brand: Ink #0D0D0D, Canvas #F7F6F3, Mist #EBEBEB, Smoke #7A7A7A, Spark #FF8C69 */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+           background: #F7F6F3; color: #0D0D0D; line-height: 1.6; }
+    a { color: inherit; }
+
+    header { background: #0D0D0D; color: #FFFFFF; padding: 2.25rem 2rem 1.75rem; border-bottom: 3px solid #FF8C69; }
+    .header-inner { max-width: 1100px; margin: 0 auto; }
+    .header-eyebrow { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.72rem; font-weight: 500;
+                       letter-spacing: 0.14em; text-transform: lowercase; color: #FF8C69; margin-bottom: 0.5rem; }
+    header h1 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 2rem; font-weight: 800;
+                 letter-spacing: -0.01em; margin-bottom: 0.3rem; }
+    .header-date { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.8rem; color: #EBEBEB; }
+
+    main { max-width: 1100px; margin: 2.25rem auto; padding: 0 1.5rem; }
+    .slow { font-size: 0.9rem; color: #7A7A7A; margin-bottom: 1.5rem; }
+
+    .topic-section { margin-bottom: 2.75rem; }
+    .topic-heading { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.05rem; font-weight: 700;
+                      border-bottom: 1px solid #EBEBEB; padding-bottom: 0.5rem; margin-bottom: 1.1rem; }
+
+    /* Top stories */
+    .top-list { display: flex; flex-direction: column; gap: 1rem; }
+    .top-card { background: #FFFFFF; border: 1px solid #EBEBEB; border-left: 4px solid #FF8C69; border-radius: 8px;
+                 padding: 1.25rem 1.4rem; display: flex; gap: 1.2rem; }
+    .top-num { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 1.4rem; font-weight: 500;
+                color: #FF8C69; line-height: 1.2; }
+    .top-body { display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+    .top-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+    .top-title a, .card-title a, .try h3 a { text-decoration: none; }
+    .top-title a:hover, .card-title a:hover, .try h3 a:hover { color: #FF8C69; }
+    .what { font-size: 0.92rem; }
+    .why { font-size: 0.88rem; color: #3A3A3A; background: #F7F6F3; border-radius: 6px; padding: 0.55rem 0.75rem; }
+    .why-label, .try-label { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.66rem; letter-spacing: 0.08em;
+                  text-transform: lowercase; color: #FF8C69; display: block; margin-bottom: 0.1rem; }
+
+    /* Try this */
+    .try { background: #0D0D0D; color: #FFFFFF; border-radius: 8px; padding: 1.2rem 1.4rem; margin-bottom: 2.75rem; }
+    .try h3 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.02rem; margin-bottom: 0.3rem; }
+    .try p { font-size: 0.9rem; color: #EBEBEB; }
+
+    /* Cards */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+    .card { background: #FFFFFF; border-radius: 8px; padding: 1.15rem 1.3rem 1rem; border: 1px solid #EBEBEB;
+             display: flex; flex-direction: column; gap: 0.45rem;
+             transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease; }
+    .card:hover { box-shadow: 0 6px 18px rgba(13,13,13,0.08); border-color: #FF8C69; transform: translateY(-1px); }
+    .card-source { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.68rem; font-weight: 500;
+                    letter-spacing: 0.08em; text-transform: lowercase; color: #7A7A7A; }
+    .also { color: #A0A0A0; }
+    .card-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 0.97rem; font-weight: 700; line-height: 1.4; }
+    .card-summary { font-size: 0.85rem; color: #4A4A4A; line-height: 1.55; }
+    .card-why { font-size: 0.82rem; color: #7A7A7A; line-height: 1.5; flex: 1; border-left: 2px solid #FF8C69; padding-left: 0.6rem; }
+    .read-more { font-size: 0.8rem; font-weight: 600; color: #0D0D0D; text-decoration: none;
+                  border-bottom: 2px solid #FF8C69; align-self: flex-start; margin-top: auto; }
+    .read-more:hover { color: #FF8C69; }
+
+    footer { text-align: center; padding: 2rem 1rem; font-family: "JetBrains Mono", ui-monospace, monospace;
+              font-size: 0.75rem; color: #7A7A7A; border-top: 1px solid #EBEBEB; margin-top: 1rem; }
+    footer a { color: #0D0D0D; text-decoration: none; border-bottom: 1px solid #FF8C69; }
+    .archive { margin-top: 0.6rem; }
+
+    @media (max-width: 600px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.5rem; }
+      .top-card { flex-direction: column; gap: 0.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
+      <h1><a href="../index.html" style="text-decoration:none">Daily AI Digest</a></h1>
+      <div class="header-date">Wednesday, December 2, 2026 · 13 stories · 20 newsletters read</div>
+    </div>
+  </header>
+
+  <main>
+    
+      <section class="topic-section">
+        <h2 class="topic-heading">🔝 Top stories</h2>
+        <div class="top-list">
+        <article class="top-card">
+          <div class="top-num">01</div>
+          <div class="top-body">
+            <div class="card-source">The Deep View <span class="also">also in Neatprompts, TLDR AI (sponsored)</span></div>
+            <h3 class="top-title"><a href="https://www.thedeepview.com/articles/aws-tackles-the-barriers-to-agent-adoption" target="_blank" rel="noopener">AWS pitches provable guardrails, shared team skills and budget caps for agents</a></h3>
+            <p class="what">Day two of re:Invent was about trusting agents: AWS Greenlight (preview) turns company policies into rules agents can&#x27;t get around, Kiro Shared Crew lets a team steer agents together so one correction becomes a shared skill, and Bedrock Gateway enforces dollar budgets per user and routes each request to the cheapest model that fits. The Deep View&#x27;s point is that Microsoft, Google and OpenAI are making the same trust-security-cost pitch, so it&#x27;s getting hard to tell vendors apart.</p>
+            <p class="why"><span class="why-label">why it matters</span>Deterministic rules, shared skills and cost control around AI agents are Camunda&#x27;s orchestration story, so this is a CI signal to track and a messaging gap to own while the hyperscalers all sound the same.</p>
+            <a href="https://www.thedeepview.com/articles/aws-tackles-the-barriers-to-agent-adoption" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">02</div>
+          <div class="top-body">
+            <div class="card-source">The Rundown AI <span class="also">also in TLDR AI, The AI Report, The Deep View, Neatprompts</span></div>
+            <h3 class="top-title"><a href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener">Amazon releases Ergo, a cheap, fast open-weight model for agent work</a></h3>
+            <p class="what">Ergo is a 1.1-trillion-parameter open-weight model built for coding and long agent tasks, priced at $1 per million input tokens and $3 per million output on Bedrock, and ranked the top U.S. open model by Artificial Analysis. Amazon pitches it as a way for companies to keep prompts and data away from outside model makers, though its speed claims depend on AWS hardware.</p>
+            <p class="why"><span class="why-label">why it matters</span>Gives Legal and IT a U.S.-made option to run sensitive marketing data without sending it to a frontier lab, and a cheaper model to test for high-volume workflow steps.</p>
+            <a href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">03</div>
+          <div class="top-body">
+            <div class="card-source">Neatprompts <span class="also">also in The Deep View</span></div>
+            <h3 class="top-title"><a href="https://code.claude.com/docs/en/claude-projects" target="_blank" rel="noopener">Claude Code Projects runs related tasks in parallel cloud sessions</a></h3>
+            <p class="what">A new Projects beta lets you hand Claude a set of related tasks in one conversation and run them in parallel cloud sessions that share repositories, instructions and memory. The Deep View reports Projects in beta on Team and Enterprise plans.</p>
+            <p class="why"><span class="why-label">why it matters</span>A natural home for PMM workflows that touch one shared repo of skills and source docs, such as launch kits where battlecard, blog and enablement pieces get built at the same time.</p>
+            <a href="https://code.claude.com/docs/en/claude-projects" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="try">
+        <div class="try-label">🛠️ try this</div>
+        <h3><a href="https://app.therundown.ai/guides/test-a-hard-email-before-you-send-it" target="_blank" rel="noopener">Ask how the reader will react before you ask for a rewrite</a></h3>
+        <p>Paste a draft (launch email, positioning note, exec update), describe the reader&#x27;s role and what they don&#x27;t know yet, and ask how they&#x27;ll feel after two lines, which three questions they&#x27;ll still have and which sentence will annoy them, with &#x27;don&#x27;t rewrite yet&#x27;. Answer those questions, then ask for the rewrite; it&#x27;s a cheap persona-review step to add to a messaging workflow.</p>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Deep View</div>
+            <h3 class="card-title"><a href="https://x.com/NotionHQ/status/2127451919413117227" target="_blank" rel="noopener">Notion&#x27;s editor now works inside Claude</a></h3>
+            <p class="card-summary">Claude can now create Notion docs and databases directly through Notion&#x27;s editor.</p>
+            <p class="card-why">Lets a workflow write finished briefs or trackers straight into the team&#x27;s Notion instead of returning text to paste.</p>
+            <a href="https://x.com/NotionHQ/status/2127451919413117227" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">Neatprompts</div>
+            <h3 class="card-title"><a href="https://www.canva.dev/docs/apps/mcp/" target="_blank" rel="noopener">Canva opens its design tools to any agent through MCP</a></h3>
+            <p class="card-summary">Canva&#x27;s MCP server lets products, agents and workflows call its design tools and models.</p>
+            <p class="card-why">A possible last step for content workflows that need on-brand one-pagers or social assets without a manual design hand-off.</p>
+            <a href="https://www.canva.dev/docs/apps/mcp/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title"><a href="https://read.engineerscodex.com/p/how-to-tokenmaxx-correctly" target="_blank" rel="noopener">Spend agent tokens on execution, keep decisions human</a></h3>
+            <p class="card-summary">An engineering essay argues that agents should do the exploring and executing while people make the decisions, since agents lack context and taste and handing over choices erodes understanding of the system.</p>
+            <p class="card-why">A clear rule for where to put human-in-the-loop checkpoints when documenting PMM workflows.</p>
+            <a href="https://read.engineerscodex.com/p/how-to-tokenmaxx-correctly" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🛡️ AI Guardrails &amp; Governance</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The AI Report</div>
+            <h3 class="card-title"><a href="https://govtec.org/news/n1/" target="_blank" rel="noopener">EU delays high-risk AI rules to December 2027</a></h3>
+            <p class="card-summary">The EU moved its high-risk AI obligations, covering uses like hiring and credit, to December 2027, while bans on non-consensual deepfakes and child sexual abuse material take effect December 2.</p>
+            <p class="card-why">Updates the timeline in any AI policy or risk memo Legal uses for EU-facing work.</p>
+            <a href="https://govtec.org/news/n1/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">Marketing Monk</div>
+            <h3 class="card-title"><a href="https://gizmodo.com/google-will-stop-holding-your-search-history-hostage-to-ai-training-2000846953" target="_blank" rel="noopener">Google separates search history from AI training</a></h3>
+            <p class="card-summary">Google will let people keep Search, Maps and Shopping history while opting out of having it train AI models, rolling out worldwide over the coming months.</p>
+            <p class="card-why">Expect more &#x27;does my data train your AI?&#x27; questions from buyers and Security; a short, ready answer belongs in the AI data-handling FAQ.</p>
+            <a href="https://gizmodo.com/google-will-stop-holding-your-search-history-hostage-to-ai-training-2000846953" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">The Deep View</div>
+            <h3 class="card-title"><a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries" target="_blank" rel="noopener">Nvidia proposes a common risk taxonomy for AI models</a></h3>
+            <p class="card-summary">Alongside new Nemotron models, Nvidia released Model Risk Bench, a set of evaluations with a shared risk taxonomy covering cybersecurity, data protection, content, human-AI interaction and bias.</p>
+            <p class="card-why">A ready-made set of risk categories to borrow when Legal and Security review a new AI tool.</p>
+            <a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🎯 Competitive Intel &amp; Orchestration Market</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Deep View</div>
+            <h3 class="card-title"><a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries" target="_blank" rel="noopener">Nvidia adds a small &#x27;decision model&#x27; for fast agent choices</a></h3>
+            <p class="card-summary">Nemotron 3.5 Decision is an 8B-parameter model built to pick quickly and cheaply from a defined set of options, due mid-December; Nemotron 4 Super for agent and knowledge work follows in early 2027.</p>
+            <p class="card-why">Decision models move routing choices inside AI orchestration, which overlaps with how Camunda frames decisioning (DMN) in agentic processes.</p>
+            <a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">📊 Measuring AI Impact</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The AI Report</div>
+            <h3 class="card-title"><a href="https://www.youtube.com/watch?v=WC4QBrL4zUc" target="_blank" rel="noopener">ServiceNow on the &#x27;AI tax&#x27; of checking AI&#x27;s work</a></h3>
+            <p class="card-summary">ServiceNow&#x27;s chief innovation officer discusses the hidden cost of reviewing AI output, why customers asked for a kill switch for agents, and what companies do with hundreds of people&#x27;s worth of saved time.</p>
+            <p class="card-why">Review time belongs in the time-saved math; net out checking effort before reporting gains from a workflow.</p>
+            <a href="https://www.youtube.com/watch?v=WC4QBrL4zUc" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🚀 Enablement &amp; Adoption</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The AI Report</div>
+            <h3 class="card-title"><a href="https://newsletter.theaireport.ai/p/amazon-drops-first-open-model" target="_blank" rel="noopener">Teach people to ask for the finished file, not the text</a></h3>
+            <p class="card-summary">A training tip: instead of copying answers into Word or Excel, ask Claude for the actual document, PDF or spreadsheet with working formulas, then have it restyle or convert it.</p>
+            <p class="card-why">An easy early win for training sessions with teammates who still reformat AI output by hand.</p>
+            <a href="https://newsletter.theaireport.ai/p/amazon-drops-first-open-model" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🌐 Frontier Labs &amp; AI Landscape</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">Neatprompts <span class="also">· also in The Deep View, TLDR AI (sponsored)</span></div>
+            <h3 class="card-title"><a href="https://openai.com/index/openai-aws-reinvent-2026/" target="_blank" rel="noopener">OpenAI and AWS expand their partnership</a></h3>
+            <p class="card-summary">OpenAI&#x27;s cyber models are on Bedrock, with GPT-6.2 Cyber in early access, and the two launched a joint forward-deployed engineering offer to take OpenAI models into production at enterprises.</p>
+            
+            <a href="https://openai.com/index/openai-aws-reinvent-2026/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+  </main>
+
+  <footer>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 2, 2026
+    <div class="archive">past days: <a href="../archive/2026-12-01.html">2026-12-01</a> · <a href="../archive/2026-11-30.html">2026-11-30</a> · <a href="../archive/2026-11-29.html">2026-11-29</a> · <a href="../archive/2026-11-28.html">2026-11-28</a> · <a href="../archive/2026-11-27.html">2026-11-27</a> · <a href="../archive/2026-11-26.html">2026-11-26</a> · <a href="../archive/2026-11-25.html">2026-11-25</a> · <a href="../archive/index.html">all briefings →</a></div>
+  </footer>
+</body>
+</html>

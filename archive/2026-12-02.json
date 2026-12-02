@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-02",
+  "note": "",
+  "stats": {"newsletters_scanned": 20, "read_in_full": 8},
+  "top": [
+    {
+      "title": "AWS pitches provable guardrails, shared team skills and budget caps for agents",
+      "url": "https://www.thedeepview.com/articles/aws-tackles-the-barriers-to-agent-adoption",
+      "source": "The Deep View",
+      "also_in": ["Neatprompts", "TLDR AI (sponsored)"],
+      "summary": "Day two of re:Invent was about trusting agents: AWS Greenlight (preview) turns company policies into rules agents can't get around, Kiro Shared Crew lets a team steer agents together so one correction becomes a shared skill, and Bedrock Gateway enforces dollar budgets per user and routes each request to the cheapest model that fits. The Deep View's point is that Microsoft, Google and OpenAI are making the same trust-security-cost pitch, so it's getting hard to tell vendors apart.",
+      "why": "Deterministic rules, shared skills and cost control around AI agents are Camunda's orchestration story, so this is a CI signal to track and a messaging gap to own while the hyperscalers all sound the same."
+    },
+    {
+      "title": "Amazon releases Ergo, a cheap, fast open-weight model for agent work",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source": "The Rundown AI",
+      "also_in": ["TLDR AI", "The AI Report", "The Deep View", "Neatprompts"],
+      "summary": "Ergo is a 1.1-trillion-parameter open-weight model built for coding and long agent tasks, priced at $1 per million input tokens and $3 per million output on Bedrock, and ranked the top U.S. open model by Artificial Analysis. Amazon pitches it as a way for companies to keep prompts and data away from outside model makers, though its speed claims depend on AWS hardware.",
+      "why": "Gives Legal and IT a U.S.-made option to run sensitive marketing data without sending it to a frontier lab, and a cheaper model to test for high-volume workflow steps."
+    },
+    {
+      "title": "Claude Code Projects runs related tasks in parallel cloud sessions",
+      "url": "https://code.claude.com/docs/en/claude-projects",
+      "source": "Neatprompts",
+      "also_in": ["The Deep View"],
+      "summary": "A new Projects beta lets you hand Claude a set of related tasks in one conversation and run them in parallel cloud sessions that share repositories, instructions and memory. The Deep View reports Projects in beta on Team and Enterprise plans.",
+      "why": "A natural home for PMM workflows that touch one shared repo of skills and source docs, such as launch kits where battlecard, blog and enablement pieces get built at the same time."
+    }
+  ],
+  "try_this": {
+    "title": "Ask how the reader will react before you ask for a rewrite",
+    "url": "https://app.therundown.ai/guides/test-a-hard-email-before-you-send-it",
+    "how": "Paste a draft (launch email, positioning note, exec update), describe the reader's role and what they don't know yet, and ask how they'll feel after two lines, which three questions they'll still have and which sentence will annoy them, with 'don't rewrite yet'. Answer those questions, then ask for the rewrite; it's a cheap persona-review step to add to a messaging workflow."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "Notion's editor now works inside Claude",
+        "url": "https://x.com/NotionHQ/status/2127451919413117227",
+        "source": "The Deep View",
+        "also_in": [],
+        "summary": "Claude can now create Notion docs and databases directly through Notion's editor.",
+        "why": "Lets a workflow write finished briefs or trackers straight into the team's Notion instead of returning text to paste."
+      },
+      {
+        "title": "Canva opens its design tools to any agent through MCP",
+        "url": "https://www.canva.dev/docs/apps/mcp/",
+        "source": "Neatprompts",
+        "also_in": [],
+        "summary": "Canva's MCP server lets products, agents and workflows call its design tools and models.",
+        "why": "A possible last step for content workflows that need on-brand one-pagers or social assets without a manual design hand-off."
+      },
+      {
+        "title": "Spend agent tokens on execution, keep decisions human",
+        "url": "https://read.engineerscodex.com/p/how-to-tokenmaxx-correctly",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "An engineering essay argues that agents should do the exploring and executing while people make the decisions, since agents lack context and taste and handing over choices erodes understanding of the system.",
+        "why": "A clear rule for where to put human-in-the-loop checkpoints when documenting PMM workflows."
+      }
+    ],
+    "governance": [
+      {
+        "title": "EU delays high-risk AI rules to December 2027",
+        "url": "https://govtec.org/news/n1/",
+        "source": "The AI Report",
+        "also_in": [],
+        "summary": "The EU moved its high-risk AI obligations, covering uses like hiring and credit, to December 2027, while bans on non-consensual deepfakes and child sexual abuse material take effect December 2.",
+        "why": "Updates the timeline in any AI policy or risk memo Legal uses for EU-facing work."
+      },
+      {
+        "title": "Google separates search history from AI training",
+        "url": "https://gizmodo.com/google-will-stop-holding-your-search-history-hostage-to-ai-training-2000846953",
+        "source": "Marketing Monk",
+        "also_in": [],
+        "summary": "Google will let people keep Search, Maps and Shopping history while opting out of having it train AI models, rolling out worldwide over the coming months.",
+        "why": "Expect more 'does my data train your AI?' questions from buyers and Security; a short, ready answer belongs in the AI data-handling FAQ."
+      },
+      {
+        "title": "Nvidia proposes a common risk taxonomy for AI models",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+        "source": "The Deep View",
+        "also_in": [],
+        "summary": "Alongside new Nemotron models, Nvidia released Model Risk Bench, a set of evaluations with a shared risk taxonomy covering cybersecurity, data protection, content, human-AI interaction and bias.",
+        "why": "A ready-made set of risk categories to borrow when Legal and Security review a new AI tool."
+      }
+    ],
+    "competitive": [
+      {
+        "title": "Nvidia adds a small 'decision model' for fast agent choices",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+        "source": "The Deep View",
+        "also_in": [],
+        "summary": "Nemotron 3.5 Decision is an 8B-parameter model built to pick quickly and cheaply from a defined set of options, due mid-December; Nemotron 4 Super for agent and knowledge work follows in early 2027.",
+        "why": "Decision models move routing choices inside AI orchestration, which overlaps with how Camunda frames decisioning (DMN) in agentic processes."
+      }
+    ],
+    "measurement": [
+      {
+        "title": "ServiceNow on the 'AI tax' of checking AI's work",
+        "url": "https://www.youtube.com/watch?v=WC4QBrL4zUc",
+        "source": "The AI Report",
+        "also_in": [],
+        "summary": "ServiceNow's chief innovation officer discusses the hidden cost of reviewing AI output, why customers asked for a kill switch for agents, and what companies do with hundreds of people's worth of saved time.",
+        "why": "Review time belongs in the time-saved math; net out checking effort before reporting gains from a workflow."
+      }
+    ],
+    "enablement": [
+      {
+        "title": "Teach people to ask for the finished file, not the text",
+        "url": "https://newsletter.theaireport.ai/p/amazon-drops-first-open-model",
+        "source": "The AI Report",
+        "also_in": [],
+        "summary": "A training tip: instead of copying answers into Word or Excel, ask Claude for the actual document, PDF or spreadsheet with working formulas, then have it restyle or convert it.",
+        "why": "An easy early win for training sessions with teammates who still reformat AI output by hand."
+      }
+    ],
+    "landscape": [
+      {
+        "title": "OpenAI and AWS expand their partnership",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+        "source": "Neatprompts",
+        "also_in": ["The Deep View", "TLDR AI (sponsored)"],
+        "summary": "OpenAI's cyber models are on Bedrock, with GPT-6.2 Cyber in early access, and the two launched a joint forward-deployed engineering offer to take OpenAI models into production at enterprises.",
+        "why": ""
+      }
+    ]
+  }
+}
