@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-03",
+  "note": "",
+  "stats": {"newsletters_scanned": 22, "read_in_full": 7},
+  "top": [
+    {
+      "title": "OpenAI rolls its Dots agent out to ChatGPT Plus, with business plans next",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "The AI Report",
+      "also_in": ["The Rundown AI", "The Neuron"],
+      "summary": "Dots, OpenAI's always-on agent, works from its own virtual computer, connects to 10,000+ plug-ins like Slack, Gmail and Figma, can sign in through password managers and, for U.S. users, buy things through ChatGPT's wallet. OpenAI says Dots will soon get its own email address to read forwarded mail and join meetings, and it's also rolling out to business plans.",
+      "why": "Once teammates can hand an agent their logins and tools, the marketing AI policy needs clear rules on which accounts and actions agents may touch and what needs a human sign-off."
+    },
+    {
+      "title": "Claude can now run inside a company's own data center",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "The AI Report",
+      "also_in": ["The Neuron"],
+      "summary": "AWS and Anthropic will offer Claude through AWS AI Factories, hardware that AWS installs and runs on the customer's premises, and launched Claude Managed Agents for Bedrock to run Claude agents inside a company's own AWS setup. Amazon says the setup keeps prompts and files out of reach of both AWS and Anthropic; pricing and model lineup aren't announced yet.",
+      "why": "Gives Security and IT a new answer to 'can we use a frontier model with sensitive data?', and fits the self-managed, data-sovereign deployment story Camunda's enterprise buyers care about."
+    },
+    {
+      "title": "Your documentation quality is now your AI quality",
+      "url": "https://ben.balter.com/2026/10/26/documentation-quality-is-ai-quality/",
+      "source": "The Code",
+      "also_in": [],
+      "summary": "A Cloudflare product manager argues that AI assistants answer badly from company docs because headings are often just bold text, so search tools can't split files into sections. His fix: real heading styles, descriptive headings, one living copy, Markdown as the source of truth and version control, with an MCP server that converts Word files to Markdown.",
+      "why": "A ready checklist for the source docs behind PMM workflows (messaging houses, positioning docs, battlecards), and a reason to keep them as versioned Markdown."
+    }
+  ],
+  "try_this": {
+    "title": "Tell your AI reviewer exactly what counts as wrong",
+    "url": "https://www.theneurondaily.com/p/8-tech-giants-want-new-encryption",
+    "how": "Before having AI check a draft against its source, list the mistakes that matter (wrong numbers, unsupported claims), show one useful and one useless finding, and have it propose its checking plan and wait for your OK. Then require the draft line and source line for each finding and mark anything unverifiable as UNSURE; it's a solid template for a claims-check step on launch copy."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "Build workflows in small pieces, then test cheaper models",
+        "url": "https://therundownai.beehiiv.com/p/bernie-sanders-declares-ai-a-national-emergency",
+        "source": "The Rundown AI",
+        "also_in": [],
+        "summary": "A Rundown educator recommends never asking AI for a whole automated system at once: split it into design, one real run, rules and scheduling, get each piece working on the best model, and only then try cheaper models on that proven piece.",
+        "why": "A clear build order to write into the PMM workflow playbook, and a sensible point to add evals and model-cost checks."
+      }
+    ],
+    "governance": [
+      {
+        "title": "AI labs and U.S. agencies urge a fast move to post-quantum encryption",
+        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "source": "The Neuron",
+        "also_in": ["The Rundown AI", "TLDR AI"],
+        "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed a U.S. call to upgrade encryption quickly, after the NSA and CISA said recent AI math results affect some encryption in use today. Officials see no immediate widespread threat but want upgrades to speed up.",
+        "why": "Expect Security to start asking AI and SaaS vendors about post-quantum plans; worth adding to the vendor review questions for marketing tools."
+      },
+      {
+        "title": "France's CNIL spells out what to tell people when their data trains AI",
+        "url": "https://www.cnil.fr/en/informing-data-subjects",
+        "source": "The AI Report",
+        "also_in": [],
+        "summary": "The French privacy regulator says organizations that use personal data to build AI must explain why and how the data is used and how people can exercise their rights.",
+        "why": "Relevant if customer or prospect data ever feeds a custom model or fine-tune; a point for the data-handling section of the AI policy."
+      },
+      {
+        "title": "Instagram cuts reach for unlabeled realistic AI images",
+        "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+        "source": "The AI Report",
+        "also_in": ["The Neuron"],
+        "summary": "Instagram will stop recommending realistic AI-generated posts to new audiences unless they carry an AI disclosure, and says labeled posts won't lose reach.",
+        "why": "A concrete reason to add an AI-disclosure step to any social content workflow that uses generated imagery."
+      },
+      {
+        "title": "Sanders calls AI a 'national emergency' ahead of a Democratic Congress",
+        "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+        "source": "The Rundown AI",
+        "also_in": ["The Neuron"],
+        "summary": "Senator Bernie Sanders called for pausing advanced AI and banning superintelligence, citing polling that 81% of Americans want more AI regulation, and plans to reintroduce bills next year when Democrats control both chambers.",
+        "why": "Symbolic for now, but a signal that U.S. AI rules may tighten in 2027; worth tracking for the policy timeline."
+      }
+    ],
+    "competitive": [
+      {
+        "title": "AWS Context gives agents a shared model of how a business works",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "AWS Context, now generally available, gives agents a shared understanding of business rules and data so they return validated answers and actions.",
+        "why": "Hyperscalers are moving into the 'business context and process knowledge for agents' layer; a CI signal to compare against how Camunda frames process models as the agent's source of truth."
+      }
+    ],
+    "measurement": [
+      {
+        "title": "Snowflake halves internal audit fieldwork with AI",
+        "url": "https://www.snowflake.com/en/blog/ai-internal-audit/",
+        "source": "The AI Report",
+        "also_in": [],
+        "summary": "Snowflake's audit team cut manual fieldwork by about 50% by using AI for evidence collection; the suggested method is to measure how hours split between gathering and analysis before automating, then pilot the most document-heavy area.",
+        "why": "The same baseline-first method works for PMM: time each workflow's research versus thinking steps before claiming time saved."
+      }
+    ],
+    "enablement": [
+      {
+        "title": "Turn process notes into clickable flowcharts with artifacts",
+        "url": "https://newsletter.theaireport.ai/p/openai-brings-dots-agent-to-plus",
+        "source": "The AI Report",
+        "also_in": [],
+        "summary": "A training tip: paste notes on a process and ask Claude for an interactive flowchart artifact with one box per step, owner and time, plus details on click; share a brand guide so it doesn't look generic.",
+        "why": "An easy way to turn workflow docs into onboarding material teammates will actually open."
+      }
+    ],
+    "landscape": [
+      {
+        "title": "Google ships faster, cheaper Gemini 4 Live voice models",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "source": "The Rundown AI",
+        "also_in": ["The Code", "The Neuron"],
+        "summary": "Gemini 4 Live starts replying in about 0.39 seconds at roughly $0.023 per audio minute, well under OpenAI and ElevenLabs, and Live Translate covers 70+ languages; both roll out across Google apps.",
+        "why": ""
+      }
+    ]
+  }
+}
