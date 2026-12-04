@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-04",
+  "note": "The post-quantum encryption story dominated most newsletters again today. It was covered yesterday, so it's left out here.",
+  "stats": {"newsletters_scanned": 26, "read_in_full": 9},
+  "top": [
+    {
+      "title": "Salesforce brings its CRM into ChatGPT and stops reporting Agentforce revenue",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+      "source": "Neatprompts",
+      "also_in": [],
+      "summary": "Salesforce and OpenAI launched ChatGPTforce, which lets reps query deals and hand off follow-ups inside ChatGPT under existing Salesforce and Slack permissions, with MuleSoft letting agents call existing APIs. The same week, Salesforce swapped its standalone Agentforce ARR figure for a usage count of 7.2 billion 'Agentic Work Units' while its growth slowed to about 9% excluding Informatica.",
+      "why": "A CI signal for Camunda's story: the big suite vendors now meet buyers inside every assistant (Claude, ChatGPT, Copilot, Gemini) and talk about agent work units instead of seats, so battlecards should cover where orchestration sits when the CRM's agents run inside someone else's chat."
+    },
+    {
+      "title": "B2A marketing: when the buyer is an AI agent",
+      "url": "https://www.tryprofound.com/b2a-marketing",
+      "source": "TLDR Marketing",
+      "also_in": ["Chili Piper GTM Clawllective"],
+      "summary": "Profound's research says scarcity messaging and charm pricing barely move AI shopping agents, which weigh verifiable specs, pricing and independent test results; adding a budget to the request changed the winning brand in up to 80% of categories. A separate Dentsu test of OpenAI Dots and Meta Muse found the agents rarely compared brands, got blocked by retailers, and struggled to find return policies.",
+      "why": "Technical buyers already send agents to research platforms, so Camunda's product pages, docs and comparison content need machine-readable, verifiable claims; this is a workflow worth building into content QA."
+    },
+    {
+      "title": "Amazon's memo culture is fraying as AI writes the documents",
+      "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
+      "source": "TLDR",
+      "also_in": [],
+      "summary": "The Pragmatic Engineer reports that AI-generated six-pagers and decision docs at Amazon are eroding colleagues' trust in those documents and leading to sloppier decisions. The writing was the thinking, and outsourcing it skipped that step.",
+      "why": "A useful guardrail argument for PMM: decide which documents (positioning, launch decisions) need a human-authored core and which AI can draft, and say so in your workflow docs."
+    }
+  ],
+  "try_this": {
+    "title": "Theme-tag open-text feedback with a fixed codebook",
+    "url": "https://app.therundown.ai/guides/turn-survey-comments-into-a-chart-with-ai",
+    "how": "Paste ID plus answer columns into Claude, ask for 5-7 themes with one-line definitions, then have it return only an ID/Theme table; count with COUNTIF and chart it. Save the theme list so the next round of AI-tool feedback or sales-enablement surveys is tagged the same way and trends line up."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "Build memory skills before channel skills",
+        "url": "",
+        "source": "Webprofits",
+        "also_in": [],
+        "summary": "An agency describes building Claude Code skills in a set order: brand enrichment, an evidence-based style guide drawn from winning ads, and product enrichment first, then channel skills like landing pages and email on top. Their 'make that a skill' step turns a corrected one-off request into a one-line repeatable job.",
+        "why": "A clean architecture pattern for a PMM skills library: shared context skills (positioning, personas, competitors) as the foundation every output skill reads from."
+      },
+      {
+        "title": "Figma's canvas now works inside ChatGPT",
+        "url": "https://help.figma.com/hc/en-us/articles/35326636109975-Use-ChatGPT-with-FigJam-and-Slides",
+        "source": "Neatprompts",
+        "also_in": [],
+        "summary": "Paid ChatGPT users can collaborate on a Figma canvas in real time and select elements to give the model context, for first drafts of pages or decks without leaving chat.",
+        "why": "Another design tool landing inside assistants; worth checking whether the same works for Camunda's design team through Claude connectors."
+      },
+      {
+        "title": "Keep a portable 'About Me' context file",
+        "url": "https://www.youtube.com/watch?v=4aOeju76me4",
+        "source": "The Rundown AI",
+        "also_in": [],
+        "summary": "Ask your main assistant to write an About Me document from what it knows, fill gaps by answering its questions, and store the result as a file you own so any new tool starts with your context.",
+        "why": "The same idea scales to a team: a versioned PMM context file that any agent or skill loads first."
+      }
+    ],
+    "governance": [
+      {
+        "title": "Customer trust in AI breaks on stale data, not the bot",
+        "url": "https://newsletter.theaireport.ai/p/amazons-ex-vp-on-why-customers-stop-trusting-ai",
+        "source": "The AI Report",
+        "also_in": [],
+        "summary": "A former Amazon customer-ops VP describes a chatbot and a human agent giving the same wrong answer because both drew on outdated policies. Her advice: fix source data first, measure results per channel, and hand high-stakes cases to people.",
+        "why": "Applies directly to AI-generated sales content: the guardrail is keeping the source messaging docs current, with a named owner."
+      },
+      {
+        "title": "DoorDash discloses an AI-assisted data breach",
+        "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+        "source": "The Rundown AI",
+        "also_in": [],
+        "summary": "DoorDash said attackers used AI in a November intrusion that exposed customers' names, emails, phone numbers and addresses in the U.S., Canada and Australia.",
+        "why": ""
+      }
+    ],
+    "competitive": [
+      {
+        "title": "Usage pricing is winning the AI trade over seats",
+        "url": "https://www.theinformation.com/newsletters/applied-ai/snowflake-winning-ai-trade-salesforce",
+        "source": "Neatprompts",
+        "also_in": [],
+        "summary": "Snowflake's product revenue grew 45% for a fourth straight quarter of acceleration, since every AI query bills on usage; Salesforce, mostly per-seat, guided to 8-10% growth and its stock fell about 10%.",
+        "why": "Good evidence for Camunda's pricing story and for CI on how neighbors package agentic work."
+      }
+    ],
+    "measurement": [
+      {
+        "title": "Search Console adds AI search impressions and clicks",
+        "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+        "source": "TLDR Marketing",
+        "also_in": [],
+        "summary": "Google is adding reports on your share of AI search impressions and clicks from AI Overviews, AI Mode and Discover, plus property groups that combine site and social channels.",
+        "why": "Gives a first-party metric for AI visibility to pair with the B2A work above."
+      }
+    ],
+    "enablement": [],
+    "landscape": [
+      {
+        "title": "OpenAI falls about 20% short of its Q4 revenue plan",
+        "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+        "source": "TLDR",
+        "also_in": [],
+        "summary": "OpenAI ended November at $50 billion in annualized revenue, nearly 20% below its internal target, and plans vertical models such as cybersecurity and a wider ChatGPT ads rollout, which already runs at $3 billion a year.",
+        "why": ""
+      }
+    ]
+  }
+}
