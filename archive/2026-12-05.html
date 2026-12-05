@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily AI Digest — December 5, 2026</title>
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* dpnation brand: Ink #0D0D0D, Canvas #F7F6F3, Mist #EBEBEB, Smoke #7A7A7A, Spark #FF8C69 */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+           background: #F7F6F3; color: #0D0D0D; line-height: 1.6; }
+    a { color: inherit; }
+
+    header { background: #0D0D0D; color: #FFFFFF; padding: 2.25rem 2rem 1.75rem; border-bottom: 3px solid #FF8C69; }
+    .header-inner { max-width: 1100px; margin: 0 auto; }
+    .header-eyebrow { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.72rem; font-weight: 500;
+                       letter-spacing: 0.14em; text-transform: lowercase; color: #FF8C69; margin-bottom: 0.5rem; }
+    header h1 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 2rem; font-weight: 800;
+                 letter-spacing: -0.01em; margin-bottom: 0.3rem; }
+    .header-date { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.8rem; color: #EBEBEB; }
+
+    main { max-width: 1100px; margin: 2.25rem auto; padding: 0 1.5rem; }
+    .slow { font-size: 0.9rem; color: #7A7A7A; margin-bottom: 1.5rem; }
+
+    .topic-section { margin-bottom: 2.75rem; }
+    .topic-heading { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.05rem; font-weight: 700;
+                      border-bottom: 1px solid #EBEBEB; padding-bottom: 0.5rem; margin-bottom: 1.1rem; }
+
+    /* Top stories */
+    .top-list { display: flex; flex-direction: column; gap: 1rem; }
+    .top-card { background: #FFFFFF; border: 1px solid #EBEBEB; border-left: 4px solid #FF8C69; border-radius: 8px;
+                 padding: 1.25rem 1.4rem; display: flex; gap: 1.2rem; }
+    .top-num { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 1.4rem; font-weight: 500;
+                color: #FF8C69; line-height: 1.2; }
+    .top-body { display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+    .top-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+    .top-title a, .card-title a, .try h3 a { text-decoration: none; }
+    .top-title a:hover, .card-title a:hover, .try h3 a:hover { color: #FF8C69; }
+    .what { font-size: 0.92rem; }
+    .why { font-size: 0.88rem; color: #3A3A3A; background: #F7F6F3; border-radius: 6px; padding: 0.55rem 0.75rem; }
+    .why-label, .try-label { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.66rem; letter-spacing: 0.08em;
+                  text-transform: lowercase; color: #FF8C69; display: block; margin-bottom: 0.1rem; }
+
+    /* Try this */
+    .try { background: #0D0D0D; color: #FFFFFF; border-radius: 8px; padding: 1.2rem 1.4rem; margin-bottom: 2.75rem; }
+    .try h3 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.02rem; margin-bottom: 0.3rem; }
+    .try p { font-size: 0.9rem; color: #EBEBEB; }
+
+    /* Cards */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+    .card { background: #FFFFFF; border-radius: 8px; padding: 1.15rem 1.3rem 1rem; border: 1px solid #EBEBEB;
+             display: flex; flex-direction: column; gap: 0.45rem;
+             transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease; }
+    .card:hover { box-shadow: 0 6px 18px rgba(13,13,13,0.08); border-color: #FF8C69; transform: translateY(-1px); }
+    .card-source { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.68rem; font-weight: 500;
+                    letter-spacing: 0.08em; text-transform: lowercase; color: #7A7A7A; }
+    .also { color: #A0A0A0; }
+    .card-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 0.97rem; font-weight: 700; line-height: 1.4; }
+    .card-summary { font-size: 0.85rem; color: #4A4A4A; line-height: 1.55; }
+    .card-why { font-size: 0.82rem; color: #7A7A7A; line-height: 1.5; flex: 1; border-left: 2px solid #FF8C69; padding-left: 0.6rem; }
+    .read-more { font-size: 0.8rem; font-weight: 600; color: #0D0D0D; text-decoration: none;
+                  border-bottom: 2px solid #FF8C69; align-self: flex-start; margin-top: auto; }
+    .read-more:hover { color: #FF8C69; }
+
+    footer { text-align: center; padding: 2rem 1rem; font-family: "JetBrains Mono", ui-monospace, monospace;
+              font-size: 0.75rem; color: #7A7A7A; border-top: 1px solid #EBEBEB; margin-top: 1rem; }
+    footer a { color: #0D0D0D; text-decoration: none; border-bottom: 1px solid #FF8C69; }
+    .archive { margin-top: 0.6rem; }
+
+    @media (max-width: 600px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.5rem; }
+      .top-card { flex-direction: column; gap: 0.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
+      <h1><a href="../index.html" style="text-decoration:none">Daily AI Digest</a></h1>
+      <div class="header-date">Saturday, December 5, 2026 · 10 stories · 17 newsletters read</div>
+    </div>
+  </header>
+
+  <main>
+    <p class="slow">Quiet Saturday with fewer sends. Salesforce&#x27;s ChatGPT tie-in and the post-quantum encryption statement showed up again but were covered earlier this week, so they&#x27;re left out.</p>
+      <section class="topic-section">
+        <h2 class="topic-heading">🔝 Top stories</h2>
+        <div class="top-list">
+        <article class="top-card">
+          <div class="top-num">01</div>
+          <div class="top-body">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="top-title"><a href="https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence" target="_blank" rel="noopener">AWS: AI systems are now the fastest-growing target for attackers, MCP servers included</a></h3>
+            <p class="what">AWS&#x27;s honeypot network saw exploit attempts against AI systems grow about 800% from Q1 to Q3 2026, versus about 80% for other tech. The median time for an exploit to hit a newly exposed AI sensor fell from 19.5 hours in 2024 to 107 minutes, and inference servers, model gateways and MCP servers are the main targets.</p>
+            <p class="why"><span class="why-label">why it matters</span>Hard numbers for the guardrails conversation with Security and IT: any MCP server or connector the PMM team stands up needs an owner, patching and an inventory entry, not just a one-time approval.</p>
+            <a href="https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">02</div>
+          <div class="top-body">
+            <div class="card-source">Section</div>
+            <h3 class="top-title">Build agents on messy data by teaching them how your people judge sources</h3>
+            <p class="what">Section&#x27;s head of AI argues that waiting for clean data means never shipping agents, and lays out five patterns: start on messy human material like call transcripts, write down which source wins when systems disagree, make data cleanup the agent&#x27;s first job with a person approving fixes, require citations and flagged conflicts, and benchmark against today&#x27;s human process rather than perfection.</p>
+            <p class="why"><span class="why-label">why it matters</span>A ready-made design checklist for PMM agents that read call notes, CRM fields and old positioning docs: put &#x27;which source wins&#x27; and &#x27;flag conflicts, don&#x27;t pick&#x27; rules into each skill&#x27;s instructions.</p>
+            
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">03</div>
+          <div class="top-body">
+            <div class="card-source">The Deep View (sponsored)</div>
+            <h3 class="top-title"><a href="https://openaudr.dev/" target="_blank" rel="noopener">AUDR: an open standard for tracing what each agent run costs, and for whom</a></h3>
+            <p class="what">Chargebee released the Agent Usage Detail Record, an open spec that ties every token, tool call and sub-agent in a run back to the person and customer account that started it, modeled on telecom call records. Adapters exist for LiteLLM, Langfuse, OpenRouter, Vercel AI SDK and Mastra, with Stigg and Lago also supporting it.</p>
+            <p class="why"><span class="why-label">why it matters</span>Cost-per-run attribution is the missing piece for proving ROI on marketing workflows, and &#x27;who started this, what did it touch, what did it cost&#x27; is also squarely Camunda&#x27;s orchestration and auditability story.</p>
+            <a href="https://openaudr.dev/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="try">
+        <div class="try-label">🛠️ try this</div>
+        <h3><a href="https://danicasimic.substack.com/p/how-to-build-your-first-ai-agent" target="_blank" rel="noopener">Add a checker agent that compares every draft against the source of truth</a></h3>
+        <p>In a Claude Code skill that drafts content, add a final subagent whose only job is to compare each output against the approved source (messaging doc, product facts) and list any claim it can&#x27;t trace. Pair it with a CLAUDE.md section splitting work into &#x27;agent does alone&#x27;, &#x27;agent drafts, human approves&#x27; and &#x27;human only&#x27;.</p>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">Danica Simic</div>
+            <h3 class="card-title"><a href="https://danicasimic.substack.com/p/how-to-build-your-first-ai-agent" target="_blank" rel="noopener">A seven-step recipe for a first Claude Code agent</a></h3>
+            <p class="card-summary">A no-code walkthrough: give the agent a folder, write rules in CLAUDE.md, connect apps and split tasks into what the agent does, drafts or never touches, plan first, fold corrections back into the rules, save the routine as a skill, then add subagents and a checker. It notes the same rules port to Codex via AGENTS.md.</p>
+            <p class="card-why">A clean template for onboarding marketers who want to build their own agent, and the CLAUDE.md-to-AGENTS.md tip helps keep workflows portable across tools.</p>
+            <a href="https://danicasimic.substack.com/p/how-to-build-your-first-ai-agent" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noopener">Gemini API lets you change instructions mid-conversation without losing the cache</a></h3>
+            <p class="card-summary">Developers can now swap system instructions or tools partway through a Gemini conversation without invalidating the prompt cache.</p>
+            <p class="card-why">Useful for multi-stage workflows (research, then draft, then review) that change rules between steps without paying to re-send long context.</p>
+            <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🛡️ AI Guardrails &amp; Governance</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title"><a href="https://www.anthropic.com/research/honeytokens" target="_blank" rel="noopener">Anthropic on catching agents that overstep with honeytokens</a></h3>
+            <p class="card-summary">Anthropic describes planting decoy data that no legitimate task should touch, then using it to detect and stop agents that try to widen their scope or escape a sandbox, as one layer among several defenses.</p>
+            <p class="card-why">A concrete pattern to cite when Security asks how autonomous marketing agents are kept within their assigned task.</p>
+            <a href="https://www.anthropic.com/research/honeytokens" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🎯 Competitive Intel &amp; Orchestration Market</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title"><a href="https://decagon.ai/blog/arcus-and-adherence-bench" target="_blank" rel="noopener">Decagon&#x27;s Arcus model targets following business procedures</a></h3>
+            <p class="card-summary">Decagon released Arcus, a model for customer conversations that it says follows business procedures as reliably as top frontier models at high effort while responding 2-3x faster, plus a new benchmark, Adherence-Bench, to measure it.</p>
+            <p class="card-why">A CI signal: &#x27;does the agent follow the process&#x27; is becoming a model-level selling point, which Camunda can contrast with enforcing the process in the orchestration layer instead of hoping the model complies.</p>
+            <a href="https://decagon.ai/blog/arcus-and-adherence-bench" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">📊 Measuring AI Impact</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title">$200 &#x27;Ultra&#x27; AI plans carry over $10,000 a month of API-priced usage</h3>
+            <p class="card-summary">An analysis found that the usage bundled into Anthropic&#x27;s and Google&#x27;s top consumer plans would cost more than $10,000 a month at API rates.</p>
+            <p class="card-why">Context for cost-per-workflow math: seat-plan usage and API usage price very differently, so ROI models should say which one a workflow runs on.</p>
+            
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🌐 Frontier Labs &amp; AI Landscape</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR AI <span class="also">· also in AI For Work</span></div>
+            <h3 class="card-title"><a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener">Cognition hits a $78B valuation on $1.4B run-rate revenue</a></h3>
+            <p class="card-summary">The AI coding company raised over $3 billion three months after a $48 billion round, as annualized revenue grew from about $900 million in September to more than $1.4 billion.</p>
+            
+            <a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">TLDR AI <span class="also">· also in AI For Work</span></div>
+            <h3 class="card-title"><a href="https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756" target="_blank" rel="noopener">DeepSeek may stop releasing open weights for its strongest models</a></h3>
+            <p class="card-summary">DeepSeek says it may hold back open-weight releases when a model&#x27;s cyber risks match or exceed leading frontier models.</p>
+            
+            <a href="https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+  </main>
+
+  <footer>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 5, 2026
+    <div class="archive">past days: <a href="../archive/2026-12-04.html">2026-12-04</a> · <a href="../archive/2026-12-03.html">2026-12-03</a> · <a href="../archive/2026-12-02.html">2026-12-02</a> · <a href="../archive/2026-12-01.html">2026-12-01</a> · <a href="../archive/2026-11-30.html">2026-11-30</a> · <a href="../archive/2026-11-29.html">2026-11-29</a> · <a href="../archive/2026-11-28.html">2026-11-28</a> · <a href="../archive/index.html">all briefings →</a></div>
+  </footer>
+</body>
+</html>

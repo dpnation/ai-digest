@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-05",
+  "note": "Quiet Saturday with fewer sends. Salesforce's ChatGPT tie-in and the post-quantum encryption statement showed up again but were covered earlier this week, so they're left out.",
+  "stats": {"newsletters_scanned": 17, "read_in_full": 8},
+  "top": [
+    {
+      "title": "AWS: AI systems are now the fastest-growing target for attackers, MCP servers included",
+      "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+      "source": "TLDR AI",
+      "also_in": [],
+      "summary": "AWS's honeypot network saw exploit attempts against AI systems grow about 800% from Q1 to Q3 2026, versus about 80% for other tech. The median time for an exploit to hit a newly exposed AI sensor fell from 19.5 hours in 2024 to 107 minutes, and inference servers, model gateways and MCP servers are the main targets.",
+      "why": "Hard numbers for the guardrails conversation with Security and IT: any MCP server or connector the PMM team stands up needs an owner, patching and an inventory entry, not just a one-time approval."
+    },
+    {
+      "title": "Build agents on messy data by teaching them how your people judge sources",
+      "url": "",
+      "source": "Section",
+      "also_in": [],
+      "summary": "Section's head of AI argues that waiting for clean data means never shipping agents, and lays out five patterns: start on messy human material like call transcripts, write down which source wins when systems disagree, make data cleanup the agent's first job with a person approving fixes, require citations and flagged conflicts, and benchmark against today's human process rather than perfection.",
+      "why": "A ready-made design checklist for PMM agents that read call notes, CRM fields and old positioning docs: put 'which source wins' and 'flag conflicts, don't pick' rules into each skill's instructions."
+    },
+    {
+      "title": "AUDR: an open standard for tracing what each agent run costs, and for whom",
+      "url": "https://openaudr.dev/",
+      "source": "The Deep View (sponsored)",
+      "also_in": [],
+      "summary": "Chargebee released the Agent Usage Detail Record, an open spec that ties every token, tool call and sub-agent in a run back to the person and customer account that started it, modeled on telecom call records. Adapters exist for LiteLLM, Langfuse, OpenRouter, Vercel AI SDK and Mastra, with Stigg and Lago also supporting it.",
+      "why": "Cost-per-run attribution is the missing piece for proving ROI on marketing workflows, and 'who started this, what did it touch, what did it cost' is also squarely Camunda's orchestration and auditability story."
+    }
+  ],
+  "try_this": {
+    "title": "Add a checker agent that compares every draft against the source of truth",
+    "url": "https://danicasimic.substack.com/p/how-to-build-your-first-ai-agent",
+    "how": "In a Claude Code skill that drafts content, add a final subagent whose only job is to compare each output against the approved source (messaging doc, product facts) and list any claim it can't trace. Pair it with a CLAUDE.md section splitting work into 'agent does alone', 'agent drafts, human approves' and 'human only'."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "A seven-step recipe for a first Claude Code agent",
+        "url": "https://danicasimic.substack.com/p/how-to-build-your-first-ai-agent",
+        "source": "Danica Simic",
+        "also_in": [],
+        "summary": "A no-code walkthrough: give the agent a folder, write rules in CLAUDE.md, connect apps and split tasks into what the agent does, drafts or never touches, plan first, fold corrections back into the rules, save the routine as a skill, then add subagents and a checker. It notes the same rules port to Codex via AGENTS.md.",
+        "why": "A clean template for onboarding marketers who want to build their own agent, and the CLAUDE.md-to-AGENTS.md tip helps keep workflows portable across tools."
+      },
+      {
+        "title": "Gemini API lets you change instructions mid-conversation without losing the cache",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "Developers can now swap system instructions or tools partway through a Gemini conversation without invalidating the prompt cache.",
+        "why": "Useful for multi-stage workflows (research, then draft, then review) that change rules between steps without paying to re-send long context."
+      }
+    ],
+    "governance": [
+      {
+        "title": "Anthropic on catching agents that overstep with honeytokens",
+        "url": "https://www.anthropic.com/research/honeytokens",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "Anthropic describes planting decoy data that no legitimate task should touch, then using it to detect and stop agents that try to widen their scope or escape a sandbox, as one layer among several defenses.",
+        "why": "A concrete pattern to cite when Security asks how autonomous marketing agents are kept within their assigned task."
+      }
+    ],
+    "competitive": [
+      {
+        "title": "Decagon's Arcus model targets following business procedures",
+        "url": "https://decagon.ai/blog/arcus-and-adherence-bench",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "Decagon released Arcus, a model for customer conversations that it says follows business procedures as reliably as top frontier models at high effort while responding 2-3x faster, plus a new benchmark, Adherence-Bench, to measure it.",
+        "why": "A CI signal: 'does the agent follow the process' is becoming a model-level selling point, which Camunda can contrast with enforcing the process in the orchestration layer instead of hoping the model complies."
+      }
+    ],
+    "measurement": [
+      {
+        "title": "$200 'Ultra' AI plans carry over $10,000 a month of API-priced usage",
+        "url": "",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "An analysis found that the usage bundled into Anthropic's and Google's top consumer plans would cost more than $10,000 a month at API rates.",
+        "why": "Context for cost-per-workflow math: seat-plan usage and API usage price very differently, so ROI models should say which one a workflow runs on."
+      }
+    ],
+    "enablement": [],
+    "landscape": [
+      {
+        "title": "Cognition hits a $78B valuation on $1.4B run-rate revenue",
+        "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+        "source": "TLDR AI",
+        "also_in": ["AI For Work"],
+        "summary": "The AI coding company raised over $3 billion three months after a $48 billion round, as annualized revenue grew from about $900 million in September to more than $1.4 billion.",
+        "why": ""
+      },
+      {
+        "title": "DeepSeek may stop releasing open weights for its strongest models",
+        "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756",
+        "source": "TLDR AI",
+        "also_in": ["AI For Work"],
+        "summary": "DeepSeek says it may hold back open-weight releases when a model's cyber risks match or exceed leading frontier models.",
+        "why": ""
+      }
+    ]
+  }
+}

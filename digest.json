@@ -1,111 +1,103 @@
 {
-  "date": "2026-12-04",
-  "note": "The post-quantum encryption story dominated most newsletters again today. It was covered yesterday, so it's left out here.",
-  "stats": {"newsletters_scanned": 26, "read_in_full": 9},
+  "date": "2026-12-05",
+  "note": "Quiet Saturday with fewer sends. Salesforce's ChatGPT tie-in and the post-quantum encryption statement showed up again but were covered earlier this week, so they're left out.",
+  "stats": {"newsletters_scanned": 17, "read_in_full": 8},
   "top": [
     {
-      "title": "Salesforce brings its CRM into ChatGPT and stops reporting Agentforce revenue",
-      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
-      "source": "Neatprompts",
+      "title": "AWS: AI systems are now the fastest-growing target for attackers, MCP servers included",
+      "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+      "source": "TLDR AI",
       "also_in": [],
-      "summary": "Salesforce and OpenAI launched ChatGPTforce, which lets reps query deals and hand off follow-ups inside ChatGPT under existing Salesforce and Slack permissions, with MuleSoft letting agents call existing APIs. The same week, Salesforce swapped its standalone Agentforce ARR figure for a usage count of 7.2 billion 'Agentic Work Units' while its growth slowed to about 9% excluding Informatica.",
-      "why": "A CI signal for Camunda's story: the big suite vendors now meet buyers inside every assistant (Claude, ChatGPT, Copilot, Gemini) and talk about agent work units instead of seats, so battlecards should cover where orchestration sits when the CRM's agents run inside someone else's chat."
+      "summary": "AWS's honeypot network saw exploit attempts against AI systems grow about 800% from Q1 to Q3 2026, versus about 80% for other tech. The median time for an exploit to hit a newly exposed AI sensor fell from 19.5 hours in 2024 to 107 minutes, and inference servers, model gateways and MCP servers are the main targets.",
+      "why": "Hard numbers for the guardrails conversation with Security and IT: any MCP server or connector the PMM team stands up needs an owner, patching and an inventory entry, not just a one-time approval."
     },
     {
-      "title": "B2A marketing: when the buyer is an AI agent",
-      "url": "https://www.tryprofound.com/b2a-marketing",
-      "source": "TLDR Marketing",
-      "also_in": ["Chili Piper GTM Clawllective"],
-      "summary": "Profound's research says scarcity messaging and charm pricing barely move AI shopping agents, which weigh verifiable specs, pricing and independent test results; adding a budget to the request changed the winning brand in up to 80% of categories. A separate Dentsu test of OpenAI Dots and Meta Muse found the agents rarely compared brands, got blocked by retailers, and struggled to find return policies.",
-      "why": "Technical buyers already send agents to research platforms, so Camunda's product pages, docs and comparison content need machine-readable, verifiable claims; this is a workflow worth building into content QA."
+      "title": "Build agents on messy data by teaching them how your people judge sources",
+      "url": "",
+      "source": "Section",
+      "also_in": [],
+      "summary": "Section's head of AI argues that waiting for clean data means never shipping agents, and lays out five patterns: start on messy human material like call transcripts, write down which source wins when systems disagree, make data cleanup the agent's first job with a person approving fixes, require citations and flagged conflicts, and benchmark against today's human process rather than perfection.",
+      "why": "A ready-made design checklist for PMM agents that read call notes, CRM fields and old positioning docs: put 'which source wins' and 'flag conflicts, don't pick' rules into each skill's instructions."
     },
     {
-      "title": "Amazon's memo culture is fraying as AI writes the documents",
-      "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
-      "source": "TLDR",
+      "title": "AUDR: an open standard for tracing what each agent run costs, and for whom",
+      "url": "https://openaudr.dev/",
+      "source": "The Deep View (sponsored)",
       "also_in": [],
-      "summary": "The Pragmatic Engineer reports that AI-generated six-pagers and decision docs at Amazon are eroding colleagues' trust in those documents and leading to sloppier decisions. The writing was the thinking, and outsourcing it skipped that step.",
-      "why": "A useful guardrail argument for PMM: decide which documents (positioning, launch decisions) need a human-authored core and which AI can draft, and say so in your workflow docs."
+      "summary": "Chargebee released the Agent Usage Detail Record, an open spec that ties every token, tool call and sub-agent in a run back to the person and customer account that started it, modeled on telecom call records. Adapters exist for LiteLLM, Langfuse, OpenRouter, Vercel AI SDK and Mastra, with Stigg and Lago also supporting it.",
+      "why": "Cost-per-run attribution is the missing piece for proving ROI on marketing workflows, and 'who started this, what did it touch, what did it cost' is also squarely Camunda's orchestration and auditability story."
     }
   ],
   "try_this": {
-    "title": "Theme-tag open-text feedback with a fixed codebook",
-    "url": "https://app.therundown.ai/guides/turn-survey-comments-into-a-chart-with-ai",
-    "how": "Paste ID plus answer columns into Claude, ask for 5-7 themes with one-line definitions, then have it return only an ID/Theme table; count with COUNTIF and chart it. Save the theme list so the next round of AI-tool feedback or sales-enablement surveys is tagged the same way and trends line up."
+    "title": "Add a checker agent that compares every draft against the source of truth",
+    "url": "https://danicasimic.substack.com/p/how-to-build-your-first-ai-agent",
+    "how": "In a Claude Code skill that drafts content, add a final subagent whose only job is to compare each output against the approved source (messaging doc, product facts) and list any claim it can't trace. Pair it with a CLAUDE.md section splitting work into 'agent does alone', 'agent drafts, human approves' and 'human only'."
   },
   "sections": {
     "workflows": [
       {
-        "title": "Build memory skills before channel skills",
-        "url": "",
-        "source": "Webprofits",
+        "title": "A seven-step recipe for a first Claude Code agent",
+        "url": "https://danicasimic.substack.com/p/how-to-build-your-first-ai-agent",
+        "source": "Danica Simic",
         "also_in": [],
-        "summary": "An agency describes building Claude Code skills in a set order: brand enrichment, an evidence-based style guide drawn from winning ads, and product enrichment first, then channel skills like landing pages and email on top. Their 'make that a skill' step turns a corrected one-off request into a one-line repeatable job.",
-        "why": "A clean architecture pattern for a PMM skills library: shared context skills (positioning, personas, competitors) as the foundation every output skill reads from."
+        "summary": "A no-code walkthrough: give the agent a folder, write rules in CLAUDE.md, connect apps and split tasks into what the agent does, drafts or never touches, plan first, fold corrections back into the rules, save the routine as a skill, then add subagents and a checker. It notes the same rules port to Codex via AGENTS.md.",
+        "why": "A clean template for onboarding marketers who want to build their own agent, and the CLAUDE.md-to-AGENTS.md tip helps keep workflows portable across tools."
       },
       {
-        "title": "Figma's canvas now works inside ChatGPT",
-        "url": "https://help.figma.com/hc/en-us/articles/35326636109975-Use-ChatGPT-with-FigJam-and-Slides",
-        "source": "Neatprompts",
+        "title": "Gemini API lets you change instructions mid-conversation without losing the cache",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "source": "TLDR AI",
         "also_in": [],
-        "summary": "Paid ChatGPT users can collaborate on a Figma canvas in real time and select elements to give the model context, for first drafts of pages or decks without leaving chat.",
-        "why": "Another design tool landing inside assistants; worth checking whether the same works for Camunda's design team through Claude connectors."
-      },
-      {
-        "title": "Keep a portable 'About Me' context file",
-        "url": "https://www.youtube.com/watch?v=4aOeju76me4",
-        "source": "The Rundown AI",
-        "also_in": [],
-        "summary": "Ask your main assistant to write an About Me document from what it knows, fill gaps by answering its questions, and store the result as a file you own so any new tool starts with your context.",
-        "why": "The same idea scales to a team: a versioned PMM context file that any agent or skill loads first."
+        "summary": "Developers can now swap system instructions or tools partway through a Gemini conversation without invalidating the prompt cache.",
+        "why": "Useful for multi-stage workflows (research, then draft, then review) that change rules between steps without paying to re-send long context."
       }
     ],
     "governance": [
       {
-        "title": "Customer trust in AI breaks on stale data, not the bot",
-        "url": "https://newsletter.theaireport.ai/p/amazons-ex-vp-on-why-customers-stop-trusting-ai",
-        "source": "The AI Report",
+        "title": "Anthropic on catching agents that overstep with honeytokens",
+        "url": "https://www.anthropic.com/research/honeytokens",
+        "source": "TLDR AI",
         "also_in": [],
-        "summary": "A former Amazon customer-ops VP describes a chatbot and a human agent giving the same wrong answer because both drew on outdated policies. Her advice: fix source data first, measure results per channel, and hand high-stakes cases to people.",
-        "why": "Applies directly to AI-generated sales content: the guardrail is keeping the source messaging docs current, with a named owner."
-      },
-      {
-        "title": "DoorDash discloses an AI-assisted data breach",
-        "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
-        "source": "The Rundown AI",
-        "also_in": [],
-        "summary": "DoorDash said attackers used AI in a November intrusion that exposed customers' names, emails, phone numbers and addresses in the U.S., Canada and Australia.",
-        "why": ""
+        "summary": "Anthropic describes planting decoy data that no legitimate task should touch, then using it to detect and stop agents that try to widen their scope or escape a sandbox, as one layer among several defenses.",
+        "why": "A concrete pattern to cite when Security asks how autonomous marketing agents are kept within their assigned task."
       }
     ],
     "competitive": [
       {
-        "title": "Usage pricing is winning the AI trade over seats",
-        "url": "https://www.theinformation.com/newsletters/applied-ai/snowflake-winning-ai-trade-salesforce",
-        "source": "Neatprompts",
+        "title": "Decagon's Arcus model targets following business procedures",
+        "url": "https://decagon.ai/blog/arcus-and-adherence-bench",
+        "source": "TLDR AI",
         "also_in": [],
-        "summary": "Snowflake's product revenue grew 45% for a fourth straight quarter of acceleration, since every AI query bills on usage; Salesforce, mostly per-seat, guided to 8-10% growth and its stock fell about 10%.",
-        "why": "Good evidence for Camunda's pricing story and for CI on how neighbors package agentic work."
+        "summary": "Decagon released Arcus, a model for customer conversations that it says follows business procedures as reliably as top frontier models at high effort while responding 2-3x faster, plus a new benchmark, Adherence-Bench, to measure it.",
+        "why": "A CI signal: 'does the agent follow the process' is becoming a model-level selling point, which Camunda can contrast with enforcing the process in the orchestration layer instead of hoping the model complies."
       }
     ],
     "measurement": [
       {
-        "title": "Search Console adds AI search impressions and clicks",
-        "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
-        "source": "TLDR Marketing",
+        "title": "$200 'Ultra' AI plans carry over $10,000 a month of API-priced usage",
+        "url": "",
+        "source": "TLDR AI",
         "also_in": [],
-        "summary": "Google is adding reports on your share of AI search impressions and clicks from AI Overviews, AI Mode and Discover, plus property groups that combine site and social channels.",
-        "why": "Gives a first-party metric for AI visibility to pair with the B2A work above."
+        "summary": "An analysis found that the usage bundled into Anthropic's and Google's top consumer plans would cost more than $10,000 a month at API rates.",
+        "why": "Context for cost-per-workflow math: seat-plan usage and API usage price very differently, so ROI models should say which one a workflow runs on."
       }
     ],
     "enablement": [],
     "landscape": [
       {
-        "title": "OpenAI falls about 20% short of its Q4 revenue plan",
-        "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-        "source": "TLDR",
-        "also_in": [],
-        "summary": "OpenAI ended November at $50 billion in annualized revenue, nearly 20% below its internal target, and plans vertical models such as cybersecurity and a wider ChatGPT ads rollout, which already runs at $3 billion a year.",
+        "title": "Cognition hits a $78B valuation on $1.4B run-rate revenue",
+        "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+        "source": "TLDR AI",
+        "also_in": ["AI For Work"],
+        "summary": "The AI coding company raised over $3 billion three months after a $48 billion round, as annualized revenue grew from about $900 million in September to more than $1.4 billion.",
+        "why": ""
+      },
+      {
+        "title": "DeepSeek may stop releasing open weights for its strongest models",
+        "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756",
+        "source": "TLDR AI",
+        "also_in": ["AI For Work"],
+        "summary": "DeepSeek says it may hold back open-weight releases when a model's cyber risks match or exceed leading frontier models.",
         "why": ""
       }
     ]
