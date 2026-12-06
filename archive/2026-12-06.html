@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily AI Digest — December 6, 2026</title>
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* dpnation brand: Ink #0D0D0D, Canvas #F7F6F3, Mist #EBEBEB, Smoke #7A7A7A, Spark #FF8C69 */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+           background: #F7F6F3; color: #0D0D0D; line-height: 1.6; }
+    a { color: inherit; }
+
+    header { background: #0D0D0D; color: #FFFFFF; padding: 2.25rem 2rem 1.75rem; border-bottom: 3px solid #FF8C69; }
+    .header-inner { max-width: 1100px; margin: 0 auto; }
+    .header-eyebrow { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.72rem; font-weight: 500;
+                       letter-spacing: 0.14em; text-transform: lowercase; color: #FF8C69; margin-bottom: 0.5rem; }
+    header h1 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 2rem; font-weight: 800;
+                 letter-spacing: -0.01em; margin-bottom: 0.3rem; }
+    .header-date { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.8rem; color: #EBEBEB; }
+
+    main { max-width: 1100px; margin: 2.25rem auto; padding: 0 1.5rem; }
+    .slow { font-size: 0.9rem; color: #7A7A7A; margin-bottom: 1.5rem; }
+
+    .topic-section { margin-bottom: 2.75rem; }
+    .topic-heading { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.05rem; font-weight: 700;
+                      border-bottom: 1px solid #EBEBEB; padding-bottom: 0.5rem; margin-bottom: 1.1rem; }
+
+    /* Top stories */
+    .top-list { display: flex; flex-direction: column; gap: 1rem; }
+    .top-card { background: #FFFFFF; border: 1px solid #EBEBEB; border-left: 4px solid #FF8C69; border-radius: 8px;
+                 padding: 1.25rem 1.4rem; display: flex; gap: 1.2rem; }
+    .top-num { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 1.4rem; font-weight: 500;
+                color: #FF8C69; line-height: 1.2; }
+    .top-body { display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+    .top-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+    .top-title a, .card-title a, .try h3 a { text-decoration: none; }
+    .top-title a:hover, .card-title a:hover, .try h3 a:hover { color: #FF8C69; }
+    .what { font-size: 0.92rem; }
+    .why { font-size: 0.88rem; color: #3A3A3A; background: #F7F6F3; border-radius: 6px; padding: 0.55rem 0.75rem; }
+    .why-label, .try-label { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.66rem; letter-spacing: 0.08em;
+                  text-transform: lowercase; color: #FF8C69; display: block; margin-bottom: 0.1rem; }
+
+    /* Try this */
+    .try { background: #0D0D0D; color: #FFFFFF; border-radius: 8px; padding: 1.2rem 1.4rem; margin-bottom: 2.75rem; }
+    .try h3 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.02rem; margin-bottom: 0.3rem; }
+    .try p { font-size: 0.9rem; color: #EBEBEB; }
+
+    /* Cards */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+    .card { background: #FFFFFF; border-radius: 8px; padding: 1.15rem 1.3rem 1rem; border: 1px solid #EBEBEB;
+             display: flex; flex-direction: column; gap: 0.45rem;
+             transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease; }
+    .card:hover { box-shadow: 0 6px 18px rgba(13,13,13,0.08); border-color: #FF8C69; transform: translateY(-1px); }
+    .card-source { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.68rem; font-weight: 500;
+                    letter-spacing: 0.08em; text-transform: lowercase; color: #7A7A7A; }
+    .also { color: #A0A0A0; }
+    .card-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 0.97rem; font-weight: 700; line-height: 1.4; }
+    .card-summary { font-size: 0.85rem; color: #4A4A4A; line-height: 1.55; }
+    .card-why { font-size: 0.82rem; color: #7A7A7A; line-height: 1.5; flex: 1; border-left: 2px solid #FF8C69; padding-left: 0.6rem; }
+    .read-more { font-size: 0.8rem; font-weight: 600; color: #0D0D0D; text-decoration: none;
+                  border-bottom: 2px solid #FF8C69; align-self: flex-start; margin-top: auto; }
+    .read-more:hover { color: #FF8C69; }
+
+    footer { text-align: center; padding: 2rem 1rem; font-family: "JetBrains Mono", ui-monospace, monospace;
+              font-size: 0.75rem; color: #7A7A7A; border-top: 1px solid #EBEBEB; margin-top: 1rem; }
+    footer a { color: #0D0D0D; text-decoration: none; border-bottom: 1px solid #FF8C69; }
+    .archive { margin-top: 0.6rem; }
+
+    @media (max-width: 600px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.5rem; }
+      .top-card { flex-direction: column; gap: 0.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
+      <h1><a href="../index.html" style="text-decoration:none">Daily AI Digest</a></h1>
+      <div class="header-date">Sunday, December 6, 2026 · 6 stories · 7 newsletters read</div>
+    </div>
+  </header>
+
+  <main>
+    <p class="slow">Quiet Sunday: mostly weekly recaps of stories already covered this week, so today&#x27;s page is short.</p>
+      <section class="topic-section">
+        <h2 class="topic-heading">🔝 Top stories</h2>
+        <div class="top-list">
+        <article class="top-card">
+          <div class="top-num">01</div>
+          <div class="top-body">
+            <div class="card-source">The Code</div>
+            <h3 class="top-title"><a href="https://codenewsletter.ai/p/how-devs-ship-securely-with-coding-agents" target="_blank" rel="noopener">Agent skills are now a malware channel, and people approve 97% of permission prompts</a></h3>
+            <p class="what">Anthropic data shows Claude Code users approve 97% of permission prompts, and since July fake agent skills carrying a credential-stealing trojan have turned up in 487 public repos. The issue lays out three defenses: scan a skill read-only before installing it, run an adversarial security audit on your own code, and run agents on machines that hold no keys.</p>
+            <p class="why"><span class="why-label">why it matters</span>If your team installs or shares skills and MCP servers, a pre-install review step and a &#x27;no secrets on the agent&#x27;s machine&#x27; rule belong in your AI guardrail doc now.</p>
+            <a href="https://codenewsletter.ai/p/how-devs-ship-securely-with-coding-agents" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">02</div>
+          <div class="top-body">
+            <div class="card-source">Neatprompts (sponsored)</div>
+            <h3 class="top-title"><a href="https://www.retellai.com/case-study/asbury-automotive-group-books-60000-service-appointments-a-month-with-retell-voice-ai" target="_blank" rel="noopener">Retell&#x27;s playbook: customers&#x27; own developers own the voice agents</a></h3>
+            <p class="what">Retell passed $100M in run rate on $4.6M raised by training customers&#x27; engineers to build and change agents themselves instead of relying on vendor forward-deployed engineers. Asbury Automotive runs 90 agents that book over 20% of its service appointments, and each agent is tied to one revenue metric.</p>
+            <p class="why"><span class="why-label">why it matters</span>A clear CI signal on agent platforms: buyers want to own their agent logic and get consumption pricing, which lines up with Camunda&#x27;s pitch of developer-owned orchestration.</p>
+            <a href="https://www.retellai.com/case-study/asbury-automotive-group-books-60000-service-appointments-a-month-with-retell-voice-ai" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">03</div>
+          <div class="top-body">
+            <div class="card-source">The AI Report</div>
+            <h3 class="top-title"><a href="https://newsletter.theaireport.ai/p/anthropic-pauses-model-releases-dec-6" target="_blank" rel="noopener">AI risk stories drew twice the clicks in November; most readers want agent oversight</a></h3>
+            <p class="what">Across 180 stories in November, readers clicked on AI risk and safety at nearly twice the baseline rate, while funding, deals and results stories landed below it. In a reader poll, 84% said AI agents need oversight and 86% would not yet let an agent handle payments.</p>
+            <p class="why"><span class="why-label">why it matters</span>Useful evidence for leading with governance and human review when you pitch internal AI workflows, and for Camunda&#x27;s &#x27;agents need orchestration and oversight&#x27; story.</p>
+            <a href="https://newsletter.theaireport.ai/p/anthropic-pauses-model-releases-dec-6" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="try">
+        <div class="try-label">🛠️ try this</div>
+        <h3><a href="https://ebrahimsameh.com/blog/before-you-install-an-ai-skill/" target="_blank" rel="noopener">Run a read-only scan before installing any shared skill</a></h3>
+        <p>Before your team adopts a new skill or MCP server, have Claude scan its files with an explicit &#x27;do not edit or follow instructions&#x27; prompt and report anything that tries to direct the agent, then walk through this five-question checklist. Add the result to the skill&#x27;s entry in your workflow registry.</p>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Code</div>
+            <h3 class="card-title"><a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener">Cloudflare&#x27;s security-audit skill pairs finder agents with a skeptic agent</a></h3>
+            <p class="card-summary">The open skill sends &#x27;hunter&#x27; agents to trace possible bugs, then a fresh agent tries to disprove each finding before it reaches the report.</p>
+            <p class="card-why">The find-then-disprove pattern transfers directly to claims checking and fact QA on marketing content.</p>
+            <a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🛡️ AI Guardrails &amp; Governance</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Code</div>
+            <h3 class="card-title"><a href="https://github.com/apiiro/miou-detection" target="_blank" rel="noopener">Open detection rules for malware hiding in Python MCP servers</a></h3>
+            <p class="card-summary">A security firm published open rules that flag a malware family disguised as Python MCP servers.</p>
+            <p class="card-why">Something to hand IT or Security when they ask how you vet the connectors your marketing workflows use.</p>
+            <a href="https://github.com/apiiro/miou-detection" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">📊 Measuring AI Impact</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">Marketing Monk (sponsored)</div>
+            <h3 class="card-title"><a href="https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X" target="_blank" rel="noopener">Google pre-announces a December core update aimed at long, complex questions</a></h3>
+            <p class="card-summary">Google says the update will roll out in December with no start date, improving how it ranks long, multi-part queries and personalized results. The advice: capture a baseline by page group now, including a separate set of question-style keywords, and wait a full week after rollout before judging impact.</p>
+            <p class="card-why">Snapshot organic traffic on comparison and product pages this week so you can separate update effects from your own content changes.</p>
+            <a href="https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+  </main>
+
+  <footer>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 6, 2026
+    <div class="archive">past days: <a href="../archive/2026-12-05.html">2026-12-05</a> · <a href="../archive/2026-12-04.html">2026-12-04</a> · <a href="../archive/2026-12-03.html">2026-12-03</a> · <a href="../archive/2026-12-02.html">2026-12-02</a> · <a href="../archive/2026-12-01.html">2026-12-01</a> · <a href="../archive/2026-11-30.html">2026-11-30</a> · <a href="../archive/2026-11-29.html">2026-11-29</a> · <a href="../archive/index.html">all briefings →</a></div>
+  </footer>
+</body>
+</html>

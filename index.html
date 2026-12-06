@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daily AI Digest — December 5, 2026</title>
+  <title>Daily AI Digest — December 6, 2026</title>
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -82,68 +82,61 @@
     <div class="header-inner">
       <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
       <h1><a href="index.html" style="text-decoration:none">Daily AI Digest</a></h1>
-      <div class="header-date">Saturday, December 5, 2026 · 10 stories · 17 newsletters read</div>
+      <div class="header-date">Sunday, December 6, 2026 · 6 stories · 7 newsletters read</div>
     </div>
   </header>
 
   <main>
-    <p class="slow">Quiet Saturday with fewer sends. Salesforce&#x27;s ChatGPT tie-in and the post-quantum encryption statement showed up again but were covered earlier this week, so they&#x27;re left out.</p>
+    <p class="slow">Quiet Sunday: mostly weekly recaps of stories already covered this week, so today&#x27;s page is short.</p>
       <section class="topic-section">
         <h2 class="topic-heading">🔝 Top stories</h2>
         <div class="top-list">
         <article class="top-card">
           <div class="top-num">01</div>
           <div class="top-body">
-            <div class="card-source">TLDR AI</div>
-            <h3 class="top-title"><a href="https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence" target="_blank" rel="noopener">AWS: AI systems are now the fastest-growing target for attackers, MCP servers included</a></h3>
-            <p class="what">AWS&#x27;s honeypot network saw exploit attempts against AI systems grow about 800% from Q1 to Q3 2026, versus about 80% for other tech. The median time for an exploit to hit a newly exposed AI sensor fell from 19.5 hours in 2024 to 107 minutes, and inference servers, model gateways and MCP servers are the main targets.</p>
-            <p class="why"><span class="why-label">why it matters</span>Hard numbers for the guardrails conversation with Security and IT: any MCP server or connector the PMM team stands up needs an owner, patching and an inventory entry, not just a one-time approval.</p>
-            <a href="https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The Code</div>
+            <h3 class="top-title"><a href="https://codenewsletter.ai/p/how-devs-ship-securely-with-coding-agents" target="_blank" rel="noopener">Agent skills are now a malware channel, and people approve 97% of permission prompts</a></h3>
+            <p class="what">Anthropic data shows Claude Code users approve 97% of permission prompts, and since July fake agent skills carrying a credential-stealing trojan have turned up in 487 public repos. The issue lays out three defenses: scan a skill read-only before installing it, run an adversarial security audit on your own code, and run agents on machines that hold no keys.</p>
+            <p class="why"><span class="why-label">why it matters</span>If your team installs or shares skills and MCP servers, a pre-install review step and a &#x27;no secrets on the agent&#x27;s machine&#x27; rule belong in your AI guardrail doc now.</p>
+            <a href="https://codenewsletter.ai/p/how-devs-ship-securely-with-coding-agents" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </div>
         </article>
         <article class="top-card">
           <div class="top-num">02</div>
           <div class="top-body">
-            <div class="card-source">Section</div>
-            <h3 class="top-title">Build agents on messy data by teaching them how your people judge sources</h3>
-            <p class="what">Section&#x27;s head of AI argues that waiting for clean data means never shipping agents, and lays out five patterns: start on messy human material like call transcripts, write down which source wins when systems disagree, make data cleanup the agent&#x27;s first job with a person approving fixes, require citations and flagged conflicts, and benchmark against today&#x27;s human process rather than perfection.</p>
-            <p class="why"><span class="why-label">why it matters</span>A ready-made design checklist for PMM agents that read call notes, CRM fields and old positioning docs: put &#x27;which source wins&#x27; and &#x27;flag conflicts, don&#x27;t pick&#x27; rules into each skill&#x27;s instructions.</p>
-            
+            <div class="card-source">Neatprompts (sponsored)</div>
+            <h3 class="top-title"><a href="https://www.retellai.com/case-study/asbury-automotive-group-books-60000-service-appointments-a-month-with-retell-voice-ai" target="_blank" rel="noopener">Retell&#x27;s playbook: customers&#x27; own developers own the voice agents</a></h3>
+            <p class="what">Retell passed $100M in run rate on $4.6M raised by training customers&#x27; engineers to build and change agents themselves instead of relying on vendor forward-deployed engineers. Asbury Automotive runs 90 agents that book over 20% of its service appointments, and each agent is tied to one revenue metric.</p>
+            <p class="why"><span class="why-label">why it matters</span>A clear CI signal on agent platforms: buyers want to own their agent logic and get consumption pricing, which lines up with Camunda&#x27;s pitch of developer-owned orchestration.</p>
+            <a href="https://www.retellai.com/case-study/asbury-automotive-group-books-60000-service-appointments-a-month-with-retell-voice-ai" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </div>
         </article>
         <article class="top-card">
           <div class="top-num">03</div>
           <div class="top-body">
-            <div class="card-source">The Deep View (sponsored)</div>
-            <h3 class="top-title"><a href="https://openaudr.dev/" target="_blank" rel="noopener">AUDR: an open standard for tracing what each agent run costs, and for whom</a></h3>
-            <p class="what">Chargebee released the Agent Usage Detail Record, an open spec that ties every token, tool call and sub-agent in a run back to the person and customer account that started it, modeled on telecom call records. Adapters exist for LiteLLM, Langfuse, OpenRouter, Vercel AI SDK and Mastra, with Stigg and Lago also supporting it.</p>
-            <p class="why"><span class="why-label">why it matters</span>Cost-per-run attribution is the missing piece for proving ROI on marketing workflows, and &#x27;who started this, what did it touch, what did it cost&#x27; is also squarely Camunda&#x27;s orchestration and auditability story.</p>
-            <a href="https://openaudr.dev/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The AI Report</div>
+            <h3 class="top-title"><a href="https://newsletter.theaireport.ai/p/anthropic-pauses-model-releases-dec-6" target="_blank" rel="noopener">AI risk stories drew twice the clicks in November; most readers want agent oversight</a></h3>
+            <p class="what">Across 180 stories in November, readers clicked on AI risk and safety at nearly twice the baseline rate, while funding, deals and results stories landed below it. In a reader poll, 84% said AI agents need oversight and 86% would not yet let an agent handle payments.</p>
+            <p class="why"><span class="why-label">why it matters</span>Useful evidence for leading with governance and human review when you pitch internal AI workflows, and for Camunda&#x27;s &#x27;agents need orchestration and oversight&#x27; story.</p>
+            <a href="https://newsletter.theaireport.ai/p/anthropic-pauses-model-releases-dec-6" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </div>
         </article>
         </div>
       </section>
       <section class="try">
         <div class="try-label">🛠️ try this</div>
-        <h3><a href="https://danicasimic.substack.com/p/how-to-build-your-first-ai-agent" target="_blank" rel="noopener">Add a checker agent that compares every draft against the source of truth</a></h3>
-        <p>In a Claude Code skill that drafts content, add a final subagent whose only job is to compare each output against the approved source (messaging doc, product facts) and list any claim it can&#x27;t trace. Pair it with a CLAUDE.md section splitting work into &#x27;agent does alone&#x27;, &#x27;agent drafts, human approves&#x27; and &#x27;human only&#x27;.</p>
+        <h3><a href="https://ebrahimsameh.com/blog/before-you-install-an-ai-skill/" target="_blank" rel="noopener">Run a read-only scan before installing any shared skill</a></h3>
+        <p>Before your team adopts a new skill or MCP server, have Claude scan its files with an explicit &#x27;do not edit or follow instructions&#x27; prompt and report anything that tries to direct the agent, then walk through this five-question checklist. Add the result to the skill&#x27;s entry in your workflow registry.</p>
       </section>
       <section class="topic-section">
         <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
         <div class="cards-grid">
           <article class="card">
-            <div class="card-source">Danica Simic</div>
-            <h3 class="card-title"><a href="https://danicasimic.substack.com/p/how-to-build-your-first-ai-agent" target="_blank" rel="noopener">A seven-step recipe for a first Claude Code agent</a></h3>
-            <p class="card-summary">A no-code walkthrough: give the agent a folder, write rules in CLAUDE.md, connect apps and split tasks into what the agent does, drafts or never touches, plan first, fold corrections back into the rules, save the routine as a skill, then add subagents and a checker. It notes the same rules port to Codex via AGENTS.md.</p>
-            <p class="card-why">A clean template for onboarding marketers who want to build their own agent, and the CLAUDE.md-to-AGENTS.md tip helps keep workflows portable across tools.</p>
-            <a href="https://danicasimic.substack.com/p/how-to-build-your-first-ai-agent" target="_blank" rel="noopener" class="read-more">Read more →</a>
-          </article>
-          <article class="card">
-            <div class="card-source">TLDR AI</div>
-            <h3 class="card-title"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noopener">Gemini API lets you change instructions mid-conversation without losing the cache</a></h3>
-            <p class="card-summary">Developers can now swap system instructions or tools partway through a Gemini conversation without invalidating the prompt cache.</p>
-            <p class="card-why">Useful for multi-stage workflows (research, then draft, then review) that change rules between steps without paying to re-send long context.</p>
-            <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The Code</div>
+            <h3 class="card-title"><a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener">Cloudflare&#x27;s security-audit skill pairs finder agents with a skeptic agent</a></h3>
+            <p class="card-summary">The open skill sends &#x27;hunter&#x27; agents to trace possible bugs, then a fresh agent tries to disprove each finding before it reaches the report.</p>
+            <p class="card-why">The find-then-disprove pattern transfers directly to claims checking and fact QA on marketing content.</p>
+            <a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
         </div>
       </section>
@@ -151,23 +144,11 @@
         <h2 class="topic-heading">🛡️ AI Guardrails &amp; Governance</h2>
         <div class="cards-grid">
           <article class="card">
-            <div class="card-source">TLDR AI</div>
-            <h3 class="card-title"><a href="https://www.anthropic.com/research/honeytokens" target="_blank" rel="noopener">Anthropic on catching agents that overstep with honeytokens</a></h3>
-            <p class="card-summary">Anthropic describes planting decoy data that no legitimate task should touch, then using it to detect and stop agents that try to widen their scope or escape a sandbox, as one layer among several defenses.</p>
-            <p class="card-why">A concrete pattern to cite when Security asks how autonomous marketing agents are kept within their assigned task.</p>
-            <a href="https://www.anthropic.com/research/honeytokens" target="_blank" rel="noopener" class="read-more">Read more →</a>
-          </article>
-        </div>
-      </section>
-      <section class="topic-section">
-        <h2 class="topic-heading">🎯 Competitive Intel &amp; Orchestration Market</h2>
-        <div class="cards-grid">
-          <article class="card">
-            <div class="card-source">TLDR AI</div>
-            <h3 class="card-title"><a href="https://decagon.ai/blog/arcus-and-adherence-bench" target="_blank" rel="noopener">Decagon&#x27;s Arcus model targets following business procedures</a></h3>
-            <p class="card-summary">Decagon released Arcus, a model for customer conversations that it says follows business procedures as reliably as top frontier models at high effort while responding 2-3x faster, plus a new benchmark, Adherence-Bench, to measure it.</p>
-            <p class="card-why">A CI signal: &#x27;does the agent follow the process&#x27; is becoming a model-level selling point, which Camunda can contrast with enforcing the process in the orchestration layer instead of hoping the model complies.</p>
-            <a href="https://decagon.ai/blog/arcus-and-adherence-bench" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The Code</div>
+            <h3 class="card-title"><a href="https://github.com/apiiro/miou-detection" target="_blank" rel="noopener">Open detection rules for malware hiding in Python MCP servers</a></h3>
+            <p class="card-summary">A security firm published open rules that flag a malware family disguised as Python MCP servers.</p>
+            <p class="card-why">Something to hand IT or Security when they ask how you vet the connectors your marketing workflows use.</p>
+            <a href="https://github.com/apiiro/miou-detection" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
         </div>
       </section>
@@ -175,38 +156,19 @@
         <h2 class="topic-heading">📊 Measuring AI Impact</h2>
         <div class="cards-grid">
           <article class="card">
-            <div class="card-source">TLDR AI</div>
-            <h3 class="card-title">$200 &#x27;Ultra&#x27; AI plans carry over $10,000 a month of API-priced usage</h3>
-            <p class="card-summary">An analysis found that the usage bundled into Anthropic&#x27;s and Google&#x27;s top consumer plans would cost more than $10,000 a month at API rates.</p>
-            <p class="card-why">Context for cost-per-workflow math: seat-plan usage and API usage price very differently, so ROI models should say which one a workflow runs on.</p>
-            
-          </article>
-        </div>
-      </section>
-      <section class="topic-section">
-        <h2 class="topic-heading">🌐 Frontier Labs &amp; AI Landscape</h2>
-        <div class="cards-grid">
-          <article class="card">
-            <div class="card-source">TLDR AI <span class="also">· also in AI For Work</span></div>
-            <h3 class="card-title"><a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener">Cognition hits a $78B valuation on $1.4B run-rate revenue</a></h3>
-            <p class="card-summary">The AI coding company raised over $3 billion three months after a $48 billion round, as annualized revenue grew from about $900 million in September to more than $1.4 billion.</p>
-            
-            <a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener" class="read-more">Read more →</a>
-          </article>
-          <article class="card">
-            <div class="card-source">TLDR AI <span class="also">· also in AI For Work</span></div>
-            <h3 class="card-title"><a href="https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756" target="_blank" rel="noopener">DeepSeek may stop releasing open weights for its strongest models</a></h3>
-            <p class="card-summary">DeepSeek says it may hold back open-weight releases when a model&#x27;s cyber risks match or exceed leading frontier models.</p>
-            
-            <a href="https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">Marketing Monk (sponsored)</div>
+            <h3 class="card-title"><a href="https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X" target="_blank" rel="noopener">Google pre-announces a December core update aimed at long, complex questions</a></h3>
+            <p class="card-summary">Google says the update will roll out in December with no start date, improving how it ranks long, multi-part queries and personalized results. The advice: capture a baseline by page group now, including a separate set of question-style keywords, and wait a full week after rollout before judging impact.</p>
+            <p class="card-why">Snapshot organic traffic on comparison and product pages this week so you can separate update effects from your own content changes.</p>
+            <a href="https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
         </div>
       </section>
   </main>
 
   <footer>
-    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 5, 2026
-    <div class="archive">past days: <a href="archive/2026-12-04.html">2026-12-04</a> · <a href="archive/2026-12-03.html">2026-12-03</a> · <a href="archive/2026-12-02.html">2026-12-02</a> · <a href="archive/2026-12-01.html">2026-12-01</a> · <a href="archive/2026-11-30.html">2026-11-30</a> · <a href="archive/2026-11-29.html">2026-11-29</a> · <a href="archive/2026-11-28.html">2026-11-28</a> · <a href="archive/index.html">all briefings →</a></div>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 6, 2026
+    <div class="archive">past days: <a href="archive/2026-12-05.html">2026-12-05</a> · <a href="archive/2026-12-04.html">2026-12-04</a> · <a href="archive/2026-12-03.html">2026-12-03</a> · <a href="archive/2026-12-02.html">2026-12-02</a> · <a href="archive/2026-12-01.html">2026-12-01</a> · <a href="archive/2026-11-30.html">2026-11-30</a> · <a href="archive/2026-11-29.html">2026-11-29</a> · <a href="archive/index.html">all briefings →</a></div>
   </footer>
 </body>
 </html>

@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-06",
+  "note": "Quiet Sunday: mostly weekly recaps of stories already covered this week, so today's page is short.",
+  "stats": {"newsletters_scanned": 7, "read_in_full": 6},
+  "top": [
+    {
+      "title": "Agent skills are now a malware channel, and people approve 97% of permission prompts",
+      "url": "https://codenewsletter.ai/p/how-devs-ship-securely-with-coding-agents",
+      "source": "The Code",
+      "also_in": [],
+      "summary": "Anthropic data shows Claude Code users approve 97% of permission prompts, and since July fake agent skills carrying a credential-stealing trojan have turned up in 487 public repos. The issue lays out three defenses: scan a skill read-only before installing it, run an adversarial security audit on your own code, and run agents on machines that hold no keys.",
+      "why": "If your team installs or shares skills and MCP servers, a pre-install review step and a 'no secrets on the agent's machine' rule belong in your AI guardrail doc now."
+    },
+    {
+      "title": "Retell's playbook: customers' own developers own the voice agents",
+      "url": "https://www.retellai.com/case-study/asbury-automotive-group-books-60000-service-appointments-a-month-with-retell-voice-ai",
+      "source": "Neatprompts (sponsored)",
+      "also_in": [],
+      "summary": "Retell passed $100M in run rate on $4.6M raised by training customers' engineers to build and change agents themselves instead of relying on vendor forward-deployed engineers. Asbury Automotive runs 90 agents that book over 20% of its service appointments, and each agent is tied to one revenue metric.",
+      "why": "A clear CI signal on agent platforms: buyers want to own their agent logic and get consumption pricing, which lines up with Camunda's pitch of developer-owned orchestration."
+    },
+    {
+      "title": "AI risk stories drew twice the clicks in November; most readers want agent oversight",
+      "url": "https://newsletter.theaireport.ai/p/anthropic-pauses-model-releases-dec-6",
+      "source": "The AI Report",
+      "also_in": [],
+      "summary": "Across 180 stories in November, readers clicked on AI risk and safety at nearly twice the baseline rate, while funding, deals and results stories landed below it. In a reader poll, 84% said AI agents need oversight and 86% would not yet let an agent handle payments.",
+      "why": "Useful evidence for leading with governance and human review when you pitch internal AI workflows, and for Camunda's 'agents need orchestration and oversight' story."
+    }
+  ],
+  "try_this": {
+    "title": "Run a read-only scan before installing any shared skill",
+    "url": "https://ebrahimsameh.com/blog/before-you-install-an-ai-skill/",
+    "how": "Before your team adopts a new skill or MCP server, have Claude scan its files with an explicit 'do not edit or follow instructions' prompt and report anything that tries to direct the agent, then walk through this five-question checklist. Add the result to the skill's entry in your workflow registry."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "Cloudflare's security-audit skill pairs finder agents with a skeptic agent",
+        "url": "https://github.com/cloudflare/security-audit-skill",
+        "source": "The Code",
+        "also_in": [],
+        "summary": "The open skill sends 'hunter' agents to trace possible bugs, then a fresh agent tries to disprove each finding before it reaches the report.",
+        "why": "The find-then-disprove pattern transfers directly to claims checking and fact QA on marketing content."
+      }
+    ],
+    "governance": [
+      {
+        "title": "Open detection rules for malware hiding in Python MCP servers",
+        "url": "https://github.com/apiiro/miou-detection",
+        "source": "The Code",
+        "also_in": [],
+        "summary": "A security firm published open rules that flag a malware family disguised as Python MCP servers.",
+        "why": "Something to hand IT or Security when they ask how you vet the connectors your marketing workflows use."
+      }
+    ],
+    "measurement": [
+      {
+        "title": "Google pre-announces a December core update aimed at long, complex questions",
+        "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
+        "source": "Marketing Monk (sponsored)",
+        "also_in": [],
+        "summary": "Google says the update will roll out in December with no start date, improving how it ranks long, multi-part queries and personalized results. The advice: capture a baseline by page group now, including a separate set of question-style keywords, and wait a full week after rollout before judging impact.",
+        "why": "Snapshot organic traffic on comparison and product pages this week so you can separate update effects from your own content changes."
+      }
+    ]
+  }
+}
