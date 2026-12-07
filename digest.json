@@ -1,67 +1,112 @@
 {
-  "date": "2026-12-06",
-  "note": "Quiet Sunday: mostly weekly recaps of stories already covered this week, so today's page is short.",
-  "stats": {"newsletters_scanned": 7, "read_in_full": 6},
+  "date": "2026-12-07",
+  "note": "",
+  "stats": {"newsletters_scanned": 31, "read_in_full": 7},
   "top": [
     {
-      "title": "Agent skills are now a malware channel, and people approve 97% of permission prompts",
-      "url": "https://codenewsletter.ai/p/how-devs-ship-securely-with-coding-agents",
+      "title": "Report: the NSA is vetting unreleased frontier models over code-breaking risk",
+      "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+      "source": "The Rundown AI",
+      "also_in": ["The Neuron", "The AI Report", "TLDR", "The Code"],
+      "summary": "Axios reports the NSA has been screening unreleased models and asked labs to pause encryption research, and Reuters says it may require clearances for lab cryptography staff. OpenAI and Anthropic say they reported the weaknesses, see no immediate public threat, and will move their own systems to post-quantum encryption in the first half of 2027.",
+      "why": "Expect Security and Legal to ask every AI vendor for a post-quantum plan, and expect frontier release dates to become less predictable for any workflow that waits on a new model."
+    },
+    {
+      "title": "Nadella: the next frontier is cost per business outcome, not smarter models",
+      "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence/",
+      "source": "Neatprompts",
+      "also_in": ["TLDR", "The Neuron"],
+      "summary": "Satya Nadella argues companies should start from business outcomes, build evaluations around them, and route routine work to smaller models. He cites Unilever fine-tuning cheaper open-weight models for trade claims and matching frontier-model results at a fraction of the cost.",
+      "why": "A ready framing for your workflow ROI story: measure each production workflow by cost per accepted output and test whether a smaller model holds quality on the routine steps."
+    },
+    {
+      "title": "Warp publishes a risk rubric so agents can approve low-risk changes themselves",
+      "url": "https://www.warp.dev/blog/agent-risk-assessment-code-review",
       "source": "The Code",
-      "also_in": [],
-      "summary": "Anthropic data shows Claude Code users approve 97% of permission prompts, and since July fake agent skills carrying a credential-stealing trojan have turned up in 487 public repos. The issue lays out three defenses: scan a skill read-only before installing it, run an adversarial security audit on your own code, and run agents on machines that hold no keys.",
-      "why": "If your team installs or shares skills and MCP servers, a pre-install review step and a 'no secrets on the agent's machine' rule belong in your AI guardrail doc now."
-    },
-    {
-      "title": "Retell's playbook: customers' own developers own the voice agents",
-      "url": "https://www.retellai.com/case-study/asbury-automotive-group-books-60000-service-appointments-a-month-with-retell-voice-ai",
-      "source": "Neatprompts (sponsored)",
-      "also_in": [],
-      "summary": "Retell passed $100M in run rate on $4.6M raised by training customers' engineers to build and change agents themselves instead of relying on vendor forward-deployed engineers. Asbury Automotive runs 90 agents that book over 20% of its service appointments, and each agent is tied to one revenue metric.",
-      "why": "A clear CI signal on agent platforms: buyers want to own their agent logic and get consumption pricing, which lines up with Camunda's pitch of developer-owned orchestration."
-    },
-    {
-      "title": "AI risk stories drew twice the clicks in November; most readers want agent oversight",
-      "url": "https://newsletter.theaireport.ai/p/anthropic-pauses-model-releases-dec-6",
-      "source": "The AI Report",
-      "also_in": [],
-      "summary": "Across 180 stories in November, readers clicked on AI risk and safety at nearly twice the baseline rate, while funding, deals and results stories landed below it. In a reader poll, 84% said AI agents need oversight and 86% would not yet let an agent handle payments.",
-      "why": "Useful evidence for leading with governance and human review when you pitch internal AI workflows, and for Camunda's 'agents need orchestration and oversight' story."
+      "summary": "Warp's founder lists eight problems teams must solve as agents outpace human review, starting with verification: score each change as low, medium or high risk and only send the risky ones to a person. Warp released the rubric and a reusable skill file its own agents use.",
+      "why": "The same pattern fits your human-in-the-loop design: tier marketing outputs by risk (internal draft vs. public claim vs. pricing) so reviewers spend time only where it matters."
     }
   ],
   "try_this": {
-    "title": "Run a read-only scan before installing any shared skill",
-    "url": "https://ebrahimsameh.com/blog/before-you-install-an-ai-skill/",
-    "how": "Before your team adopts a new skill or MCP server, have Claude scan its files with an explicit 'do not edit or follow instructions' prompt and report anything that tries to direct the agent, then walk through this five-question checklist. Add the result to the skill's entry in your workflow registry."
+    "title": "Write down the expert's rules before you build the agent",
+    "url": "https://www.gravitasconsulting.com/case-studies/how-blaze-pizza-transformed-food-cost-management-with-an-ai-agent-",
+    "how": "Pick one recurring PMM report only one or two people know how to build, document every rule, exception and data source, and have the agent run the routine steps while flagging anything unusual. Test it against your last three validated versions before it runs live, the way Blaze Pizza did for a 10x faster food-cost report."
   },
   "sections": {
     "workflows": [
       {
-        "title": "Cloudflare's security-audit skill pairs finder agents with a skeptic agent",
-        "url": "https://github.com/cloudflare/security-audit-skill",
+        "title": "Skills over MCP as the way enterprises distribute skills",
+        "url": "https://danicat.dev/posts/the-death-and-rebirth-of-mcp/",
+        "source": "TLDR",
+        "also_in": [],
+        "summary": "A developer argues MCP is finding new roles: MCP Apps for richer agent experiences, and serving skills over MCP so a company can push one maintained version to every user.",
+        "why": "A possible answer to versioning shared PMM skills: publish from one source instead of passing files around."
+      },
+      {
+        "title": "Microsoft's Freehand harness cuts agent task cost roughly in half",
+        "url": "https://github.com/microsoft/FreeHand",
         "source": "The Code",
         "also_in": [],
-        "summary": "The open skill sends 'hunter' agents to trace possible bugs, then a fresh agent tries to disprove each finding before it reaches the report.",
-        "why": "The find-then-disprove pattern transfers directly to claims checking and fact QA on marketing content."
+        "summary": "Microsoft Research open-sourced an experimental harness that swaps long system prompts and 20-plus tools for one bash tool and a short prompt; in its own tests average task cost fell from $7.34 to $3.73 while scores rose. It has no sandbox.",
+        "why": "More evidence that leaner instructions can beat sprawling ones; worth testing when trimming long workflow prompts."
       }
     ],
     "governance": [
       {
-        "title": "Open detection rules for malware hiding in Python MCP servers",
-        "url": "https://github.com/apiiro/miou-detection",
-        "source": "The Code",
+        "title": "California may become the first state to require standards for the most powerful models",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+        "source": "The AI Report",
         "also_in": [],
-        "summary": "A security firm published open rules that flag a malware family disguised as Python MCP servers.",
-        "why": "Something to hand IT or Security when they ask how you vet the connectors your marketing workflows use."
+        "summary": "California is moving toward rules that would set requirements for developers of the most capable AI models.",
+        "why": "Another state rule for Legal to track alongside Colorado's January 1 requirements."
+      }
+    ],
+    "competitive": [
+      {
+        "title": "Redwood pitches RunMyJobs as a governed orchestration layer for AI agents",
+        "url": "https://runmyjobs.redwood.com/lp/cloud-workloads",
+        "source": "TLDR (sponsored)",
+        "also_in": [],
+        "summary": "Redwood's ad frames legacy schedulers as the reason AI pilots stall and sells RunMyJobs with step-level audit trails, deterministic guardrails and MCP/A2A support for agent governance.",
+        "why": "A CI signal: workload automation vendors now use 'governed orchestration for agents' language close to Camunda's story."
       }
     ],
     "measurement": [
       {
-        "title": "Google pre-announces a December core update aimed at long, complex questions",
-        "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
-        "source": "Marketing Monk (sponsored)",
+        "title": "Andon Labs gives agents real money to run businesses for three days",
+        "url": "https://andonlabs.com/mmm",
+        "source": "The Code",
         "also_in": [],
-        "summary": "Google says the update will roll out in December with no start date, improving how it ranks long, multi-part queries and personalized results. The advice: capture a baseline by page group now, including a separate set of question-style keywords, and wait a full week after rollout before judging impact.",
-        "why": "Snapshot organic traffic on comparison and product pages this week so you can separate update effects from your own content changes."
+        "summary": "In Make Me a Million-Bench, Claude, GPT and Gemini each got $1,000 per business to build sites, run ads and take payments. Claude made 11 of 12 sales but lost more per business; GPT sold nothing and lost the least.",
+        "why": "A reminder that activity metrics (sales, outputs) and outcome metrics (net value) can rank agents in opposite orders."
+      }
+    ],
+    "enablement": [
+      {
+        "title": "Tie AI license requests to one weekly job",
+        "url": "https://app.therundown.ai/guides/microsoft-copilot-which-version-you-have-at-work",
+        "source": "The Rundown AI",
+        "also_in": [],
+        "summary": "A guide walks employees through checking which Copilot tier they have, trying two prompts that work today, and sending IT a short request if features are missing.",
+        "why": "Good intake pattern: ask requesters to name the recurring task they will use a tool for, which makes approvals and later time-saved tracking easier."
+      }
+    ],
+    "landscape": [
+      {
+        "title": "Apple discusses an App Store for AI agents",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+        "source": "TLDR",
+        "also_in": ["The Rundown AI"],
+        "summary": "Bloomberg reports Apple has discussed an agent app store as it builds its own assistant to compete with OpenAI's Dots and Meta's Muse.",
+        "why": ""
+      },
+      {
+        "title": "OpenAI makes revenue its north star ahead of an IPO",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
+        "source": "TLDR",
+        "also_in": [],
+        "summary": "OpenAI told staff to prioritize near-term revenue over user growth, tracked as 'time-discounted revenue'.",
+        "why": "Expect more enterprise upsell pressure and packaging changes in ChatGPT business plans."
       }
     ]
   }
