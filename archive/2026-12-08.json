@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-08",
+  "note": "",
+  "stats": {
+    "newsletters_scanned": 17,
+    "read_in_full": 8
+  },
+  "top": [
+    {
+      "title": "OpenAI, Microsoft, Nvidia and Notion pledge to make agent skills and instructions portable",
+      "url": "https://interoperable-context.org/letter",
+      "source": "The AI Report",
+      "also_in": [
+        "The Neuron",
+        "The Rundown AI"
+      ],
+      "summary": "Four companies signed an open letter and formed a working group to let skills, plugins, instructions and shared knowledge bases move between agent platforms, building on MCP, AGENTS.md and Agent Plugins. Chat history and memory stay with each vendor, there are no deadlines yet, and Anthropic and Google have not signed on.",
+      "why": "If your PMM skills and instruction files are written to open formats, you can move them between Claude, ChatGPT and Copilot instead of rebuilding them, so keep the source of truth in documents you own."
+    },
+    {
+      "title": "DOJ tells prosecutors how to judge corporate AI compliance programs",
+      "url": "https://www.mcguirewoods.com/client-resources/alerts/2026/12/department-of-justice-super-intelligence-task-force-issues-guidance-on-corporate-ai-compliance-programs/",
+      "source": "The AI Report",
+      "also_in": [],
+      "summary": "New Justice Department guidance says companies should be able to show what their AI systems were allowed to do and how they monitored the risks. It sets the bar prosecutors will use when they evaluate a company's AI controls.",
+      "why": "Gives Legal and Security a concrete standard to point to, and argues for documenting each marketing workflow's permitted scope, review step and monitoring log."
+    },
+    {
+      "title": "Amazon releases Ergo, an open-weights agentic model at $1/$3 per million tokens",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source": "The Deep View",
+      "also_in": [
+        "AI For Work"
+      ],
+      "summary": "AWS launched Ergo, a 1.1-trillion-parameter open-weights model built for knowledge work and automation, priced at $1 per million input and $3 per million output tokens. It reached second place on Hugging Face within a week, and AWS is betting enterprises will trust it with data they already keep on AWS.",
+      "why": "A cheap, self-hostable agent model from the biggest cloud vendor strengthens the case that the model is swappable and the orchestration layer is what enterprises need to own."
+    }
+  ],
+  "try_this": {
+    "title": "Break your own rules to test your review skill",
+    "url": "https://theaiengineer.substack.com/p/make-coding-agents-prove-their-work",
+    "how": "Take one PMM review skill (brand voice or claims check) and have Claude write one draft per rule that deliberately breaks that rule, then run the reviewer on each. Every break it misses is a gap to fix in the skill's instructions before you trust it in production."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "Teach agents a system by handing them the right doc at the right moment",
+        "url": "https://samrose.me/blog/ds-harness/",
+        "source": "TLDR",
+        "also_in": [],
+        "summary": "A design-system team treats agents like capable new hires who have never seen the system, and loads only the docs a given task needs instead of everything up front.",
+        "why": "The same pattern fits messaging frameworks and style guides: split them into task-sized references your skills pull in on demand."
+      },
+      {
+        "title": "A 2027 roadmap for writing documentation that agents use",
+        "url": "https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents",
+        "source": "TLDR",
+        "also_in": [],
+        "summary": "The roadmap has three phases: automate routine doc work, design docs for coding agents, then feed the places agents get stuck back into product design.",
+        "why": "Camunda's buyers are developers using agents, so agent-readable docs are becoming part of how the product gets evaluated and positioned."
+      },
+      {
+        "title": "Cursor lets teammates steer a running agent from Slack or Jira",
+        "url": "https://cursor.com/changelog/multiplayer-slack",
+        "source": "The Neuron",
+        "also_in": [],
+        "summary": "Cursor's cloud agents now accept follow-up instructions from teammates in Slack or Jira while a task is running, once shared follow-ups are turned on.",
+        "why": "A useful reference for multi-person review in marketing workflows, where a reviewer redirects an agent mid-task instead of waiting for a finished draft."
+      }
+    ],
+    "governance": [
+      {
+        "title": "Google's AI Max wrote ads promoting offers advertisers didn't have",
+        "url": "https://adalysis.com/blog/data-study-let-ai-max-write-your-ads/",
+        "source": "TLDR Marketing",
+        "also_in": [],
+        "summary": "In ad groups with enough volume, human-written headlines won on conversions 52% of the time against 42% for AI, and some AI copy invented offers. The study recommends text guidelines and term exclusions.",
+        "why": "A clear example for your guardrail docs of why generated external copy needs a claims check before it ships."
+      }
+    ],
+    "competitive": [
+      {
+        "title": "Fortinet lost the top Google spot for its own name; the fix is third-party lists AI cites",
+        "url": "https://www.simplitas.com/blog/fortinet-loses-brand-ranking",
+        "source": "TLDR Marketing",
+        "also_in": [],
+        "summary": "Fortinet's estimated organic traffic fell 48% in nine days after self-promotional listicles may have triggered a ranking drop. The suggested approach is to find the third-party lists ChatGPT cites for buyer queries and pitch their authors.",
+        "why": "Tracking which listicles AI assistants cite for 'process orchestration' queries, and where Camunda's competitors show up in them, is a CI signal worth automating."
+      }
+    ],
+    "measurement": [
+      {
+        "title": "Inference keeps getting cheaper, but agents spend more than the savings",
+        "url": "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai",
+        "source": "TLDR",
+        "also_in": [],
+        "summary": "Tom Tunguz argues that as users get more sophisticated they run longer agent tasks, so total spend rises even as per-token prices fall.",
+        "why": "Plan AI budgets and ROI on cost per completed workflow, not per-token price."
+      },
+      {
+        "title": "Build GEO tracking around real buyer prompts, not guessed queries",
+        "url": "https://conversion-rate-experts.com/geo-strategy/",
+        "source": "TLDR Marketing",
+        "also_in": [],
+        "summary": "Collect the actual questions buyers ask AI assistants through post-purchase surveys, sales calls and user tests, then expand those into a tracking list.",
+        "why": "Gives you a defensible prompt set for measuring Camunda's AI visibility, sourced from sales and CS conversations."
+      }
+    ],
+    "enablement": [],
+    "landscape": [
+      {
+        "title": "GitHub's Copilot Fusion picks the model and effort level for each step",
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "source": "TLDR",
+        "also_in": [],
+        "summary": "Copilot Fusion chooses the model, workflow and reasoning effort for every turn of a coding task, and GitHub says it tops coding-agent rankings at about a third of the cost.",
+        "why": "Automatic model routing is heading to mainstream tools, which changes how you compare cost and quality across workflows."
+      }
+    ]
+  }
+}
