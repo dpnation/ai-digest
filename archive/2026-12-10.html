@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily AI Digest — December 10, 2026</title>
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* dpnation brand: Ink #0D0D0D, Canvas #F7F6F3, Mist #EBEBEB, Smoke #7A7A7A, Spark #FF8C69 */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+           background: #F7F6F3; color: #0D0D0D; line-height: 1.6; }
+    a { color: inherit; }
+
+    header { background: #0D0D0D; color: #FFFFFF; padding: 2.25rem 2rem 1.75rem; border-bottom: 3px solid #FF8C69; }
+    .header-inner { max-width: 1100px; margin: 0 auto; }
+    .header-eyebrow { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.72rem; font-weight: 500;
+                       letter-spacing: 0.14em; text-transform: lowercase; color: #FF8C69; margin-bottom: 0.5rem; }
+    header h1 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 2rem; font-weight: 800;
+                 letter-spacing: -0.01em; margin-bottom: 0.3rem; }
+    .header-date { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.8rem; color: #EBEBEB; }
+
+    main { max-width: 1100px; margin: 2.25rem auto; padding: 0 1.5rem; }
+    .slow { font-size: 0.9rem; color: #7A7A7A; margin-bottom: 1.5rem; }
+
+    .topic-section { margin-bottom: 2.75rem; }
+    .topic-heading { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.05rem; font-weight: 700;
+                      border-bottom: 1px solid #EBEBEB; padding-bottom: 0.5rem; margin-bottom: 1.1rem; }
+
+    /* Top stories */
+    .top-list { display: flex; flex-direction: column; gap: 1rem; }
+    .top-card { background: #FFFFFF; border: 1px solid #EBEBEB; border-left: 4px solid #FF8C69; border-radius: 8px;
+                 padding: 1.25rem 1.4rem; display: flex; gap: 1.2rem; }
+    .top-num { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 1.4rem; font-weight: 500;
+                color: #FF8C69; line-height: 1.2; }
+    .top-body { display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+    .top-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+    .top-title a, .card-title a, .try h3 a { text-decoration: none; }
+    .top-title a:hover, .card-title a:hover, .try h3 a:hover { color: #FF8C69; }
+    .what { font-size: 0.92rem; }
+    .why { font-size: 0.88rem; color: #3A3A3A; background: #F7F6F3; border-radius: 6px; padding: 0.55rem 0.75rem; }
+    .why-label, .try-label { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.66rem; letter-spacing: 0.08em;
+                  text-transform: lowercase; color: #FF8C69; display: block; margin-bottom: 0.1rem; }
+
+    /* Try this */
+    .try { background: #0D0D0D; color: #FFFFFF; border-radius: 8px; padding: 1.2rem 1.4rem; margin-bottom: 2.75rem; }
+    .try h3 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.02rem; margin-bottom: 0.3rem; }
+    .try p { font-size: 0.9rem; color: #EBEBEB; }
+
+    /* Cards */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+    .card { background: #FFFFFF; border-radius: 8px; padding: 1.15rem 1.3rem 1rem; border: 1px solid #EBEBEB;
+             display: flex; flex-direction: column; gap: 0.45rem;
+             transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease; }
+    .card:hover { box-shadow: 0 6px 18px rgba(13,13,13,0.08); border-color: #FF8C69; transform: translateY(-1px); }
+    .card-source { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.68rem; font-weight: 500;
+                    letter-spacing: 0.08em; text-transform: lowercase; color: #7A7A7A; }
+    .also { color: #A0A0A0; }
+    .card-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 0.97rem; font-weight: 700; line-height: 1.4; }
+    .card-summary { font-size: 0.85rem; color: #4A4A4A; line-height: 1.55; }
+    .card-why { font-size: 0.82rem; color: #7A7A7A; line-height: 1.5; flex: 1; border-left: 2px solid #FF8C69; padding-left: 0.6rem; }
+    .read-more { font-size: 0.8rem; font-weight: 600; color: #0D0D0D; text-decoration: none;
+                  border-bottom: 2px solid #FF8C69; align-self: flex-start; margin-top: auto; }
+    .read-more:hover { color: #FF8C69; }
+
+    footer { text-align: center; padding: 2rem 1rem; font-family: "JetBrains Mono", ui-monospace, monospace;
+              font-size: 0.75rem; color: #7A7A7A; border-top: 1px solid #EBEBEB; margin-top: 1rem; }
+    footer a { color: #0D0D0D; text-decoration: none; border-bottom: 1px solid #FF8C69; }
+    .archive { margin-top: 0.6rem; }
+
+    @media (max-width: 600px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.5rem; }
+      .top-card { flex-direction: column; gap: 0.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
+      <h1><a href="../index.html" style="text-decoration:none">Daily AI Digest</a></h1>
+      <div class="header-date">Thursday, December 10, 2026 · 10 stories · 20 newsletters read</div>
+    </div>
+  </header>
+
+  <main>
+    
+      <section class="topic-section">
+        <h2 class="topic-heading">🔝 Top stories</h2>
+        <div class="top-list">
+        <article class="top-card">
+          <div class="top-num">01</div>
+          <div class="top-body">
+            <div class="card-source">The Rundown AI <span class="also">also in TLDR AI, The AI Report, The Neuron</span></div>
+            <h3 class="top-title"><a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/" target="_blank" rel="noopener">Google&#x27;s Gemini agent goes global in Workspace and runs Claude and OpenAI models too</a></h3>
+            <p class="what">Google opened its Gemini work agent to businesses worldwide inside Gmail, Docs and Chat, with one shared memory and skill set, and it keeps working after the laptop closes. Admins can already route tasks to Anthropic models, OpenAI previews arrive next week, and new &#x27;minis&#x27; are team coworker agents with their own Workspace accounts and approval checkpoints before sensitive actions.</p>
+            <p class="why"><span class="why-label">why it matters</span>Google is pitching itself as the orchestration layer no matter which model does the work, which is Camunda&#x27;s market story told by a hyperscaler, so it belongs in your CI signal log and positioning notes.</p>
+            <a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">02</div>
+          <div class="top-body">
+            <div class="card-source">The AI Report</div>
+            <h3 class="top-title"><a href="https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks" target="_blank" rel="noopener">IBM and AWS team up to put certified AI agents on mainframe, SAP and legacy data</a></h3>
+            <p class="what">IBM consultants and AWS engineers will work inside customer environments to build and certify industry-specific agents, drawing on about 6,000 prebuilt agents sold through AWS Marketplace. The group will also modernize mainframe, SAP and custom systems so agents can reach that data safely.</p>
+            <p class="why"><span class="why-label">why it matters</span>Agents acting on core legacy processes is where enterprise buyers need orchestration and governance, so expect this to show up in competitive deals and use it to sharpen Camunda&#x27;s &#x27;agents plus existing systems&#x27; message.</p>
+            <a href="https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">03</div>
+          <div class="top-body">
+            <div class="card-source">The Rundown AI <span class="also">also in The Neuron</span></div>
+            <h3 class="top-title"><a href="https://x.com/claudeai/status/2130738235211129256" target="_blank" rel="noopener">Claude Explore lets Team and Enterprise users browse and remix coworkers&#x27; artifacts</a></h3>
+            <p class="what">Anthropic launched Explore, a beta page where people on Team or Enterprise plans can discover artifacts their colleagues shared and copy one into their own version, such as a teammate&#x27;s tracker.</p>
+            <p class="why"><span class="why-label">why it matters</span>A built-in gallery is a cheap way to spread proven PMM tools across the team, but it also means shared artifacts need clear owners and a note on what data they touch.</p>
+            <a href="https://x.com/claudeai/status/2130738235211129256" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="try">
+        <div class="try-label">🛠️ try this</div>
+        <h3><a href="https://epoch.ai/data-insights/ebr-bench-learning-from-practice" target="_blank" rel="noopener">Give the AI a practice round before the real deliverable</a></h3>
+        <p>Before running a workflow on a real brief, give it two or three past examples, have it attempt one, compare against your criteria and write a short corrections checklist, then run the fresh item with that checklist. Count your edits on the first attempt versus the fresh one to see if the checklist earns a place in the skill.</p>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title"><a href="https://glass.ramp.com/news/what-every-agent-harness-is-missing" target="_blank" rel="noopener">Ramp: keep agent harnesses legible and make every abstraction earn its place</a></h3>
+            <p class="card-summary">Ramp argues companies should own their agent harness, keep the model call visible instead of buried in layers, and add plugins with clear boundaries so non-engineers can contribute.</p>
+            <p class="card-why">A good test for your own workflow stack: could a teammate read it end to end and add a piece without breaking the rest?</p>
+            <a href="https://glass.ramp.com/news/what-every-agent-harness-is-missing" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title"><a href="https://blog.cloudflare.com/new-security-audit-skill" target="_blank" rel="noopener">Cloudflare open-sources a security-audit skill built from bugs it found and missed</a></h3>
+            <p class="card-summary">Cloudflare released a skill that audits a typical service for roughly $15 to $100 in model spend, shaped by a record of real hits and misses.</p>
+            <p class="card-why">Building a skill from a log of past failures is a pattern you can reuse for PMM review skills, such as a claims check built from errors that actually shipped.</p>
+            <a href="https://blog.cloudflare.com/new-security-audit-skill" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🛡️ AI Guardrails &amp; Governance</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Deep View <span class="also">· also in AI For Work</span></div>
+            <h3 class="card-title"><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener">UK AISI: an open-weight Chinese model now matches a top Claude model on cyber-attack ranges</a></h3>
+            <p class="card-summary">The AI Security Institute found Moonshot&#x27;s Kimi K3.1 Pro performed comparably to Claude Mythos 5 on its cyber ranges, the first open-weight model to reach that level, and warned that released safeguards can be stripped.</p>
+            <p class="card-why">Security teams will use this to tighten rules on which models and open-weight tools are allowed, so check your approved-tool list before they ask.</p>
+            <a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">📊 Measuring AI Impact</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title"><a href="https://econlab.substack.com/p/ai-index-dec-2026" target="_blank" rel="noopener">Business AI usage still drops on weekends, so agents aren&#x27;t running around the clock yet</a></h3>
+            <p class="card-summary">Business token usage is steady through the workweek and falls sharply on weekends, and the weekend share has shrunk over the past year, which suggests most AI work is still started and supervised by people.</p>
+            <p class="card-why">Useful reality check for adoption claims: count human-started sessions and supervised runs rather than assuming autonomous agent hours.</p>
+            <a href="https://econlab.substack.com/p/ai-index-dec-2026" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">TLDR Marketing</div>
+            <h3 class="card-title"><a href="https://www.startupdaily.net/advice/business-strategy/does-chatgpt-ads-have-a-product-market-fit-problem/" target="_blank" rel="noopener">78% of new ChatGPT Ads advertisers quit within four months</a></h3>
+            <p class="card-summary">Compared with 33% churn on Google Ads, and businesses running both got about 41 Google leads per ChatGPT lead, partly because advertisers can&#x27;t control which conversations their ads appear in.</p>
+            <p class="card-why">Evidence to bring if anyone proposes moving paid budget into AI chat ads before the targeting controls mature.</p>
+            <a href="https://www.startupdaily.net/advice/business-strategy/does-chatgpt-ads-have-a-product-market-fit-problem/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🚀 Enablement &amp; Adoption</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Rundown AI</div>
+            <h3 class="card-title"><a href="https://therundownai.beehiiv.com/p/openai-tries-to-settle-the-ai-water-debate" target="_blank" rel="noopener">&#x27;Which AI should I use?&#x27; matters less than how much context the tool has</a></h3>
+            <p class="card-summary">A Rundown educator argues models are close to a commodity and real results depend on how well the tool knows the person, their role and their data, pointing to Copilot Projects and company-wide context as examples.</p>
+            <p class="card-why">A clear framing for training sessions: steer people toward setting up projects and context in the approved tool instead of hunting for a better model.</p>
+            <a href="https://therundownai.beehiiv.com/p/openai-tries-to-settle-the-ai-water-debate" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🌐 Frontier Labs &amp; AI Landscape</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Rundown AI <span class="also">· also in The Neuron</span></div>
+            <h3 class="card-title"><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/" target="_blank" rel="noopener">OpenAI publishes per-query water and electricity numbers for ChatGPT</a></h3>
+            <p class="card-summary">OpenAI estimates a median ChatGPT or Codex query uses about 0.33 Wh and a tiny amount of data-center water, though the snapshot covers one month and about a quarter of inference capacity and excludes training.</p>
+            <p class="card-why">Handy if colleagues raise AI&#x27;s environmental cost, as long as you cite the caveats along with the numbers.</p>
+            <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+  </main>
+
+  <footer>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 10, 2026
+    <div class="archive">past days: <a href="../archive/2026-12-09.html">2026-12-09</a> · <a href="../archive/2026-12-08.html">2026-12-08</a> · <a href="../archive/2026-12-07.html">2026-12-07</a> · <a href="../archive/2026-12-06.html">2026-12-06</a> · <a href="../archive/2026-12-05.html">2026-12-05</a> · <a href="../archive/2026-12-04.html">2026-12-04</a> · <a href="../archive/2026-12-03.html">2026-12-03</a> · <a href="../archive/index.html">all briefings →</a></div>
+  </footer>
+</body>
+</html>

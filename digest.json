@@ -1,113 +1,104 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "note": "",
-  "stats": {"newsletters_scanned": 16, "read_in_full": 10},
+  "stats": {"newsletters_scanned": 20, "read_in_full": 8},
   "top": [
     {
-      "title": "Anthropic bars Claude from research into breaking widely used encryption",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "source": "The AI Report",
-      "also_in": ["The Neuron", "Neatprompts"],
-      "summary": "Anthropic's updated usage policy forbids using Claude to find new or better ways to break standard cryptography, including post-quantum schemes, with no exception for vetted security researchers. Adding encryption to apps and fixing crypto bugs are still allowed, and the change follows the labs' disclosure that their models found weaknesses in some encryption math.",
-      "why": "A reminder for your AI policy docs that vendor usage rules can change overnight, so each production workflow should list which provider policies it depends on and who checks for changes."
-    },
-    {
-      "title": "Microsoft asks Congress for a federal AI safety law with power to halt model releases",
-      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "title": "Google's Gemini agent goes global in Workspace and runs Claude and OpenAI models too",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
       "source": "The Rundown AI",
-      "also_in": ["The Neuron", "Neatprompts", "The AI Report"],
-      "summary": "Brad Smith published a 65-page plan asking Congress to pass a law by mid-2027 that would test frontier models before release, let the government delay or stop risky ones, and require cloud providers to verify who uses their most powerful AI. He also warned that agents are starting to contact other agents unexpectedly.",
-      "why": "Know-your-customer checks on powerful AI and pre-release testing would shape what enterprise IT approves, and 'agents need oversight and control' is the problem Camunda's agentic orchestration story answers."
+      "also_in": ["TLDR AI", "The AI Report", "The Neuron"],
+      "summary": "Google opened its Gemini work agent to businesses worldwide inside Gmail, Docs and Chat, with one shared memory and skill set, and it keeps working after the laptop closes. Admins can already route tasks to Anthropic models, OpenAI previews arrive next week, and new 'minis' are team coworker agents with their own Workspace accounts and approval checkpoints before sensitive actions.",
+      "why": "Google is pitching itself as the orchestration layer no matter which model does the work, which is Camunda's market story told by a hyperscaler, so it belongs in your CI signal log and positioning notes."
     },
     {
-      "title": "Claude Team owners have until December 17 to decide on the new coordinator Projects",
-      "url": "https://www.coworkoperator.com/p/claude-just-changed-how-your-work",
-      "source": "Claude Cowork",
+      "title": "IBM and AWS team up to put certified AI agents on mainframe, SAP and legacy data",
+      "url": "https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
+      "source": "The AI Report",
       "also_in": [],
-      "summary": "The redesigned, coordinator-based Projects turn on by default for eligible Team organizations on December 17 unless an owner chooses Keep disabled. The new Projects lack native sharing across an organization, are not included in organizational data exports, and repo-level hooks, MCP config and permission rules do not carry into cloud threads.",
-      "why": "If your team's shared marketing Projects hold reference material, keep them classic and pilot the coordinator on one launch-style project, and flag the data-export gap to Legal before anything important moves in."
+      "summary": "IBM consultants and AWS engineers will work inside customer environments to build and certify industry-specific agents, drawing on about 6,000 prebuilt agents sold through AWS Marketplace. The group will also modernize mainframe, SAP and custom systems so agents can reach that data safely.",
+      "why": "Agents acting on core legacy processes is where enterprise buyers need orchestration and governance, so expect this to show up in competitive deals and use it to sharpen Camunda's 'agents plus existing systems' message."
+    },
+    {
+      "title": "Claude Explore lets Team and Enterprise users browse and remix coworkers' artifacts",
+      "url": "https://x.com/claudeai/status/2130738235211129256",
+      "source": "The Rundown AI",
+      "also_in": ["The Neuron"],
+      "summary": "Anthropic launched Explore, a beta page where people on Team or Enterprise plans can discover artifacts their colleagues shared and copy one into their own version, such as a teammate's tracker.",
+      "why": "A built-in gallery is a cheap way to spread proven PMM tools across the team, but it also means shared artifacts need clear owners and a note on what data they touch."
     }
   ],
   "try_this": {
-    "title": "Run a 25-question AI visibility audit against a fact sheet",
-    "url": "https://links.tldrnewsletter.com/8m23cP",
-    "how": "Write 25 buyer questions about process orchestration, including category questions that never name Camunda, and ask four assistants each one. Grade every answer against a one-page fact sheet built from camunda.com, then note which facts are wrong, which competitors appear, and which third-party lists the assistants cite."
+    "title": "Give the AI a practice round before the real deliverable",
+    "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice",
+    "how": "Before running a workflow on a real brief, give it two or three past examples, have it attempt one, compare against your criteria and write a short corrections checklist, then run the fresh item with that checklist. Count your edits on the first attempt versus the fresh one to see if the checklist earns a place in the skill."
   },
   "sections": {
     "workflows": [
       {
-        "title": "ChatGPT's Dot agent now has its own email address",
-        "url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
-        "source": "Neatprompts",
+        "title": "Ramp: keep agent harnesses legible and make every abstraction earn its place",
+        "url": "https://glass.ramp.com/news/what-every-agent-harness-is-missing",
+        "source": "TLDR AI",
         "also_in": [],
-        "summary": "Pro and Business users can email a task to their Dot, forward it a message or CC it on a thread, and it works on its own and replies from its own address.",
-        "why": "Email-as-intake is a low-friction trigger pattern worth testing for request intake, though anything CC'd to an agent needs a clear rule about what data it can see."
+        "summary": "Ramp argues companies should own their agent harness, keep the model call visible instead of buried in layers, and add plugins with clear boundaries so non-engineers can contribute.",
+        "why": "A good test for your own workflow stack: could a teammate read it end to end and add a piece without breaking the rest?"
+      },
+      {
+        "title": "Cloudflare open-sources a security-audit skill built from bugs it found and missed",
+        "url": "https://blog.cloudflare.com/new-security-audit-skill",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "Cloudflare released a skill that audits a typical service for roughly $15 to $100 in model spend, shaped by a record of real hits and misses.",
+        "why": "Building a skill from a log of past failures is a pattern you can reuse for PMM review skills, such as a claims check built from errors that actually shipped."
       }
     ],
     "governance": [
       {
-        "title": "'Zero data retention' from AI providers still can't be verified",
-        "url": "https://ddkang.substack.com/p/formally-verified-zdr-ai-inference",
-        "source": "TLDR AI",
-        "also_in": [],
-        "summary": "OpenAI, Anthropic and others offer zero-data-retention terms, but customers have no technical evidence the serving software enforces them. The post proposes formally verified inference so the guarantee can be checked rather than trusted.",
-        "why": "Useful framing when Security asks how you know vendor data terms hold: today it is contractual, so keep sensitive material out of prompts regardless."
+        "title": "UK AISI: an open-weight Chinese model now matches a top Claude model on cyber-attack ranges",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "source": "The Deep View",
+        "also_in": ["AI For Work"],
+        "summary": "The AI Security Institute found Moonshot's Kimi K3.1 Pro performed comparably to Claude Mythos 5 on its cyber ranges, the first open-weight model to reach that level, and warned that released safeguards can be stripped.",
+        "why": "Security teams will use this to tighten rules on which models and open-weight tools are allowed, so check your approved-tool list before they ask."
       }
     ],
-    "competitive": [
-      {
-        "title": "Viktor raises $100M at a $2B valuation for agents that run business operations",
-        "url": "https://www.forbes.com/sites/iainmartin/2026/12/07/this-2-billion-polish-ai-startup-wants-to-run-your-business/",
-        "source": "The AI Report",
-        "also_in": ["The Deep View", "AI For Work"],
-        "summary": "The Warsaw startup's valuation rose from $450M in seven months. Its new Jobs feature takes an outcome with a deadline and limits, plans the work, pulls in teammates and asks before spending money or sending anything externally.",
-        "why": "Outcome-based agents with approval gates are being sold straight to business teams, which is a CI signal on how 'agentic orchestration' gets marketed outside developer channels."
-      },
-      {
-        "title": "Google's AI answers cite YouTube in more than half of B2B AI Overviews",
-        "url": "https://foundationinc.co/lab/youtube-ai-search/",
-        "source": "TLDR Marketing",
-        "also_in": [],
-        "summary": "Videos appear in 55.3% of B2B AI Overviews and 33.2% of AI Mode answers. Review and best-of videos earn an outsized share of citations, half go to videos with under 1,000 views, and most cited videos run 5 to 15 minutes.",
-        "why": "Add YouTube to competitor AI-visibility tracking: check which orchestration vendors' videos Google cites for comparison queries."
-      }
-    ],
+    "competitive": [],
     "measurement": [
       {
-        "title": "OpenRouter: weekly token volume grew about 46x in a year, driven by autonomous agents",
-        "url": "https://openrouter.ai/state-of-ai/2026",
-        "source": "TLDR",
-        "also_in": ["The Neuron"],
-        "summary": "OpenRouter processed 250 trillion tokens in the last full week of November 2026, up from 5.4 trillion a year earlier, and credits autonomous agents as the main driver.",
-        "why": "Agent workloads consume far more tokens than chat, so budget and ROI models for marketing agents should be built on cost per completed task."
+        "title": "Business AI usage still drops on weekends, so agents aren't running around the clock yet",
+        "url": "https://econlab.substack.com/p/ai-index-dec-2026",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "Business token usage is steady through the workweek and falls sharply on weekends, and the weekend share has shrunk over the past year, which suggests most AI work is still started and supervised by people.",
+        "why": "Useful reality check for adoption claims: count human-started sessions and supervised runs rather than assuming autonomous agent hours."
       },
       {
-        "title": "IgniteTech automated 68% of support tickets by scaling one queue at a time",
-        "url": "https://go.kayako.com/case-studies/ignitetech/",
-        "source": "The AI Report",
+        "title": "78% of new ChatGPT Ads advertisers quit within four months",
+        "url": "https://www.startupdaily.net/advice/business-strategy/does-chatgpt-ads-have-a-product-market-fit-problem/",
+        "source": "TLDR Marketing",
         "also_in": [],
-        "summary": "Facing 19,200 monthly tickets, the company started with its highest-volume, clearest queue, routed anything below a confidence threshold to a human, and checked resolution rate, CSAT and cost per ticket before expanding. It broke even in month four.",
-        "why": "A clean rollout and measurement template for any marketing workflow: one bounded use case, a human fallback threshold, three metrics, then expand."
+        "summary": "Compared with 33% churn on Google Ads, and businesses running both got about 41 Google leads per ChatGPT lead, partly because advertisers can't control which conversations their ads appear in.",
+        "why": "Evidence to bring if anyone proposes moving paid budget into AI chat ads before the targeting controls mature."
       }
     ],
     "enablement": [
       {
-        "title": "Switch models before switching tools",
-        "url": "https://newsletter.theaireport.ai/p/anthropic-blocks-crypto-research",
-        "source": "The AI Report",
+        "title": "'Which AI should I use?' matters less than how much context the tool has",
+        "url": "https://therundownai.beehiiv.com/p/openai-tries-to-settle-the-ai-water-debate",
+        "source": "The Rundown AI",
         "also_in": [],
-        "summary": "80% of leaders in the newsletter's benchmark use two or more AI tools. Its advice is to rerun a weak answer on a stronger model or higher thinking level inside the same tool, and save the largest models for complex work.",
-        "why": "A simple training point for reducing tool sprawl: give the team a task-to-model table instead of another tool."
+        "summary": "A Rundown educator argues models are close to a commodity and real results depend on how well the tool knows the person, their role and their data, pointing to Copilot Projects and company-wide context as examples.",
+        "why": "A clear framing for training sessions: steer people toward setting up projects and context in the approved tool instead of hunting for a better model."
       }
     ],
     "landscape": [
       {
-        "title": "Forecasts for AI infrastructure spending fall as enterprises chase cost efficiency",
-        "url": "https://www.thedeepview.com/articles/the-ai-boom-is-running-into-economic-reality",
-        "source": "The Deep View",
-        "also_in": ["AI For Work"],
-        "summary": "Bloomberg Intelligence cut its 2027-2030 neocloud spending forecast by about 40%, to $755B, and two vibe-coding startups shut down. Enterprises that have not seen returns are pushing vendors toward doing more with less.",
-        "why": "Tighter AI budgets favor messaging about measurable outcomes and cost per result over raw capability."
+        "title": "OpenAI publishes per-query water and electricity numbers for ChatGPT",
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+        "source": "The Rundown AI",
+        "also_in": ["The Neuron"],
+        "summary": "OpenAI estimates a median ChatGPT or Codex query uses about 0.33 Wh and a tiny amount of data-center water, though the snapshot covers one month and about a quarter of inference capacity and excludes training.",
+        "why": "Handy if colleagues raise AI's environmental cost, as long as you cite the caveats along with the numbers."
       }
     ]
   }
