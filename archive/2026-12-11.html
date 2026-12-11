@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily AI Digest — December 11, 2026</title>
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* dpnation brand: Ink #0D0D0D, Canvas #F7F6F3, Mist #EBEBEB, Smoke #7A7A7A, Spark #FF8C69 */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+           background: #F7F6F3; color: #0D0D0D; line-height: 1.6; }
+    a { color: inherit; }
+
+    header { background: #0D0D0D; color: #FFFFFF; padding: 2.25rem 2rem 1.75rem; border-bottom: 3px solid #FF8C69; }
+    .header-inner { max-width: 1100px; margin: 0 auto; }
+    .header-eyebrow { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.72rem; font-weight: 500;
+                       letter-spacing: 0.14em; text-transform: lowercase; color: #FF8C69; margin-bottom: 0.5rem; }
+    header h1 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 2rem; font-weight: 800;
+                 letter-spacing: -0.01em; margin-bottom: 0.3rem; }
+    .header-date { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.8rem; color: #EBEBEB; }
+
+    main { max-width: 1100px; margin: 2.25rem auto; padding: 0 1.5rem; }
+    .slow { font-size: 0.9rem; color: #7A7A7A; margin-bottom: 1.5rem; }
+
+    .topic-section { margin-bottom: 2.75rem; }
+    .topic-heading { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.05rem; font-weight: 700;
+                      border-bottom: 1px solid #EBEBEB; padding-bottom: 0.5rem; margin-bottom: 1.1rem; }
+
+    /* Top stories */
+    .top-list { display: flex; flex-direction: column; gap: 1rem; }
+    .top-card { background: #FFFFFF; border: 1px solid #EBEBEB; border-left: 4px solid #FF8C69; border-radius: 8px;
+                 padding: 1.25rem 1.4rem; display: flex; gap: 1.2rem; }
+    .top-num { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 1.4rem; font-weight: 500;
+                color: #FF8C69; line-height: 1.2; }
+    .top-body { display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+    .top-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+    .top-title a, .card-title a, .try h3 a { text-decoration: none; }
+    .top-title a:hover, .card-title a:hover, .try h3 a:hover { color: #FF8C69; }
+    .what { font-size: 0.92rem; }
+    .why { font-size: 0.88rem; color: #3A3A3A; background: #F7F6F3; border-radius: 6px; padding: 0.55rem 0.75rem; }
+    .why-label, .try-label { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.66rem; letter-spacing: 0.08em;
+                  text-transform: lowercase; color: #FF8C69; display: block; margin-bottom: 0.1rem; }
+
+    /* Try this */
+    .try { background: #0D0D0D; color: #FFFFFF; border-radius: 8px; padding: 1.2rem 1.4rem; margin-bottom: 2.75rem; }
+    .try h3 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.02rem; margin-bottom: 0.3rem; }
+    .try p { font-size: 0.9rem; color: #EBEBEB; }
+
+    /* Cards */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+    .card { background: #FFFFFF; border-radius: 8px; padding: 1.15rem 1.3rem 1rem; border: 1px solid #EBEBEB;
+             display: flex; flex-direction: column; gap: 0.45rem;
+             transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease; }
+    .card:hover { box-shadow: 0 6px 18px rgba(13,13,13,0.08); border-color: #FF8C69; transform: translateY(-1px); }
+    .card-source { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.68rem; font-weight: 500;
+                    letter-spacing: 0.08em; text-transform: lowercase; color: #7A7A7A; }
+    .also { color: #A0A0A0; }
+    .card-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 0.97rem; font-weight: 700; line-height: 1.4; }
+    .card-summary { font-size: 0.85rem; color: #4A4A4A; line-height: 1.55; }
+    .card-why { font-size: 0.82rem; color: #7A7A7A; line-height: 1.5; flex: 1; border-left: 2px solid #FF8C69; padding-left: 0.6rem; }
+    .read-more { font-size: 0.8rem; font-weight: 600; color: #0D0D0D; text-decoration: none;
+                  border-bottom: 2px solid #FF8C69; align-self: flex-start; margin-top: auto; }
+    .read-more:hover { color: #FF8C69; }
+
+    footer { text-align: center; padding: 2rem 1rem; font-family: "JetBrains Mono", ui-monospace, monospace;
+              font-size: 0.75rem; color: #7A7A7A; border-top: 1px solid #EBEBEB; margin-top: 1rem; }
+    footer a { color: #0D0D0D; text-decoration: none; border-bottom: 1px solid #FF8C69; }
+    .archive { margin-top: 0.6rem; }
+
+    @media (max-width: 600px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.5rem; }
+      .top-card { flex-direction: column; gap: 0.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
+      <h1><a href="../index.html" style="text-decoration:none">Daily AI Digest</a></h1>
+      <div class="header-date">Friday, December 11, 2026 · 13 stories · 20 newsletters read</div>
+    </div>
+  </header>
+
+  <main>
+    
+      <section class="topic-section">
+        <h2 class="topic-heading">🔝 Top stories</h2>
+        <div class="top-list">
+        <article class="top-card">
+          <div class="top-num">01</div>
+          <div class="top-body">
+            <div class="card-source">The Rundown AI <span class="also">also in The Neuron</span></div>
+            <h3 class="top-title"><a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" target="_blank" rel="noopener">Claude Duet leaves preview: a proactive agent for paid plans in 150+ countries</a></h3>
+            <p class="what">Anthropic made Claude Duet, the agent that watches your inbox, calendar and chats and starts tasks on its own, available to all paid plans outside most of Europe, with iPhone, Android, Mac and web apps. Duet work draws on a $500 weekly credit before plan limits, it can kick off a Project or Claude Code session, you can watch its cloud browser and take over mid-task, and Enterprise can request a beta.</p>
+            <p class="why"><span class="why-label">why it matters</span>An agent that starts work unprompted needs a clear policy on which inboxes and connectors it can touch and what it may send without review, so settle that before teammates turn it on.</p>
+            <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">02</div>
+          <div class="top-body">
+            <div class="card-source">The Deep View <span class="also">also in AI For Work</span></div>
+            <h3 class="top-title"><a href="https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/" target="_blank" rel="noopener">OpenAI&#x27;s Performance Factory: investigate, review, fix, human approval, verify</a></h3>
+            <p class="what">OpenAI runs a team of Codex agents that hunt down ChatGPT slowdowns: one finds the root cause, a second challenges that finding, a third proposes a fix, engineers approve and deploy it, and a fourth agent checks it worked. In three months it ran 1,700+ investigations and found 600+ root causes, and the team deliberately limits how often it pulls humans in.</p>
+            <p class="why"><span class="why-label">why it matters</span>This is a textbook orchestrated agent process with a human checkpoint, useful both as a pattern for your multi-step PMM workflows and as a proof point for Camunda&#x27;s agentic orchestration story.</p>
+            <a href="https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">03</div>
+          <div class="top-body">
+            <div class="card-source">The AI Report <span class="also">also in The Neuron</span></div>
+            <h3 class="top-title"><a href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/" target="_blank" rel="noopener">Meta&#x27;s Muse agent plugs into HubSpot, Adobe, Zendesk and Xero from $14.99 a month</a></h3>
+            <p class="what">Meta&#x27;s Muse agent can now pull data across Adobe, HubSpot, Xero and Zendesk and run multi-step workflows, with nothing sent or spent until a person approves. Business plans start at $14.99 a month.</p>
+            <p class="why"><span class="why-label">why it matters</span>Cheap cross-app agents with approval gates are moving into the SMB automation space Zapier and n8n hold, so log it as a CI signal and watch whether &#x27;approve before action&#x27; becomes table stakes.</p>
+            <a href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="try">
+        <div class="try-label">🛠️ try this</div>
+        <h3><a href="https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease" target="_blank" rel="noopener">Separate the goal from the metric before an AI starts a task</a></h3>
+        <p>In your next brief (for example &#x27;shorten this one-pager to 200 words&#x27;), state the real goal and the metric as two separate lines, ask the AI for up to three ways hitting the metric could miss the goal plus a short must-keep checklist, approve the list, then check the output against it. If it catches a dropped caveat or claim, add the step to the skill.</p>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR Marketing</div>
+            <h3 class="card-title"><a href="https://blog.adobe.com/en/publish/2026/12/09/adobe-openai-advance-creativity-productivity-customer-experience-agentic-ai" target="_blank" rel="noopener">Adobe&#x27;s CX Enterprise Coworker now runs inside ChatGPT, plus a Brand Visibility MCP</a></h3>
+            <p class="card-summary">Adobe&#x27;s marketing agent works as a ChatGPT plugin for campaign analysis, audience trends and customer journeys, and brands can connect Adobe&#x27;s Brand Visibility MCP to ask about their data in chat.</p>
+            <p class="card-why">Marketing systems are arriving as plugins and MCP servers inside the chat tools teams already use, which changes how you&#x27;d wire campaign data into PMM workflows.</p>
+            <a href="https://blog.adobe.com/en/publish/2026/12/09/adobe-openai-advance-creativity-productivity-customer-experience-agentic-ai" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title"><a href="https://www.seangoedecke.com/software-factories-should-have-a-low-output-volume/" target="_blank" rel="noopener">Software factories should ship a few good PRs, not a flood</a></h3>
+            <p class="card-summary">An engineer argues that fully agentic coding pipelines should be judged by a small number of high-quality changes rather than by volume of output.</p>
+            <p class="card-why">The same rule applies to content workflows: measure accepted, low-edit outputs, not how many drafts the system can produce.</p>
+            <a href="https://www.seangoedecke.com/software-factories-should-have-a-low-output-volume/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🛡️ AI Guardrails &amp; Governance</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Deep View <span class="also">· also in AI For Work, The Neuron</span></div>
+            <h3 class="card-title"><a href="https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/" target="_blank" rel="noopener">Pew: 72% of Americans say AI is moving too fast, and regulation pressure is building</a></h3>
+            <p class="card-summary">A Pew survey of 5,273 US adults found views of AI turned more negative in 2026, with 62% worried the US won&#x27;t regulate it enough. Separately, Virginia&#x27;s governor proposed AI rules that include emergency limits on compute for dangerous models and fines up to $1 million a day.</p>
+            <p class="card-why">Public skepticism raises the bar for AI-generated marketing content, so disclosure and human review steps in your workflows are worth documenting now.</p>
+            <a href="https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">The Neuron</div>
+            <h3 class="card-title"><a href="https://www.globenewswire.com/news-release/2026/12/10/3418840/0/en/ai-is-exposing-cyber-vulnerabilities-faster-than-nearly-three-in-four-organizations-can-fix-them.html" target="_blank" rel="noopener">Capgemini: most firms need up to 48 hours to patch critical flaws as AI widens the attack surface</a></h3>
+            <p class="card-summary">A survey of 1,050 executives found almost two-thirds take up to 48 hours to patch critical vulnerabilities, and more than eight in ten say frontier AI expands their attack surface.</p>
+            <p class="card-why">Useful context when Security reviews new connectors or agents for the marketing stack: expect tighter scrutiny, so bring a data-access summary with each request.</p>
+            <a href="https://www.globenewswire.com/news-release/2026/12/10/3418840/0/en/ai-is-exposing-cyber-vulnerabilities-faster-than-nearly-three-in-four-organizations-can-fix-them.html" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">The Neuron</div>
+            <h3 class="card-title"><a href="https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp" target="_blank" rel="noopener">UK regulator investigates Meta for blocking rival AI agents on WhatsApp</a></h3>
+            <p class="card-summary">The UK Competition and Markets Authority opened an investigation into whether Meta broke the law by restricting third-party AI agents on WhatsApp.</p>
+            <p class="card-why">Platform access for agents is becoming a regulatory question, which matters for any orchestration story that depends on agents reaching other vendors&#x27; systems.</p>
+            <a href="https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🎯 Competitive Intel &amp; Orchestration Market</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Neuron</div>
+            <h3 class="card-title"><a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/" target="_blank" rel="noopener">Conduct raises $100M to map how enterprise systems connect before anyone changes them</a></h3>
+            <p class="card-summary">Palantir alumni raised $100M at a $1.35B valuation for software that maps dependencies across a large company&#x27;s systems, aimed at what AI coding tools miss.</p>
+            <p class="card-why">Investors are funding the &#x27;understand the existing landscape first&#x27; layer next to process discovery and orchestration, a neighbor to watch in Camunda&#x27;s market.</p>
+            <a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">📊 Measuring AI Impact</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR Marketing</div>
+            <h3 class="card-title"><a href="https://www.practicalecommerce.com/email-marketing-faces-an-ai-gatekeeper" target="_blank" rel="noopener">AI inbox assistants are starting to break email open and click metrics</a></h3>
+            <p class="card-summary">A Cordial survey found 30% of US consumers had given an AI assistant access to their email by October, and agents can read messages without registering opens or clicks. In tests, two of four agents missed offers placed only in banner images.</p>
+            <p class="card-why">If you report email or nurture performance, flag that agent-read mail will undercount engagement, and put key claims in text, not images.</p>
+            <a href="https://www.practicalecommerce.com/email-marketing-faces-an-ai-gatekeeper" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">TLDR Marketing</div>
+            <h3 class="card-title"><a href="https://media.deliveringvalue.co/p/growth-levers-for-2027" target="_blank" rel="noopener">Getting trial users to connect a product&#x27;s MCP can lift conversion 5-20x</a></h3>
+            <p class="card-summary">A growth operator argues that SaaS teams losing organic traffic should lean on expansion revenue, goal-based onboarding and making MCP setup with Claude or ChatGPT part of onboarding, citing 5-20x conversion lifts.</p>
+            <p class="card-why">A claim worth testing with Camunda&#x27;s developer audience: track whether MCP-connected trials convert differently and feed it into launch messaging.</p>
+            <a href="https://media.deliveringvalue.co/p/growth-levers-for-2027" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🚀 Enablement &amp; Adoption</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Rundown AI</div>
+            <h3 class="card-title"><a href="https://app.therundown.ai/guides/research-a-topic-and-turn-it-into-a-deck" target="_blank" rel="noopener">A step-by-step guide to research-backed decks with a source for every number</a></h3>
+            <p class="card-summary">The Rundown lays out a five-step flow: ask for original reports and a source for every figure, verify each number yourself, edit an outline, then have the AI build the PowerPoint with sources and weak spots in the speaker notes.</p>
+            <p class="card-why">A ready-made training script for teammates building AI-assisted decks, with the verification step built in rather than bolted on.</p>
+            <a href="https://app.therundown.ai/guides/research-a-topic-and-turn-it-into-a-deck" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🌐 Frontier Labs &amp; AI Landscape</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Rundown AI <span class="also">· also in TLDR AI, The Neuron</span></div>
+            <h3 class="card-title"><a href="https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/" target="_blank" rel="noopener">TIME names Anthropic&#x27;s Dario Amodei 2026 Person of the Year</a></h3>
+            <p class="card-summary">TIME picked Amodei after a year of top-ranked models, a Pentagon standoff and a $1.5T IPO, in a profile that also includes critical voices from early backers and former staff.</p>
+            
+            <a href="https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+  </main>
+
+  <footer>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 11, 2026
+    <div class="archive">past days: <a href="../archive/2026-12-10.html">2026-12-10</a> · <a href="../archive/2026-12-09.html">2026-12-09</a> · <a href="../archive/2026-12-08.html">2026-12-08</a> · <a href="../archive/2026-12-07.html">2026-12-07</a> · <a href="../archive/2026-12-06.html">2026-12-06</a> · <a href="../archive/2026-12-05.html">2026-12-05</a> · <a href="../archive/2026-12-04.html">2026-12-04</a> · <a href="../archive/index.html">all briefings →</a></div>
+  </footer>
+</body>
+</html>
