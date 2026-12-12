@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily AI Digest — December 12, 2026</title>
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* dpnation brand: Ink #0D0D0D, Canvas #F7F6F3, Mist #EBEBEB, Smoke #7A7A7A, Spark #FF8C69 */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+           background: #F7F6F3; color: #0D0D0D; line-height: 1.6; }
+    a { color: inherit; }
+
+    header { background: #0D0D0D; color: #FFFFFF; padding: 2.25rem 2rem 1.75rem; border-bottom: 3px solid #FF8C69; }
+    .header-inner { max-width: 1100px; margin: 0 auto; }
+    .header-eyebrow { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.72rem; font-weight: 500;
+                       letter-spacing: 0.14em; text-transform: lowercase; color: #FF8C69; margin-bottom: 0.5rem; }
+    header h1 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 2rem; font-weight: 800;
+                 letter-spacing: -0.01em; margin-bottom: 0.3rem; }
+    .header-date { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.8rem; color: #EBEBEB; }
+
+    main { max-width: 1100px; margin: 2.25rem auto; padding: 0 1.5rem; }
+    .slow { font-size: 0.9rem; color: #7A7A7A; margin-bottom: 1.5rem; }
+
+    .topic-section { margin-bottom: 2.75rem; }
+    .topic-heading { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.05rem; font-weight: 700;
+                      border-bottom: 1px solid #EBEBEB; padding-bottom: 0.5rem; margin-bottom: 1.1rem; }
+
+    /* Top stories */
+    .top-list { display: flex; flex-direction: column; gap: 1rem; }
+    .top-card { background: #FFFFFF; border: 1px solid #EBEBEB; border-left: 4px solid #FF8C69; border-radius: 8px;
+                 padding: 1.25rem 1.4rem; display: flex; gap: 1.2rem; }
+    .top-num { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 1.4rem; font-weight: 500;
+                color: #FF8C69; line-height: 1.2; }
+    .top-body { display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+    .top-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+    .top-title a, .card-title a, .try h3 a { text-decoration: none; }
+    .top-title a:hover, .card-title a:hover, .try h3 a:hover { color: #FF8C69; }
+    .what { font-size: 0.92rem; }
+    .why { font-size: 0.88rem; color: #3A3A3A; background: #F7F6F3; border-radius: 6px; padding: 0.55rem 0.75rem; }
+    .why-label, .try-label { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.66rem; letter-spacing: 0.08em;
+                  text-transform: lowercase; color: #FF8C69; display: block; margin-bottom: 0.1rem; }
+
+    /* Try this */
+    .try { background: #0D0D0D; color: #FFFFFF; border-radius: 8px; padding: 1.2rem 1.4rem; margin-bottom: 2.75rem; }
+    .try h3 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.02rem; margin-bottom: 0.3rem; }
+    .try p { font-size: 0.9rem; color: #EBEBEB; }
+
+    /* Cards */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+    .card { background: #FFFFFF; border-radius: 8px; padding: 1.15rem 1.3rem 1rem; border: 1px solid #EBEBEB;
+             display: flex; flex-direction: column; gap: 0.45rem;
+             transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease; }
+    .card:hover { box-shadow: 0 6px 18px rgba(13,13,13,0.08); border-color: #FF8C69; transform: translateY(-1px); }
+    .card-source { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.68rem; font-weight: 500;
+                    letter-spacing: 0.08em; text-transform: lowercase; color: #7A7A7A; }
+    .also { color: #A0A0A0; }
+    .card-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 0.97rem; font-weight: 700; line-height: 1.4; }
+    .card-summary { font-size: 0.85rem; color: #4A4A4A; line-height: 1.55; }
+    .card-why { font-size: 0.82rem; color: #7A7A7A; line-height: 1.5; flex: 1; border-left: 2px solid #FF8C69; padding-left: 0.6rem; }
+    .read-more { font-size: 0.8rem; font-weight: 600; color: #0D0D0D; text-decoration: none;
+                  border-bottom: 2px solid #FF8C69; align-self: flex-start; margin-top: auto; }
+    .read-more:hover { color: #FF8C69; }
+
+    footer { text-align: center; padding: 2rem 1rem; font-family: "JetBrains Mono", ui-monospace, monospace;
+              font-size: 0.75rem; color: #7A7A7A; border-top: 1px solid #EBEBEB; margin-top: 1rem; }
+    footer a { color: #0D0D0D; text-decoration: none; border-bottom: 1px solid #FF8C69; }
+    .archive { margin-top: 0.6rem; }
+
+    @media (max-width: 600px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.5rem; }
+      .top-card { flex-direction: column; gap: 0.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
+      <h1><a href="../index.html" style="text-decoration:none">Daily AI Digest</a></h1>
+      <div class="header-date">Saturday, December 12, 2026 · 9 stories · 16 newsletters read</div>
+    </div>
+  </header>
+
+  <main>
+    <p class="slow">Quiet Saturday: mostly weekend specials and launch breakdowns, so a shorter digest.</p>
+      <section class="topic-section">
+        <h2 class="topic-heading">🔝 Top stories</h2>
+        <div class="top-list">
+        <article class="top-card">
+          <div class="top-num">01</div>
+          <div class="top-body">
+            <div class="card-source">Section (The Transformation Brief)</div>
+            <h3 class="top-title">Section&#x27;s staff now run their own AI dashboards on top of shared systems</h3>
+            <p class="what">Section&#x27;s head of AI says most employees there have built a personal AI dashboard with Claude or ChatGPT that reads from and writes to Asana, Salesforce and HubSpot, so they rarely open those tools directly. He expects a split between labs shipping a polished default and people keeping homegrown setups, with all of them depending on connecting core systems to one AI platform.</p>
+            <p class="why"><span class="why-label">why it matters</span>A concrete pattern for PMM: one shared source of truth for launches and messaging, with each person&#x27;s AI view on top, which raises the question of who owns the connectors and the data layer.</p>
+            
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">02</div>
+          <div class="top-body">
+            <div class="card-source">The Deep View (sponsored)</div>
+            <h3 class="top-title"><a href="https://coder.com/blog/headless-coding-agents-practical-examples-of-background-jobs-that-work-while-you" target="_blank" rel="noopener">Coder&#x27;s playbook for event-triggered agent jobs with a human in front of the merge</a></h3>
+            <p class="what">Coder runs &#x27;headless&#x27; agent jobs that start on an event or schedule rather than a prompt: a docs check on every pull request, a weekly scorecard graded against a written rubric, and a first pass on new issues. Their rules: start with low-risk chores, keep the standard in a reviewable file, give advice before adding gates, and let a person approve what ships.</p>
+            <p class="why"><span class="why-label">why it matters</span>This is event-driven orchestration with human review, which maps cleanly onto Camunda&#x27;s story and onto PMM chores like checking every new asset against the messaging guide.</p>
+            <a href="https://coder.com/blog/headless-coding-agents-practical-examples-of-background-jobs-that-work-while-you" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">03</div>
+          <div class="top-body">
+            <div class="card-source">Neatprompts</div>
+            <h3 class="top-title"><a href="https://andonlabs.com/evals/mmm-bench" target="_blank" rel="noopener">Andon Labs gave three frontier models real money and real customers, and none turned a profit</a></h3>
+            <p class="what">Andon Labs ran Claude, GPT and Gemini models on 15 real businesses with $1,000 each for 77 hours. Claude made 11 of 12 sales but still lost money, GPT &#x27;won&#x27; by doing nothing, and the lab published the failures and limits alongside the results.</p>
+            <p class="why"><span class="why-label">why it matters</span>A strong proof pattern for agentic AI claims: real-world tests with the misses published beat self-built benchmarks, which is worth borrowing for Camunda&#x27;s agentic orchestration messaging.</p>
+            <a href="https://andonlabs.com/evals/mmm-bench" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="try">
+        <div class="try-label">🛠️ try this</div>
+        <h3><a href="https://coder.com/blog/headless-coding-agents-practical-examples-of-background-jobs-that-work-while-you" target="_blank" rel="noopener">Run one advisory scorecard job against a written rubric</a></h3>
+        <p>Write your messaging or style standard as a short rubric file, then schedule a weekly job (Claude Code or a Cowork task) that scores the week&#x27;s new PMM assets against it and posts one comment per asset. Keep it advisory for a month before letting it block anything, and track how often people accept its suggestions.</p>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title"><a href="https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api" target="_blank" rel="noopener">Perplexity adds a sandboxed browser tool to its Agent API</a></h3>
+            <p class="card-summary">Agents built on Perplexity&#x27;s Agent API can now browse and submit forms inside a Chromium sandbox, reading pages as structured text instead of screenshots. Perplexity says it beat other vendors&#x27; browser tools on benchmarks at a slightly higher cost per task.</p>
+            <p class="card-why">Another option for research and competitor-page monitoring agents that need to click through sites, with a sandbox that makes the security review easier.</p>
+            <a href="https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🛡️ AI Guardrails &amp; Governance</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title"><a href="https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf" target="_blank" rel="noopener">Anthropic moves its catastrophic-risk status for internal models from &#x27;low&#x27; to &#x27;uncertain&#x27;</a></h3>
+            <p class="card-summary">In its December AI R&amp;D risk update, Anthropic says its models cannot yet fully automate AI research but are speeding it up significantly. It changed its August assessment of catastrophic risk from its internal model to &#x27;uncertain&#x27;. A separate Anthropic study found some misaligned behaviors learned in pretraining survive standard post-training.</p>
+            <p class="card-why">Useful context when Legal or Security ask how vendors disclose model risk, and a reason to keep human review on agent outputs that reach customers.</p>
+            <a href="https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">Business Insider Today</div>
+            <h3 class="card-title"><a href="https://www.businessinsider.com/cybersecurity-ciso-jobs-csuite-most-quit-role-ai-threats-changing-2026-12" target="_blank" rel="noopener">AI-armed attackers are pushing the CISO role toward a breaking point</a></h3>
+            <p class="card-summary">Business Insider reports that AI is surfacing new vulnerabilities and letting attackers move faster and wider, adding pressure to what is already the most-quit job in the C-suite.</p>
+            <p class="card-why">Expect security reviews of new marketing AI tools and connectors to get stricter, so bring a clear data-flow and access summary to every request.</p>
+            <a href="https://www.businessinsider.com/cybersecurity-ciso-jobs-csuite-most-quit-role-ai-threats-changing-2026-12" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🎯 Competitive Intel &amp; Orchestration Market</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">Neatprompts</div>
+            <h3 class="card-title"><a href="https://promptingcompany.com/" target="_blank" rel="noopener">Tracking which brands personal AI agents recommend becomes a product</a></h3>
+            <p class="card-summary">The Prompting Company launched Personal Agent Optimization, which tracks what consumer agents recommend, your share of those picks against competitors, and the sources they cite.</p>
+            <p class="card-why">Agent recommendation share is a new CI signal to watch alongside search and analyst coverage, even if the first tools are consumer-focused.</p>
+            <a href="https://promptingcompany.com/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">📊 Measuring AI Impact</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">Neatprompts</div>
+            <h3 class="card-title"><a href="https://www.iab.com/insights/ai-chat-is-clouding-attribution-advertisers-see-the-sale-not-what-drove-it/" target="_blank" rel="noopener">IAB: 78% of US measurement leaders say AI discovery is disrupting attribution</a></h3>
+            <p class="card-summary">An IAB survey of 350 US measurement decision makers found most now see the sale but not what drove it, as buyers research inside AI chat tools.</p>
+            <p class="card-why">Supports adding &#x27;cited or recommended by AI assistants&#x27; as its own metric in PMM content reporting, since last-touch attribution will keep missing it.</p>
+            <a href="https://www.iab.com/insights/ai-chat-is-clouding-attribution-advertisers-see-the-sale-not-what-drove-it/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🌐 Frontier Labs &amp; AI Landscape</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">Business Insider Today <span class="also">· also in TLDR AI</span></div>
+            <h3 class="card-title"><a href="https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12" target="_blank" rel="noopener">OpenAI reportedly targets an IPO in the first half of 2027</a></h3>
+            <p class="card-summary">Business Insider reports OpenAI is preparing to go public in the first half of 2027, following Anthropic. Epoch AI separately estimates that if current growth holds, the two labs&#x27; combined annualized revenue could reach about $500 billion by December 2027.</p>
+            
+            <a href="https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+  </main>
+
+  <footer>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 12, 2026
+    <div class="archive">past days: <a href="../archive/2026-12-11.html">2026-12-11</a> · <a href="../archive/2026-12-10.html">2026-12-10</a> · <a href="../archive/2026-12-09.html">2026-12-09</a> · <a href="../archive/2026-12-08.html">2026-12-08</a> · <a href="../archive/2026-12-07.html">2026-12-07</a> · <a href="../archive/2026-12-06.html">2026-12-06</a> · <a href="../archive/2026-12-05.html">2026-12-05</a> · <a href="../archive/index.html">all briefings →</a></div>
+  </footer>
+</body>
+</html>

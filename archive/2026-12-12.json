@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-12",
+  "note": "Quiet Saturday: mostly weekend specials and launch breakdowns, so a shorter digest.",
+  "stats": {"newsletters_scanned": 16, "read_in_full": 7},
+  "top": [
+    {
+      "title": "Section's staff now run their own AI dashboards on top of shared systems",
+      "url": "",
+      "source": "Section (The Transformation Brief)",
+      "also_in": [],
+      "summary": "Section's head of AI says most employees there have built a personal AI dashboard with Claude or ChatGPT that reads from and writes to Asana, Salesforce and HubSpot, so they rarely open those tools directly. He expects a split between labs shipping a polished default and people keeping homegrown setups, with all of them depending on connecting core systems to one AI platform.",
+      "why": "A concrete pattern for PMM: one shared source of truth for launches and messaging, with each person's AI view on top, which raises the question of who owns the connectors and the data layer."
+    },
+    {
+      "title": "Coder's playbook for event-triggered agent jobs with a human in front of the merge",
+      "url": "https://coder.com/blog/headless-coding-agents-practical-examples-of-background-jobs-that-work-while-you",
+      "source": "The Deep View (sponsored)",
+      "also_in": [],
+      "summary": "Coder runs 'headless' agent jobs that start on an event or schedule rather than a prompt: a docs check on every pull request, a weekly scorecard graded against a written rubric, and a first pass on new issues. Their rules: start with low-risk chores, keep the standard in a reviewable file, give advice before adding gates, and let a person approve what ships.",
+      "why": "This is event-driven orchestration with human review, which maps cleanly onto Camunda's story and onto PMM chores like checking every new asset against the messaging guide."
+    },
+    {
+      "title": "Andon Labs gave three frontier models real money and real customers, and none turned a profit",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "source": "Neatprompts",
+      "also_in": [],
+      "summary": "Andon Labs ran Claude, GPT and Gemini models on 15 real businesses with $1,000 each for 77 hours. Claude made 11 of 12 sales but still lost money, GPT 'won' by doing nothing, and the lab published the failures and limits alongside the results.",
+      "why": "A strong proof pattern for agentic AI claims: real-world tests with the misses published beat self-built benchmarks, which is worth borrowing for Camunda's agentic orchestration messaging."
+    }
+  ],
+  "try_this": {
+    "title": "Run one advisory scorecard job against a written rubric",
+    "url": "https://coder.com/blog/headless-coding-agents-practical-examples-of-background-jobs-that-work-while-you",
+    "how": "Write your messaging or style standard as a short rubric file, then schedule a weekly job (Claude Code or a Cowork task) that scores the week's new PMM assets against it and posts one comment per asset. Keep it advisory for a month before letting it block anything, and track how often people accept its suggestions."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "Perplexity adds a sandboxed browser tool to its Agent API",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "Agents built on Perplexity's Agent API can now browse and submit forms inside a Chromium sandbox, reading pages as structured text instead of screenshots. Perplexity says it beat other vendors' browser tools on benchmarks at a slightly higher cost per task.",
+        "why": "Another option for research and competitor-page monitoring agents that need to click through sites, with a sandbox that makes the security review easier."
+      }
+    ],
+    "governance": [
+      {
+        "title": "Anthropic moves its catastrophic-risk status for internal models from 'low' to 'uncertain'",
+        "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "In its December AI R&D risk update, Anthropic says its models cannot yet fully automate AI research but are speeding it up significantly. It changed its August assessment of catastrophic risk from its internal model to 'uncertain'. A separate Anthropic study found some misaligned behaviors learned in pretraining survive standard post-training.",
+        "why": "Useful context when Legal or Security ask how vendors disclose model risk, and a reason to keep human review on agent outputs that reach customers."
+      },
+      {
+        "title": "AI-armed attackers are pushing the CISO role toward a breaking point",
+        "url": "https://www.businessinsider.com/cybersecurity-ciso-jobs-csuite-most-quit-role-ai-threats-changing-2026-12",
+        "source": "Business Insider Today",
+        "also_in": [],
+        "summary": "Business Insider reports that AI is surfacing new vulnerabilities and letting attackers move faster and wider, adding pressure to what is already the most-quit job in the C-suite.",
+        "why": "Expect security reviews of new marketing AI tools and connectors to get stricter, so bring a clear data-flow and access summary to every request."
+      }
+    ],
+    "competitive": [
+      {
+        "title": "Tracking which brands personal AI agents recommend becomes a product",
+        "url": "https://promptingcompany.com/",
+        "source": "Neatprompts",
+        "also_in": [],
+        "summary": "The Prompting Company launched Personal Agent Optimization, which tracks what consumer agents recommend, your share of those picks against competitors, and the sources they cite.",
+        "why": "Agent recommendation share is a new CI signal to watch alongside search and analyst coverage, even if the first tools are consumer-focused."
+      }
+    ],
+    "measurement": [
+      {
+        "title": "IAB: 78% of US measurement leaders say AI discovery is disrupting attribution",
+        "url": "https://www.iab.com/insights/ai-chat-is-clouding-attribution-advertisers-see-the-sale-not-what-drove-it/",
+        "source": "Neatprompts",
+        "also_in": [],
+        "summary": "An IAB survey of 350 US measurement decision makers found most now see the sale but not what drove it, as buyers research inside AI chat tools.",
+        "why": "Supports adding 'cited or recommended by AI assistants' as its own metric in PMM content reporting, since last-touch attribution will keep missing it."
+      }
+    ],
+    "enablement": [],
+    "landscape": [
+      {
+        "title": "OpenAI reportedly targets an IPO in the first half of 2027",
+        "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
+        "source": "Business Insider Today",
+        "also_in": ["TLDR AI"],
+        "summary": "Business Insider reports OpenAI is preparing to go public in the first half of 2027, following Anthropic. Epoch AI separately estimates that if current growth holds, the two labs' combined annualized revenue could reach about $500 billion by December 2027.",
+        "why": ""
+      }
+    ]
+  }
+}
