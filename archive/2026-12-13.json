@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-13",
+  "note": "Sunday edition: a light inbox, mostly weekly roundups. Stories already covered this week (portable agent skills, Gemini's agent running Claude and OpenAI models, Anthropic's encryption-research ban) are left out.",
+  "stats": {"newsletters_scanned": 8, "read_in_full": 4},
+  "top": [
+    {
+      "title": "Verizon's AI case: free frontline time, then decide exactly where it goes",
+      "url": "https://www.neatprompts.com/p/verizon",
+      "source": "Neatprompts",
+      "also_in": [],
+      "summary": "Verizon says a Gemini-based assistant helped lift sales through its 28,000-person service team by nearly 40%, and AI now resolves 85% of network issues on its own. It runs everything on one stack with four layers: data, an agent-building factory, runtime engines, and a control plane for security and guardrails. Claude Code use went from under 500 people to 33,000 on the tech team.",
+      "why": "The four-layer stack with a separate control plane is an enterprise orchestration story Camunda can point to, and the 'where does the freed time go' framing is a ready-made measurement question for your own workflows."
+    },
+    {
+      "title": "Benchmark of 14,201 leaders: teams chasing a measurable result are furthest along on AI",
+      "url": "https://newsletter.theaireport.ai/p/china-linked-hackers-breached-cia-and-fbi-systems",
+      "source": "The AI Report",
+      "also_in": [],
+      "summary": "Leaders whose 90-day AI goal is shipping faster or cutting costs are much more likely to be piloting or beyond than those aiming to save personal time or build skills. Most respondents (about 9,800) picked the softer goals, and the authors note the data can't prove the goal causes the progress.",
+      "why": "Supports giving each PMM workflow a target someone can check (hours, cycle time, output count) instead of a general 'save time' goal when you report adoption."
+    },
+    {
+      "title": "OpenAI's GPT-6.3 Astra can now watch and hear video natively",
+      "url": "https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry",
+      "source": "Charlie Hills",
+      "also_in": [],
+      "summary": "GPT-6.3 Astra is the first GPT model that takes video and audio as input directly, so it can timestamp what happens in a recording, check captions against speech, and grade delivery. One hands-on test also found it cheaper and faster than Claude on a set of build tasks, and OpenAI ships a plugin that lets Claude Code hand jobs to Codex running Astra.",
+      "why": "Opens a workflow you couldn't easily build before: automated review of webinars, demo recordings and launch videos for message consistency, with timestamps."
+    }
+  ],
+  "try_this": {
+    "title": "Give each AI workflow a one-sentence target with a number in it",
+    "url": "https://newsletter.theaireport.ai/p/china-linked-hackers-breached-cia-and-fbi-systems",
+    "how": "Add a single line to the doc for each PMM workflow you run, like 'cut the weekly CI digest from 3 hours to 45 minutes'. Any workflow you can't write that line for is the first one to fix or retire."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "Gemini adds reusable brand Styles you can call with @",
+        "url": "https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry",
+        "source": "Charlie Hills",
+        "also_in": [],
+        "summary": "In Gemini's Library you can save a style with reference graphics, logo, hex colors, fonts and written rules, then call it by @name so new graphics follow the brand without re-attaching files. A select-and-edit tool changes one element at a time.",
+        "why": "A pattern for packaging brand rules once and reusing them, the same idea as a shared skill or design file for the team's AI tools."
+      }
+    ],
+    "governance": [],
+    "competitive": [
+      {
+        "title": "Zendesk exposes its agents to ChatGPT, Claude and Copilot through 'Bridge'",
+        "url": "https://www.zendesk.com/blog/product-news/outcome-ai-platform/",
+        "source": "The Deep View (sponsored)",
+        "also_in": [],
+        "summary": "Alongside outcome pricing, Zendesk Bridge lets external AI platforms call its agents, tools and data, and its specialized agents handle multistep HR, IT and finance workflows. Changes the system suggests go to humans for approval before deployment.",
+        "why": "Another SaaS vendor packaging cross-system workflows as 'agents' that run inside other assistants, worth tracking as adjacent positioning to agentic orchestration."
+      }
+    ],
+    "measurement": [
+      {
+        "title": "Zendesk moves to paying only for what its AI completes",
+        "url": "https://www.zendesk.com/blog/product-news/outcome-ai-platform/",
+        "source": "The Deep View (sponsored)",
+        "also_in": [],
+        "summary": "Zendesk's Outcome AI Platform charges per resolved outcome instead of per seat, split into conversational outcomes (issue solved in a chat) and operational outcomes (a workflow completed across systems, like a refund).",
+        "why": "The conversational vs. operational split is a useful lens for AI pricing and packaging conversations, and 'operational outcome' is close to how process orchestration value is counted."
+      },
+      {
+        "title": "Study: workers report AI gains, but hours and earnings don't move",
+        "url": "https://www.nber.org/papers/w33777",
+        "source": "Neatprompts",
+        "also_in": [],
+        "summary": "An NBER paper on Danish workers finds people report productivity gains from AI while their hours and pay show no measurable change, as employers reshuffle tasks.",
+        "why": "A caution for time-saved dashboards: track what the saved time turned into, not only the hours."
+      }
+    ],
+    "enablement": [],
+    "landscape": []
+  }
+}

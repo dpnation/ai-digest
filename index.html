@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daily AI Digest — December 12, 2026</title>
+  <title>Daily AI Digest — December 13, 2026</title>
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -82,80 +82,61 @@
     <div class="header-inner">
       <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
       <h1><a href="index.html" style="text-decoration:none">Daily AI Digest</a></h1>
-      <div class="header-date">Saturday, December 12, 2026 · 9 stories · 16 newsletters read</div>
+      <div class="header-date">Sunday, December 13, 2026 · 7 stories · 8 newsletters read</div>
     </div>
   </header>
 
   <main>
-    <p class="slow">Quiet Saturday: mostly weekend specials and launch breakdowns, so a shorter digest.</p>
+    <p class="slow">Sunday edition: a light inbox, mostly weekly roundups. Stories already covered this week (portable agent skills, Gemini&#x27;s agent running Claude and OpenAI models, Anthropic&#x27;s encryption-research ban) are left out.</p>
       <section class="topic-section">
         <h2 class="topic-heading">🔝 Top stories</h2>
         <div class="top-list">
         <article class="top-card">
           <div class="top-num">01</div>
           <div class="top-body">
-            <div class="card-source">Section (The Transformation Brief)</div>
-            <h3 class="top-title">Section&#x27;s staff now run their own AI dashboards on top of shared systems</h3>
-            <p class="what">Section&#x27;s head of AI says most employees there have built a personal AI dashboard with Claude or ChatGPT that reads from and writes to Asana, Salesforce and HubSpot, so they rarely open those tools directly. He expects a split between labs shipping a polished default and people keeping homegrown setups, with all of them depending on connecting core systems to one AI platform.</p>
-            <p class="why"><span class="why-label">why it matters</span>A concrete pattern for PMM: one shared source of truth for launches and messaging, with each person&#x27;s AI view on top, which raises the question of who owns the connectors and the data layer.</p>
-            
+            <div class="card-source">Neatprompts</div>
+            <h3 class="top-title"><a href="https://www.neatprompts.com/p/verizon" target="_blank" rel="noopener">Verizon&#x27;s AI case: free frontline time, then decide exactly where it goes</a></h3>
+            <p class="what">Verizon says a Gemini-based assistant helped lift sales through its 28,000-person service team by nearly 40%, and AI now resolves 85% of network issues on its own. It runs everything on one stack with four layers: data, an agent-building factory, runtime engines, and a control plane for security and guardrails. Claude Code use went from under 500 people to 33,000 on the tech team.</p>
+            <p class="why"><span class="why-label">why it matters</span>The four-layer stack with a separate control plane is an enterprise orchestration story Camunda can point to, and the &#x27;where does the freed time go&#x27; framing is a ready-made measurement question for your own workflows.</p>
+            <a href="https://www.neatprompts.com/p/verizon" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </div>
         </article>
         <article class="top-card">
           <div class="top-num">02</div>
           <div class="top-body">
-            <div class="card-source">The Deep View (sponsored)</div>
-            <h3 class="top-title"><a href="https://coder.com/blog/headless-coding-agents-practical-examples-of-background-jobs-that-work-while-you" target="_blank" rel="noopener">Coder&#x27;s playbook for event-triggered agent jobs with a human in front of the merge</a></h3>
-            <p class="what">Coder runs &#x27;headless&#x27; agent jobs that start on an event or schedule rather than a prompt: a docs check on every pull request, a weekly scorecard graded against a written rubric, and a first pass on new issues. Their rules: start with low-risk chores, keep the standard in a reviewable file, give advice before adding gates, and let a person approve what ships.</p>
-            <p class="why"><span class="why-label">why it matters</span>This is event-driven orchestration with human review, which maps cleanly onto Camunda&#x27;s story and onto PMM chores like checking every new asset against the messaging guide.</p>
-            <a href="https://coder.com/blog/headless-coding-agents-practical-examples-of-background-jobs-that-work-while-you" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The AI Report</div>
+            <h3 class="top-title"><a href="https://newsletter.theaireport.ai/p/china-linked-hackers-breached-cia-and-fbi-systems" target="_blank" rel="noopener">Benchmark of 14,201 leaders: teams chasing a measurable result are furthest along on AI</a></h3>
+            <p class="what">Leaders whose 90-day AI goal is shipping faster or cutting costs are much more likely to be piloting or beyond than those aiming to save personal time or build skills. Most respondents (about 9,800) picked the softer goals, and the authors note the data can&#x27;t prove the goal causes the progress.</p>
+            <p class="why"><span class="why-label">why it matters</span>Supports giving each PMM workflow a target someone can check (hours, cycle time, output count) instead of a general &#x27;save time&#x27; goal when you report adoption.</p>
+            <a href="https://newsletter.theaireport.ai/p/china-linked-hackers-breached-cia-and-fbi-systems" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </div>
         </article>
         <article class="top-card">
           <div class="top-num">03</div>
           <div class="top-body">
-            <div class="card-source">Neatprompts</div>
-            <h3 class="top-title"><a href="https://andonlabs.com/evals/mmm-bench" target="_blank" rel="noopener">Andon Labs gave three frontier models real money and real customers, and none turned a profit</a></h3>
-            <p class="what">Andon Labs ran Claude, GPT and Gemini models on 15 real businesses with $1,000 each for 77 hours. Claude made 11 of 12 sales but still lost money, GPT &#x27;won&#x27; by doing nothing, and the lab published the failures and limits alongside the results.</p>
-            <p class="why"><span class="why-label">why it matters</span>A strong proof pattern for agentic AI claims: real-world tests with the misses published beat self-built benchmarks, which is worth borrowing for Camunda&#x27;s agentic orchestration messaging.</p>
-            <a href="https://andonlabs.com/evals/mmm-bench" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">Charlie Hills</div>
+            <h3 class="top-title"><a href="https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry" target="_blank" rel="noopener">OpenAI&#x27;s GPT-6.3 Astra can now watch and hear video natively</a></h3>
+            <p class="what">GPT-6.3 Astra is the first GPT model that takes video and audio as input directly, so it can timestamp what happens in a recording, check captions against speech, and grade delivery. One hands-on test also found it cheaper and faster than Claude on a set of build tasks, and OpenAI ships a plugin that lets Claude Code hand jobs to Codex running Astra.</p>
+            <p class="why"><span class="why-label">why it matters</span>Opens a workflow you couldn&#x27;t easily build before: automated review of webinars, demo recordings and launch videos for message consistency, with timestamps.</p>
+            <a href="https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </div>
         </article>
         </div>
       </section>
       <section class="try">
         <div class="try-label">🛠️ try this</div>
-        <h3><a href="https://coder.com/blog/headless-coding-agents-practical-examples-of-background-jobs-that-work-while-you" target="_blank" rel="noopener">Run one advisory scorecard job against a written rubric</a></h3>
-        <p>Write your messaging or style standard as a short rubric file, then schedule a weekly job (Claude Code or a Cowork task) that scores the week&#x27;s new PMM assets against it and posts one comment per asset. Keep it advisory for a month before letting it block anything, and track how often people accept its suggestions.</p>
+        <h3><a href="https://newsletter.theaireport.ai/p/china-linked-hackers-breached-cia-and-fbi-systems" target="_blank" rel="noopener">Give each AI workflow a one-sentence target with a number in it</a></h3>
+        <p>Add a single line to the doc for each PMM workflow you run, like &#x27;cut the weekly CI digest from 3 hours to 45 minutes&#x27;. Any workflow you can&#x27;t write that line for is the first one to fix or retire.</p>
       </section>
       <section class="topic-section">
         <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
         <div class="cards-grid">
           <article class="card">
-            <div class="card-source">TLDR AI</div>
-            <h3 class="card-title"><a href="https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api" target="_blank" rel="noopener">Perplexity adds a sandboxed browser tool to its Agent API</a></h3>
-            <p class="card-summary">Agents built on Perplexity&#x27;s Agent API can now browse and submit forms inside a Chromium sandbox, reading pages as structured text instead of screenshots. Perplexity says it beat other vendors&#x27; browser tools on benchmarks at a slightly higher cost per task.</p>
-            <p class="card-why">Another option for research and competitor-page monitoring agents that need to click through sites, with a sandbox that makes the security review easier.</p>
-            <a href="https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api" target="_blank" rel="noopener" class="read-more">Read more →</a>
-          </article>
-        </div>
-      </section>
-      <section class="topic-section">
-        <h2 class="topic-heading">🛡️ AI Guardrails &amp; Governance</h2>
-        <div class="cards-grid">
-          <article class="card">
-            <div class="card-source">TLDR AI</div>
-            <h3 class="card-title"><a href="https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf" target="_blank" rel="noopener">Anthropic moves its catastrophic-risk status for internal models from &#x27;low&#x27; to &#x27;uncertain&#x27;</a></h3>
-            <p class="card-summary">In its December AI R&amp;D risk update, Anthropic says its models cannot yet fully automate AI research but are speeding it up significantly. It changed its August assessment of catastrophic risk from its internal model to &#x27;uncertain&#x27;. A separate Anthropic study found some misaligned behaviors learned in pretraining survive standard post-training.</p>
-            <p class="card-why">Useful context when Legal or Security ask how vendors disclose model risk, and a reason to keep human review on agent outputs that reach customers.</p>
-            <a href="https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf" target="_blank" rel="noopener" class="read-more">Read more →</a>
-          </article>
-          <article class="card">
-            <div class="card-source">Business Insider Today</div>
-            <h3 class="card-title"><a href="https://www.businessinsider.com/cybersecurity-ciso-jobs-csuite-most-quit-role-ai-threats-changing-2026-12" target="_blank" rel="noopener">AI-armed attackers are pushing the CISO role toward a breaking point</a></h3>
-            <p class="card-summary">Business Insider reports that AI is surfacing new vulnerabilities and letting attackers move faster and wider, adding pressure to what is already the most-quit job in the C-suite.</p>
-            <p class="card-why">Expect security reviews of new marketing AI tools and connectors to get stricter, so bring a clear data-flow and access summary to every request.</p>
-            <a href="https://www.businessinsider.com/cybersecurity-ciso-jobs-csuite-most-quit-role-ai-threats-changing-2026-12" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">Charlie Hills</div>
+            <h3 class="card-title"><a href="https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry" target="_blank" rel="noopener">Gemini adds reusable brand Styles you can call with @</a></h3>
+            <p class="card-summary">In Gemini&#x27;s Library you can save a style with reference graphics, logo, hex colors, fonts and written rules, then call it by @name so new graphics follow the brand without re-attaching files. A select-and-edit tool changes one element at a time.</p>
+            <p class="card-why">A pattern for packaging brand rules once and reusing them, the same idea as a shared skill or design file for the team&#x27;s AI tools.</p>
+            <a href="https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
         </div>
       </section>
@@ -163,11 +144,11 @@
         <h2 class="topic-heading">🎯 Competitive Intel &amp; Orchestration Market</h2>
         <div class="cards-grid">
           <article class="card">
-            <div class="card-source">Neatprompts</div>
-            <h3 class="card-title"><a href="https://promptingcompany.com/" target="_blank" rel="noopener">Tracking which brands personal AI agents recommend becomes a product</a></h3>
-            <p class="card-summary">The Prompting Company launched Personal Agent Optimization, which tracks what consumer agents recommend, your share of those picks against competitors, and the sources they cite.</p>
-            <p class="card-why">Agent recommendation share is a new CI signal to watch alongside search and analyst coverage, even if the first tools are consumer-focused.</p>
-            <a href="https://promptingcompany.com/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The Deep View (sponsored)</div>
+            <h3 class="card-title"><a href="https://www.zendesk.com/blog/product-news/outcome-ai-platform/" target="_blank" rel="noopener">Zendesk exposes its agents to ChatGPT, Claude and Copilot through &#x27;Bridge&#x27;</a></h3>
+            <p class="card-summary">Alongside outcome pricing, Zendesk Bridge lets external AI platforms call its agents, tools and data, and its specialized agents handle multistep HR, IT and finance workflows. Changes the system suggests go to humans for approval before deployment.</p>
+            <p class="card-why">Another SaaS vendor packaging cross-system workflows as &#x27;agents&#x27; that run inside other assistants, worth tracking as adjacent positioning to agentic orchestration.</p>
+            <a href="https://www.zendesk.com/blog/product-news/outcome-ai-platform/" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
         </div>
       </section>
@@ -175,31 +156,26 @@
         <h2 class="topic-heading">📊 Measuring AI Impact</h2>
         <div class="cards-grid">
           <article class="card">
-            <div class="card-source">Neatprompts</div>
-            <h3 class="card-title"><a href="https://www.iab.com/insights/ai-chat-is-clouding-attribution-advertisers-see-the-sale-not-what-drove-it/" target="_blank" rel="noopener">IAB: 78% of US measurement leaders say AI discovery is disrupting attribution</a></h3>
-            <p class="card-summary">An IAB survey of 350 US measurement decision makers found most now see the sale but not what drove it, as buyers research inside AI chat tools.</p>
-            <p class="card-why">Supports adding &#x27;cited or recommended by AI assistants&#x27; as its own metric in PMM content reporting, since last-touch attribution will keep missing it.</p>
-            <a href="https://www.iab.com/insights/ai-chat-is-clouding-attribution-advertisers-see-the-sale-not-what-drove-it/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The Deep View (sponsored)</div>
+            <h3 class="card-title"><a href="https://www.zendesk.com/blog/product-news/outcome-ai-platform/" target="_blank" rel="noopener">Zendesk moves to paying only for what its AI completes</a></h3>
+            <p class="card-summary">Zendesk&#x27;s Outcome AI Platform charges per resolved outcome instead of per seat, split into conversational outcomes (issue solved in a chat) and operational outcomes (a workflow completed across systems, like a refund).</p>
+            <p class="card-why">The conversational vs. operational split is a useful lens for AI pricing and packaging conversations, and &#x27;operational outcome&#x27; is close to how process orchestration value is counted.</p>
+            <a href="https://www.zendesk.com/blog/product-news/outcome-ai-platform/" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
-        </div>
-      </section>
-      <section class="topic-section">
-        <h2 class="topic-heading">🌐 Frontier Labs &amp; AI Landscape</h2>
-        <div class="cards-grid">
           <article class="card">
-            <div class="card-source">Business Insider Today <span class="also">· also in TLDR AI</span></div>
-            <h3 class="card-title"><a href="https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12" target="_blank" rel="noopener">OpenAI reportedly targets an IPO in the first half of 2027</a></h3>
-            <p class="card-summary">Business Insider reports OpenAI is preparing to go public in the first half of 2027, following Anthropic. Epoch AI separately estimates that if current growth holds, the two labs&#x27; combined annualized revenue could reach about $500 billion by December 2027.</p>
-            
-            <a href="https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">Neatprompts</div>
+            <h3 class="card-title"><a href="https://www.nber.org/papers/w33777" target="_blank" rel="noopener">Study: workers report AI gains, but hours and earnings don&#x27;t move</a></h3>
+            <p class="card-summary">An NBER paper on Danish workers finds people report productivity gains from AI while their hours and pay show no measurable change, as employers reshuffle tasks.</p>
+            <p class="card-why">A caution for time-saved dashboards: track what the saved time turned into, not only the hours.</p>
+            <a href="https://www.nber.org/papers/w33777" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
         </div>
       </section>
   </main>
 
   <footer>
-    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 12, 2026
-    <div class="archive">past days: <a href="archive/2026-12-11.html">2026-12-11</a> · <a href="archive/2026-12-10.html">2026-12-10</a> · <a href="archive/2026-12-09.html">2026-12-09</a> · <a href="archive/2026-12-08.html">2026-12-08</a> · <a href="archive/2026-12-07.html">2026-12-07</a> · <a href="archive/2026-12-06.html">2026-12-06</a> · <a href="archive/2026-12-05.html">2026-12-05</a> · <a href="archive/index.html">all briefings →</a></div>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 13, 2026
+    <div class="archive">past days: <a href="archive/2026-12-12.html">2026-12-12</a> · <a href="archive/2026-12-11.html">2026-12-11</a> · <a href="archive/2026-12-10.html">2026-12-10</a> · <a href="archive/2026-12-09.html">2026-12-09</a> · <a href="archive/2026-12-08.html">2026-12-08</a> · <a href="archive/2026-12-07.html">2026-12-07</a> · <a href="archive/2026-12-06.html">2026-12-06</a> · <a href="archive/index.html">all briefings →</a></div>
   </footer>
 </body>
 </html>

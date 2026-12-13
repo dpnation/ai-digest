@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily AI Digest — December 13, 2026</title>
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* dpnation brand: Ink #0D0D0D, Canvas #F7F6F3, Mist #EBEBEB, Smoke #7A7A7A, Spark #FF8C69 */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+           background: #F7F6F3; color: #0D0D0D; line-height: 1.6; }
+    a { color: inherit; }
+
+    header { background: #0D0D0D; color: #FFFFFF; padding: 2.25rem 2rem 1.75rem; border-bottom: 3px solid #FF8C69; }
+    .header-inner { max-width: 1100px; margin: 0 auto; }
+    .header-eyebrow { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.72rem; font-weight: 500;
+                       letter-spacing: 0.14em; text-transform: lowercase; color: #FF8C69; margin-bottom: 0.5rem; }
+    header h1 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 2rem; font-weight: 800;
+                 letter-spacing: -0.01em; margin-bottom: 0.3rem; }
+    .header-date { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.8rem; color: #EBEBEB; }
+
+    main { max-width: 1100px; margin: 2.25rem auto; padding: 0 1.5rem; }
+    .slow { font-size: 0.9rem; color: #7A7A7A; margin-bottom: 1.5rem; }
+
+    .topic-section { margin-bottom: 2.75rem; }
+    .topic-heading { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.05rem; font-weight: 700;
+                      border-bottom: 1px solid #EBEBEB; padding-bottom: 0.5rem; margin-bottom: 1.1rem; }
+
+    /* Top stories */
+    .top-list { display: flex; flex-direction: column; gap: 1rem; }
+    .top-card { background: #FFFFFF; border: 1px solid #EBEBEB; border-left: 4px solid #FF8C69; border-radius: 8px;
+                 padding: 1.25rem 1.4rem; display: flex; gap: 1.2rem; }
+    .top-num { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 1.4rem; font-weight: 500;
+                color: #FF8C69; line-height: 1.2; }
+    .top-body { display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+    .top-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+    .top-title a, .card-title a, .try h3 a { text-decoration: none; }
+    .top-title a:hover, .card-title a:hover, .try h3 a:hover { color: #FF8C69; }
+    .what { font-size: 0.92rem; }
+    .why { font-size: 0.88rem; color: #3A3A3A; background: #F7F6F3; border-radius: 6px; padding: 0.55rem 0.75rem; }
+    .why-label, .try-label { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.66rem; letter-spacing: 0.08em;
+                  text-transform: lowercase; color: #FF8C69; display: block; margin-bottom: 0.1rem; }
+
+    /* Try this */
+    .try { background: #0D0D0D; color: #FFFFFF; border-radius: 8px; padding: 1.2rem 1.4rem; margin-bottom: 2.75rem; }
+    .try h3 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.02rem; margin-bottom: 0.3rem; }
+    .try p { font-size: 0.9rem; color: #EBEBEB; }
+
+    /* Cards */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+    .card { background: #FFFFFF; border-radius: 8px; padding: 1.15rem 1.3rem 1rem; border: 1px solid #EBEBEB;
+             display: flex; flex-direction: column; gap: 0.45rem;
+             transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease; }
+    .card:hover { box-shadow: 0 6px 18px rgba(13,13,13,0.08); border-color: #FF8C69; transform: translateY(-1px); }
+    .card-source { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.68rem; font-weight: 500;
+                    letter-spacing: 0.08em; text-transform: lowercase; color: #7A7A7A; }
+    .also { color: #A0A0A0; }
+    .card-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 0.97rem; font-weight: 700; line-height: 1.4; }
+    .card-summary { font-size: 0.85rem; color: #4A4A4A; line-height: 1.55; }
+    .card-why { font-size: 0.82rem; color: #7A7A7A; line-height: 1.5; flex: 1; border-left: 2px solid #FF8C69; padding-left: 0.6rem; }
+    .read-more { font-size: 0.8rem; font-weight: 600; color: #0D0D0D; text-decoration: none;
+                  border-bottom: 2px solid #FF8C69; align-self: flex-start; margin-top: auto; }
+    .read-more:hover { color: #FF8C69; }
+
+    footer { text-align: center; padding: 2rem 1rem; font-family: "JetBrains Mono", ui-monospace, monospace;
+              font-size: 0.75rem; color: #7A7A7A; border-top: 1px solid #EBEBEB; margin-top: 1rem; }
+    footer a { color: #0D0D0D; text-decoration: none; border-bottom: 1px solid #FF8C69; }
+    .archive { margin-top: 0.6rem; }
+
+    @media (max-width: 600px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.5rem; }
+      .top-card { flex-direction: column; gap: 0.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
+      <h1><a href="../index.html" style="text-decoration:none">Daily AI Digest</a></h1>
+      <div class="header-date">Sunday, December 13, 2026 · 7 stories · 8 newsletters read</div>
+    </div>
+  </header>
+
+  <main>
+    <p class="slow">Sunday edition: a light inbox, mostly weekly roundups. Stories already covered this week (portable agent skills, Gemini&#x27;s agent running Claude and OpenAI models, Anthropic&#x27;s encryption-research ban) are left out.</p>
+      <section class="topic-section">
+        <h2 class="topic-heading">🔝 Top stories</h2>
+        <div class="top-list">
+        <article class="top-card">
+          <div class="top-num">01</div>
+          <div class="top-body">
+            <div class="card-source">Neatprompts</div>
+            <h3 class="top-title"><a href="https://www.neatprompts.com/p/verizon" target="_blank" rel="noopener">Verizon&#x27;s AI case: free frontline time, then decide exactly where it goes</a></h3>
+            <p class="what">Verizon says a Gemini-based assistant helped lift sales through its 28,000-person service team by nearly 40%, and AI now resolves 85% of network issues on its own. It runs everything on one stack with four layers: data, an agent-building factory, runtime engines, and a control plane for security and guardrails. Claude Code use went from under 500 people to 33,000 on the tech team.</p>
+            <p class="why"><span class="why-label">why it matters</span>The four-layer stack with a separate control plane is an enterprise orchestration story Camunda can point to, and the &#x27;where does the freed time go&#x27; framing is a ready-made measurement question for your own workflows.</p>
+            <a href="https://www.neatprompts.com/p/verizon" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">02</div>
+          <div class="top-body">
+            <div class="card-source">The AI Report</div>
+            <h3 class="top-title"><a href="https://newsletter.theaireport.ai/p/china-linked-hackers-breached-cia-and-fbi-systems" target="_blank" rel="noopener">Benchmark of 14,201 leaders: teams chasing a measurable result are furthest along on AI</a></h3>
+            <p class="what">Leaders whose 90-day AI goal is shipping faster or cutting costs are much more likely to be piloting or beyond than those aiming to save personal time or build skills. Most respondents (about 9,800) picked the softer goals, and the authors note the data can&#x27;t prove the goal causes the progress.</p>
+            <p class="why"><span class="why-label">why it matters</span>Supports giving each PMM workflow a target someone can check (hours, cycle time, output count) instead of a general &#x27;save time&#x27; goal when you report adoption.</p>
+            <a href="https://newsletter.theaireport.ai/p/china-linked-hackers-breached-cia-and-fbi-systems" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">03</div>
+          <div class="top-body">
+            <div class="card-source">Charlie Hills</div>
+            <h3 class="top-title"><a href="https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry" target="_blank" rel="noopener">OpenAI&#x27;s GPT-6.3 Astra can now watch and hear video natively</a></h3>
+            <p class="what">GPT-6.3 Astra is the first GPT model that takes video and audio as input directly, so it can timestamp what happens in a recording, check captions against speech, and grade delivery. One hands-on test also found it cheaper and faster than Claude on a set of build tasks, and OpenAI ships a plugin that lets Claude Code hand jobs to Codex running Astra.</p>
+            <p class="why"><span class="why-label">why it matters</span>Opens a workflow you couldn&#x27;t easily build before: automated review of webinars, demo recordings and launch videos for message consistency, with timestamps.</p>
+            <a href="https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="try">
+        <div class="try-label">🛠️ try this</div>
+        <h3><a href="https://newsletter.theaireport.ai/p/china-linked-hackers-breached-cia-and-fbi-systems" target="_blank" rel="noopener">Give each AI workflow a one-sentence target with a number in it</a></h3>
+        <p>Add a single line to the doc for each PMM workflow you run, like &#x27;cut the weekly CI digest from 3 hours to 45 minutes&#x27;. Any workflow you can&#x27;t write that line for is the first one to fix or retire.</p>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">Charlie Hills</div>
+            <h3 class="card-title"><a href="https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry" target="_blank" rel="noopener">Gemini adds reusable brand Styles you can call with @</a></h3>
+            <p class="card-summary">In Gemini&#x27;s Library you can save a style with reference graphics, logo, hex colors, fonts and written rules, then call it by @name so new graphics follow the brand without re-attaching files. A select-and-edit tool changes one element at a time.</p>
+            <p class="card-why">A pattern for packaging brand rules once and reusing them, the same idea as a shared skill or design file for the team&#x27;s AI tools.</p>
+            <a href="https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🎯 Competitive Intel &amp; Orchestration Market</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Deep View (sponsored)</div>
+            <h3 class="card-title"><a href="https://www.zendesk.com/blog/product-news/outcome-ai-platform/" target="_blank" rel="noopener">Zendesk exposes its agents to ChatGPT, Claude and Copilot through &#x27;Bridge&#x27;</a></h3>
+            <p class="card-summary">Alongside outcome pricing, Zendesk Bridge lets external AI platforms call its agents, tools and data, and its specialized agents handle multistep HR, IT and finance workflows. Changes the system suggests go to humans for approval before deployment.</p>
+            <p class="card-why">Another SaaS vendor packaging cross-system workflows as &#x27;agents&#x27; that run inside other assistants, worth tracking as adjacent positioning to agentic orchestration.</p>
+            <a href="https://www.zendesk.com/blog/product-news/outcome-ai-platform/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">📊 Measuring AI Impact</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Deep View (sponsored)</div>
+            <h3 class="card-title"><a href="https://www.zendesk.com/blog/product-news/outcome-ai-platform/" target="_blank" rel="noopener">Zendesk moves to paying only for what its AI completes</a></h3>
+            <p class="card-summary">Zendesk&#x27;s Outcome AI Platform charges per resolved outcome instead of per seat, split into conversational outcomes (issue solved in a chat) and operational outcomes (a workflow completed across systems, like a refund).</p>
+            <p class="card-why">The conversational vs. operational split is a useful lens for AI pricing and packaging conversations, and &#x27;operational outcome&#x27; is close to how process orchestration value is counted.</p>
+            <a href="https://www.zendesk.com/blog/product-news/outcome-ai-platform/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">Neatprompts</div>
+            <h3 class="card-title"><a href="https://www.nber.org/papers/w33777" target="_blank" rel="noopener">Study: workers report AI gains, but hours and earnings don&#x27;t move</a></h3>
+            <p class="card-summary">An NBER paper on Danish workers finds people report productivity gains from AI while their hours and pay show no measurable change, as employers reshuffle tasks.</p>
+            <p class="card-why">A caution for time-saved dashboards: track what the saved time turned into, not only the hours.</p>
+            <a href="https://www.nber.org/papers/w33777" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+  </main>
+
+  <footer>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 13, 2026
+    <div class="archive">past days: <a href="../archive/2026-12-12.html">2026-12-12</a> · <a href="../archive/2026-12-11.html">2026-12-11</a> · <a href="../archive/2026-12-10.html">2026-12-10</a> · <a href="../archive/2026-12-09.html">2026-12-09</a> · <a href="../archive/2026-12-08.html">2026-12-08</a> · <a href="../archive/2026-12-07.html">2026-12-07</a> · <a href="../archive/2026-12-06.html">2026-12-06</a> · <a href="../archive/index.html">all briefings →</a></div>
+  </footer>
+</body>
+</html>

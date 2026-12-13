@@ -1,97 +1,79 @@
 {
-  "date": "2026-12-12",
-  "note": "Quiet Saturday: mostly weekend specials and launch breakdowns, so a shorter digest.",
-  "stats": {"newsletters_scanned": 16, "read_in_full": 7},
+  "date": "2026-12-13",
+  "note": "Sunday edition: a light inbox, mostly weekly roundups. Stories already covered this week (portable agent skills, Gemini's agent running Claude and OpenAI models, Anthropic's encryption-research ban) are left out.",
+  "stats": {"newsletters_scanned": 8, "read_in_full": 4},
   "top": [
     {
-      "title": "Section's staff now run their own AI dashboards on top of shared systems",
-      "url": "",
-      "source": "Section (The Transformation Brief)",
-      "also_in": [],
-      "summary": "Section's head of AI says most employees there have built a personal AI dashboard with Claude or ChatGPT that reads from and writes to Asana, Salesforce and HubSpot, so they rarely open those tools directly. He expects a split between labs shipping a polished default and people keeping homegrown setups, with all of them depending on connecting core systems to one AI platform.",
-      "why": "A concrete pattern for PMM: one shared source of truth for launches and messaging, with each person's AI view on top, which raises the question of who owns the connectors and the data layer."
-    },
-    {
-      "title": "Coder's playbook for event-triggered agent jobs with a human in front of the merge",
-      "url": "https://coder.com/blog/headless-coding-agents-practical-examples-of-background-jobs-that-work-while-you",
-      "source": "The Deep View (sponsored)",
-      "also_in": [],
-      "summary": "Coder runs 'headless' agent jobs that start on an event or schedule rather than a prompt: a docs check on every pull request, a weekly scorecard graded against a written rubric, and a first pass on new issues. Their rules: start with low-risk chores, keep the standard in a reviewable file, give advice before adding gates, and let a person approve what ships.",
-      "why": "This is event-driven orchestration with human review, which maps cleanly onto Camunda's story and onto PMM chores like checking every new asset against the messaging guide."
-    },
-    {
-      "title": "Andon Labs gave three frontier models real money and real customers, and none turned a profit",
-      "url": "https://andonlabs.com/evals/mmm-bench",
+      "title": "Verizon's AI case: free frontline time, then decide exactly where it goes",
+      "url": "https://www.neatprompts.com/p/verizon",
       "source": "Neatprompts",
       "also_in": [],
-      "summary": "Andon Labs ran Claude, GPT and Gemini models on 15 real businesses with $1,000 each for 77 hours. Claude made 11 of 12 sales but still lost money, GPT 'won' by doing nothing, and the lab published the failures and limits alongside the results.",
-      "why": "A strong proof pattern for agentic AI claims: real-world tests with the misses published beat self-built benchmarks, which is worth borrowing for Camunda's agentic orchestration messaging."
+      "summary": "Verizon says a Gemini-based assistant helped lift sales through its 28,000-person service team by nearly 40%, and AI now resolves 85% of network issues on its own. It runs everything on one stack with four layers: data, an agent-building factory, runtime engines, and a control plane for security and guardrails. Claude Code use went from under 500 people to 33,000 on the tech team.",
+      "why": "The four-layer stack with a separate control plane is an enterprise orchestration story Camunda can point to, and the 'where does the freed time go' framing is a ready-made measurement question for your own workflows."
+    },
+    {
+      "title": "Benchmark of 14,201 leaders: teams chasing a measurable result are furthest along on AI",
+      "url": "https://newsletter.theaireport.ai/p/china-linked-hackers-breached-cia-and-fbi-systems",
+      "source": "The AI Report",
+      "also_in": [],
+      "summary": "Leaders whose 90-day AI goal is shipping faster or cutting costs are much more likely to be piloting or beyond than those aiming to save personal time or build skills. Most respondents (about 9,800) picked the softer goals, and the authors note the data can't prove the goal causes the progress.",
+      "why": "Supports giving each PMM workflow a target someone can check (hours, cycle time, output count) instead of a general 'save time' goal when you report adoption."
+    },
+    {
+      "title": "OpenAI's GPT-6.3 Astra can now watch and hear video natively",
+      "url": "https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry",
+      "source": "Charlie Hills",
+      "also_in": [],
+      "summary": "GPT-6.3 Astra is the first GPT model that takes video and audio as input directly, so it can timestamp what happens in a recording, check captions against speech, and grade delivery. One hands-on test also found it cheaper and faster than Claude on a set of build tasks, and OpenAI ships a plugin that lets Claude Code hand jobs to Codex running Astra.",
+      "why": "Opens a workflow you couldn't easily build before: automated review of webinars, demo recordings and launch videos for message consistency, with timestamps."
     }
   ],
   "try_this": {
-    "title": "Run one advisory scorecard job against a written rubric",
-    "url": "https://coder.com/blog/headless-coding-agents-practical-examples-of-background-jobs-that-work-while-you",
-    "how": "Write your messaging or style standard as a short rubric file, then schedule a weekly job (Claude Code or a Cowork task) that scores the week's new PMM assets against it and posts one comment per asset. Keep it advisory for a month before letting it block anything, and track how often people accept its suggestions."
+    "title": "Give each AI workflow a one-sentence target with a number in it",
+    "url": "https://newsletter.theaireport.ai/p/china-linked-hackers-breached-cia-and-fbi-systems",
+    "how": "Add a single line to the doc for each PMM workflow you run, like 'cut the weekly CI digest from 3 hours to 45 minutes'. Any workflow you can't write that line for is the first one to fix or retire."
   },
   "sections": {
     "workflows": [
       {
-        "title": "Perplexity adds a sandboxed browser tool to its Agent API",
-        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-        "source": "TLDR AI",
+        "title": "Gemini adds reusable brand Styles you can call with @",
+        "url": "https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry",
+        "source": "Charlie Hills",
         "also_in": [],
-        "summary": "Agents built on Perplexity's Agent API can now browse and submit forms inside a Chromium sandbox, reading pages as structured text instead of screenshots. Perplexity says it beat other vendors' browser tools on benchmarks at a slightly higher cost per task.",
-        "why": "Another option for research and competitor-page monitoring agents that need to click through sites, with a sandbox that makes the security review easier."
+        "summary": "In Gemini's Library you can save a style with reference graphics, logo, hex colors, fonts and written rules, then call it by @name so new graphics follow the brand without re-attaching files. A select-and-edit tool changes one element at a time.",
+        "why": "A pattern for packaging brand rules once and reusing them, the same idea as a shared skill or design file for the team's AI tools."
       }
     ],
-    "governance": [
-      {
-        "title": "Anthropic moves its catastrophic-risk status for internal models from 'low' to 'uncertain'",
-        "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
-        "source": "TLDR AI",
-        "also_in": [],
-        "summary": "In its December AI R&D risk update, Anthropic says its models cannot yet fully automate AI research but are speeding it up significantly. It changed its August assessment of catastrophic risk from its internal model to 'uncertain'. A separate Anthropic study found some misaligned behaviors learned in pretraining survive standard post-training.",
-        "why": "Useful context when Legal or Security ask how vendors disclose model risk, and a reason to keep human review on agent outputs that reach customers."
-      },
-      {
-        "title": "AI-armed attackers are pushing the CISO role toward a breaking point",
-        "url": "https://www.businessinsider.com/cybersecurity-ciso-jobs-csuite-most-quit-role-ai-threats-changing-2026-12",
-        "source": "Business Insider Today",
-        "also_in": [],
-        "summary": "Business Insider reports that AI is surfacing new vulnerabilities and letting attackers move faster and wider, adding pressure to what is already the most-quit job in the C-suite.",
-        "why": "Expect security reviews of new marketing AI tools and connectors to get stricter, so bring a clear data-flow and access summary to every request."
-      }
-    ],
+    "governance": [],
     "competitive": [
       {
-        "title": "Tracking which brands personal AI agents recommend becomes a product",
-        "url": "https://promptingcompany.com/",
-        "source": "Neatprompts",
+        "title": "Zendesk exposes its agents to ChatGPT, Claude and Copilot through 'Bridge'",
+        "url": "https://www.zendesk.com/blog/product-news/outcome-ai-platform/",
+        "source": "The Deep View (sponsored)",
         "also_in": [],
-        "summary": "The Prompting Company launched Personal Agent Optimization, which tracks what consumer agents recommend, your share of those picks against competitors, and the sources they cite.",
-        "why": "Agent recommendation share is a new CI signal to watch alongside search and analyst coverage, even if the first tools are consumer-focused."
+        "summary": "Alongside outcome pricing, Zendesk Bridge lets external AI platforms call its agents, tools and data, and its specialized agents handle multistep HR, IT and finance workflows. Changes the system suggests go to humans for approval before deployment.",
+        "why": "Another SaaS vendor packaging cross-system workflows as 'agents' that run inside other assistants, worth tracking as adjacent positioning to agentic orchestration."
       }
     ],
     "measurement": [
       {
-        "title": "IAB: 78% of US measurement leaders say AI discovery is disrupting attribution",
-        "url": "https://www.iab.com/insights/ai-chat-is-clouding-attribution-advertisers-see-the-sale-not-what-drove-it/",
+        "title": "Zendesk moves to paying only for what its AI completes",
+        "url": "https://www.zendesk.com/blog/product-news/outcome-ai-platform/",
+        "source": "The Deep View (sponsored)",
+        "also_in": [],
+        "summary": "Zendesk's Outcome AI Platform charges per resolved outcome instead of per seat, split into conversational outcomes (issue solved in a chat) and operational outcomes (a workflow completed across systems, like a refund).",
+        "why": "The conversational vs. operational split is a useful lens for AI pricing and packaging conversations, and 'operational outcome' is close to how process orchestration value is counted."
+      },
+      {
+        "title": "Study: workers report AI gains, but hours and earnings don't move",
+        "url": "https://www.nber.org/papers/w33777",
         "source": "Neatprompts",
         "also_in": [],
-        "summary": "An IAB survey of 350 US measurement decision makers found most now see the sale but not what drove it, as buyers research inside AI chat tools.",
-        "why": "Supports adding 'cited or recommended by AI assistants' as its own metric in PMM content reporting, since last-touch attribution will keep missing it."
+        "summary": "An NBER paper on Danish workers finds people report productivity gains from AI while their hours and pay show no measurable change, as employers reshuffle tasks.",
+        "why": "A caution for time-saved dashboards: track what the saved time turned into, not only the hours."
       }
     ],
     "enablement": [],
-    "landscape": [
-      {
-        "title": "OpenAI reportedly targets an IPO in the first half of 2027",
-        "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-        "source": "Business Insider Today",
-        "also_in": ["TLDR AI"],
-        "summary": "Business Insider reports OpenAI is preparing to go public in the first half of 2027, following Anthropic. Epoch AI separately estimates that if current growth holds, the two labs' combined annualized revenue could reach about $500 billion by December 2027.",
-        "why": ""
-      }
-    ]
+    "landscape": []
   }
 }
