@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daily AI Digest — December 13, 2026</title>
+  <title>Daily AI Digest — December 14, 2026</title>
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -82,61 +82,80 @@
     <div class="header-inner">
       <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
       <h1><a href="index.html" style="text-decoration:none">Daily AI Digest</a></h1>
-      <div class="header-date">Sunday, December 13, 2026 · 7 stories · 8 newsletters read</div>
+      <div class="header-date">Monday, December 14, 2026 · 10 stories · 31 newsletters read</div>
     </div>
   </header>
 
   <main>
-    <p class="slow">Sunday edition: a light inbox, mostly weekly roundups. Stories already covered this week (portable agent skills, Gemini&#x27;s agent running Claude and OpenAI models, Anthropic&#x27;s encryption-research ban) are left out.</p>
+    <p class="slow">Monday edition covering the weekend. GPT-6.3 Astra&#x27;s launch was covered yesterday, so only the new pricing and limits details appear below.</p>
       <section class="topic-section">
         <h2 class="topic-heading">🔝 Top stories</h2>
         <div class="top-list">
         <article class="top-card">
           <div class="top-num">01</div>
           <div class="top-body">
-            <div class="card-source">Neatprompts</div>
-            <h3 class="top-title"><a href="https://www.neatprompts.com/p/verizon" target="_blank" rel="noopener">Verizon&#x27;s AI case: free frontline time, then decide exactly where it goes</a></h3>
-            <p class="what">Verizon says a Gemini-based assistant helped lift sales through its 28,000-person service team by nearly 40%, and AI now resolves 85% of network issues on its own. It runs everything on one stack with four layers: data, an agent-building factory, runtime engines, and a control plane for security and guardrails. Claude Code use went from under 500 people to 33,000 on the tech team.</p>
-            <p class="why"><span class="why-label">why it matters</span>The four-layer stack with a separate control plane is an enterprise orchestration story Camunda can point to, and the &#x27;where does the freed time go&#x27; framing is a ready-made measurement question for your own workflows.</p>
-            <a href="https://www.neatprompts.com/p/verizon" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The Neuron</div>
+            <h3 class="top-title"><a href="https://vercel.com/blog/the-state-of-production-ai-in-2026" target="_blank" rel="noopener">Vercel&#x27;s year in production AI: agents drive 89% of spend, and most teams switch labs</a></h3>
+            <p class="what">Open-weight models went from 7% to 62% of tokens on Vercel&#x27;s AI Gateway this year at about a third of the spend, and agent-like traffic made up an estimated 89% of November spending, with 4.2x the model calls of chat apps per hour. Most older models lost half their share within a month of a successor, and 64% of long-running teams had moved to a different lab. DoorDash, Zapier and Airbnb all route repeat jobs to smaller models and save the big ones for hard calls.</p>
+            <p class="why"><span class="why-label">why it matters</span>Argues for keeping your workflows&#x27; real assets (instructions, edge cases, test examples) model-agnostic and routing routine PMM steps to cheaper models, since the model underneath will keep changing.</p>
+            <a href="https://vercel.com/blog/the-state-of-production-ai-in-2026" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </div>
         </article>
         <article class="top-card">
           <div class="top-num">02</div>
           <div class="top-body">
             <div class="card-source">The AI Report</div>
-            <h3 class="top-title"><a href="https://newsletter.theaireport.ai/p/china-linked-hackers-breached-cia-and-fbi-systems" target="_blank" rel="noopener">Benchmark of 14,201 leaders: teams chasing a measurable result are furthest along on AI</a></h3>
-            <p class="what">Leaders whose 90-day AI goal is shipping faster or cutting costs are much more likely to be piloting or beyond than those aiming to save personal time or build skills. Most respondents (about 9,800) picked the softer goals, and the authors note the data can&#x27;t prove the goal causes the progress.</p>
-            <p class="why"><span class="why-label">why it matters</span>Supports giving each PMM workflow a target someone can check (hours, cycle time, output count) instead of a general &#x27;save time&#x27; goal when you report adoption.</p>
-            <a href="https://newsletter.theaireport.ai/p/china-linked-hackers-breached-cia-and-fbi-systems" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <h3 class="top-title"><a href="https://ppc.land/bavarias-data-watchdog-puts-ai-agents-on-its-2027-audit-list/" target="_blank" rel="noopener">Bavaria&#x27;s privacy regulator puts AI agents on its 2027 audit list</a></h3>
+            <p class="what">The Bavarian data protection authority says companies are responsible under GDPR for what their AI agents do with personal data, and it plans to audit agent deployments next year.</p>
+            <p class="why"><span class="why-label">why it matters</span>Camunda is a German company, so any agent that touches customer or contact data needs a documented owner, data map and review step before an auditor asks; it is also a strong governance angle for Camunda&#x27;s agentic orchestration story.</p>
+            <a href="https://ppc.land/bavarias-data-watchdog-puts-ai-agents-on-its-2027-audit-list/" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </div>
         </article>
         <article class="top-card">
           <div class="top-num">03</div>
           <div class="top-body">
-            <div class="card-source">Charlie Hills</div>
-            <h3 class="top-title"><a href="https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry" target="_blank" rel="noopener">OpenAI&#x27;s GPT-6.3 Astra can now watch and hear video natively</a></h3>
-            <p class="what">GPT-6.3 Astra is the first GPT model that takes video and audio as input directly, so it can timestamp what happens in a recording, check captions against speech, and grade delivery. One hands-on test also found it cheaper and faster than Claude on a set of build tasks, and OpenAI ships a plugin that lets Claude Code hand jobs to Codex running Astra.</p>
-            <p class="why"><span class="why-label">why it matters</span>Opens a workflow you couldn&#x27;t easily build before: automated review of webinars, demo recordings and launch videos for message consistency, with timestamps.</p>
-            <a href="https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The Neuron</div>
+            <h3 class="top-title"><a href="https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding" target="_blank" rel="noopener">Google Cloud: coding agents that passed their own tests failed an independent check 73% of the time</a></h3>
+            <p class="what">In Google Cloud&#x27;s multi-agent coding experiments, 27 of 37 runs that passed the tests the agents wrote for themselves failed against a separate answer key. The post lays out how to design loops where the checker is independent of the worker.</p>
+            <p class="why"><span class="why-label">why it matters</span>The same failure applies to PMM workflows where one model drafts and grades its own output; build a separate checker step or a fixed reference set into anything that ships.</p>
+            <a href="https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </div>
         </article>
         </div>
       </section>
       <section class="try">
         <div class="try-label">🛠️ try this</div>
-        <h3><a href="https://newsletter.theaireport.ai/p/china-linked-hackers-breached-cia-and-fbi-systems" target="_blank" rel="noopener">Give each AI workflow a one-sentence target with a number in it</a></h3>
-        <p>Add a single line to the doc for each PMM workflow you run, like &#x27;cut the weekly CI digest from 3 hours to 45 minutes&#x27;. Any workflow you can&#x27;t write that line for is the first one to fix or retire.</p>
+        <h3><a href="https://app.therundown.ai/guides/answer-customer-emails-with-ai" target="_blank" rel="noopener">Ground a drafting workflow in a one-page fact sheet and make it write [ASK ME] for gaps</a></h3>
+        <p>Turn your approved messaging and a few past answers into a facts-only sheet, load it into a Claude project or skill, and instruct the model to write [ASK ME: question] instead of guessing. Each time you answer a gap, add it to the sheet so the next draft has it.</p>
       </section>
       <section class="topic-section">
         <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
         <div class="cards-grid">
           <article class="card">
-            <div class="card-source">Charlie Hills</div>
-            <h3 class="card-title"><a href="https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry" target="_blank" rel="noopener">Gemini adds reusable brand Styles you can call with @</a></h3>
-            <p class="card-summary">In Gemini&#x27;s Library you can save a style with reference graphics, logo, hex colors, fonts and written rules, then call it by @name so new graphics follow the brand without re-attaching files. A select-and-edit tool changes one element at a time.</p>
-            <p class="card-why">A pattern for packaging brand rules once and reusing them, the same idea as a shared skill or design file for the team&#x27;s AI tools.</p>
-            <a href="https://charliehills.substack.com/p/gpt-63-astra-nano-banana-3-sorry" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">Techpresso (sponsored)</div>
+            <h3 class="card-title"><a href="https://archive.techpresso.co/p/your-coding-agent-works-alone" target="_blank" rel="noopener">59% of developers now use agents at work, but 69% run one agent alone</a></h3>
+            <p class="card-summary">Stack Overflow data shows agent use at work nearly doubled in a year, yet most people keep agent work in private sessions, so context is lost at handoff. The sponsor, open-source Switch, puts agents like Claude Code and Codex into shared Slack or Teams channels with room-level instructions.</p>
+            <p class="card-why">The handoff problem is the same for a PMM team: shared rooms or shared project instructions keep agent context visible to everyone, not stuck in one person&#x27;s chat.</p>
+            <a href="https://archive.techpresso.co/p/your-coding-agent-works-alone" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🛡️ AI Guardrails &amp; Governance</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">Nate&#x27;s Substack</div>
+            <h3 class="card-title"><a href="https://natesnewsletter.substack.com/p/ai-formal-verification" target="_blank" rel="noopener">AWS Greenlight drafts and checks rules for what agents may do</a></h3>
+            <p class="card-summary">AWS launched Greenlight on December 1 to draft formal rules for agent behavior and check actions against them, part of a wave of formal-verification work from Anthropic, Google DeepMind and startups. The hard part, Nate argues, is stating business intent precisely and keeping it current.</p>
+            <p class="card-why">Writing down what an agent is allowed to do, in plain rules you can check, is the same discipline your guardrail docs need, and it is close to Camunda&#x27;s process-as-policy story.</p>
+            <a href="https://natesnewsletter.substack.com/p/ai-formal-verification" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">The Rundown AI</div>
+            <h3 class="card-title"><a href="https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf" target="_blank" rel="noopener">Virginia&#x27;s governor proposes emergency powers over dangerous AI models</a></h3>
+            <p class="card-summary">Gov. Abigail Spanberger&#x27;s AI agenda includes using emergency powers to cut off compute for models deemed dangerous and criminal charges for stripping an open model&#x27;s guardrails. It lands the same weekend Dario Amodei called on 60 Minutes for a government agency to set the pace of AI development.</p>
+            <p class="card-why">State-level rules keep piling up; worth a line in any AI policy tracker Legal reviews.</p>
+            <a href="https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
         </div>
       </section>
@@ -144,11 +163,11 @@
         <h2 class="topic-heading">🎯 Competitive Intel &amp; Orchestration Market</h2>
         <div class="cards-grid">
           <article class="card">
-            <div class="card-source">The Deep View (sponsored)</div>
-            <h3 class="card-title"><a href="https://www.zendesk.com/blog/product-news/outcome-ai-platform/" target="_blank" rel="noopener">Zendesk exposes its agents to ChatGPT, Claude and Copilot through &#x27;Bridge&#x27;</a></h3>
-            <p class="card-summary">Alongside outcome pricing, Zendesk Bridge lets external AI platforms call its agents, tools and data, and its specialized agents handle multistep HR, IT and finance workflows. Changes the system suggests go to humans for approval before deployment.</p>
-            <p class="card-why">Another SaaS vendor packaging cross-system workflows as &#x27;agents&#x27; that run inside other assistants, worth tracking as adjacent positioning to agentic orchestration.</p>
-            <a href="https://www.zendesk.com/blog/product-news/outcome-ai-platform/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The AI Report</div>
+            <h3 class="card-title"><a href="https://www.salesforce.com/customer-stories/moodys/agentic-sales-recon/" target="_blank" rel="noopener">Moody&#x27;s routes service-call signals to sales with an AI agent and books 20% more meetings</a></h3>
+            <p class="card-summary">Moody&#x27;s used a Salesforce agent to spot expansion signals in service interactions and draft follow-up outreach for reps, lifting meeting rates about 20%.</p>
+            <p class="card-why">Salesforce is packaging cross-team agent workflows as customer proof; note it as a reference story in the agentic orchestration space and a CI signal on how CRM vendors frame orchestration.</p>
+            <a href="https://www.salesforce.com/customer-stories/moodys/agentic-sales-recon/" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
         </div>
       </section>
@@ -156,26 +175,38 @@
         <h2 class="topic-heading">📊 Measuring AI Impact</h2>
         <div class="cards-grid">
           <article class="card">
-            <div class="card-source">The Deep View (sponsored)</div>
-            <h3 class="card-title"><a href="https://www.zendesk.com/blog/product-news/outcome-ai-platform/" target="_blank" rel="noopener">Zendesk moves to paying only for what its AI completes</a></h3>
-            <p class="card-summary">Zendesk&#x27;s Outcome AI Platform charges per resolved outcome instead of per seat, split into conversational outcomes (issue solved in a chat) and operational outcomes (a workflow completed across systems, like a refund).</p>
-            <p class="card-why">The conversational vs. operational split is a useful lens for AI pricing and packaging conversations, and &#x27;operational outcome&#x27; is close to how process orchestration value is counted.</p>
-            <a href="https://www.zendesk.com/blog/product-news/outcome-ai-platform/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The Neuron</div>
+            <h3 class="card-title"><a href="https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic" target="_blank" rel="noopener">A reusable &#x27;Check the Claim&#x27; skill for vetting AI productivity stats</a></h3>
+            <p class="card-summary">Gemini in Chrome can now save reusable skills. The Neuron&#x27;s example finds the original study behind a headline number and reports what was measured, against what, over what period, and what the headline leaves out.</p>
+            <p class="card-why">Useful before you cite a vendor&#x27;s &#x27;30% more productive&#x27; number in an ROI deck, and a pattern for checking your own time-saved claims.</p>
+            <a href="https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🌐 Frontier Labs &amp; AI Landscape</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Rundown AI <span class="also">· also in TLDR, The AI Report, The Neuron</span></div>
+            <h3 class="card-title"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">GPT-6.3 Astra follow-up: triple usage limits and a day-long &#x27;Persistent mode&#x27;</a></h3>
+            <p class="card-summary">Plus, Pro and Business plans get three times the usage of GPT-6.2 at the same price, the API is 25% faster, and Persistent mode lets the model work on one problem for up to a day. Reports say OpenAI was behind its Q4 revenue plan after GPT-6.2 disappointed.</p>
+            <p class="card-why">Price and limits are moving fast enough that a Q1 review of which model runs which workflow is worth scheduling.</p>
+            <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
           <article class="card">
-            <div class="card-source">Neatprompts</div>
-            <h3 class="card-title"><a href="https://www.nber.org/papers/w33777" target="_blank" rel="noopener">Study: workers report AI gains, but hours and earnings don&#x27;t move</a></h3>
-            <p class="card-summary">An NBER paper on Danish workers finds people report productivity gains from AI while their hours and pay show no measurable change, as employers reshuffle tasks.</p>
-            <p class="card-why">A caution for time-saved dashboards: track what the saved time turned into, not only the hours.</p>
-            <a href="https://www.nber.org/papers/w33777" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The Neuron</div>
+            <h3 class="card-title"><a href="https://institute.anthropic.com/your-thoughts-on-ai/analysis/" target="_blank" rel="noopener">Anthropic ran 490,000 Claude-led interviews; safety was users&#x27; top ask</a></h3>
+            <p class="card-summary">A Claude-powered interviewer held 15-minute conversations with users in 180 countries. 32% asked for safer AI (a broad bucket including privacy and transparency) and 27% for better access; Anthropic notes respondents self-selected.</p>
+            <p class="card-why">AI-run interviews at this scale are a method you could borrow for internal adoption feedback or win/loss research.</p>
+            <a href="https://institute.anthropic.com/your-thoughts-on-ai/analysis/" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
         </div>
       </section>
   </main>
 
   <footer>
-    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 13, 2026
-    <div class="archive">past days: <a href="archive/2026-12-12.html">2026-12-12</a> · <a href="archive/2026-12-11.html">2026-12-11</a> · <a href="archive/2026-12-10.html">2026-12-10</a> · <a href="archive/2026-12-09.html">2026-12-09</a> · <a href="archive/2026-12-08.html">2026-12-08</a> · <a href="archive/2026-12-07.html">2026-12-07</a> · <a href="archive/2026-12-06.html">2026-12-06</a> · <a href="archive/index.html">all briefings →</a></div>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 14, 2026
+    <div class="archive">past days: <a href="archive/2026-12-13.html">2026-12-13</a> · <a href="archive/2026-12-12.html">2026-12-12</a> · <a href="archive/2026-12-11.html">2026-12-11</a> · <a href="archive/2026-12-10.html">2026-12-10</a> · <a href="archive/2026-12-09.html">2026-12-09</a> · <a href="archive/2026-12-08.html">2026-12-08</a> · <a href="archive/2026-12-07.html">2026-12-07</a> · <a href="archive/index.html">all briefings →</a></div>
   </footer>
 </body>
 </html>

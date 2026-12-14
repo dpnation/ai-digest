@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-14",
+  "note": "Monday edition covering the weekend. GPT-6.3 Astra's launch was covered yesterday, so only the new pricing and limits details appear below.",
+  "stats": {"newsletters_scanned": 31, "read_in_full": 7},
+  "top": [
+    {
+      "title": "Vercel's year in production AI: agents drive 89% of spend, and most teams switch labs",
+      "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "source": "The Neuron",
+      "also_in": [],
+      "summary": "Open-weight models went from 7% to 62% of tokens on Vercel's AI Gateway this year at about a third of the spend, and agent-like traffic made up an estimated 89% of November spending, with 4.2x the model calls of chat apps per hour. Most older models lost half their share within a month of a successor, and 64% of long-running teams had moved to a different lab. DoorDash, Zapier and Airbnb all route repeat jobs to smaller models and save the big ones for hard calls.",
+      "why": "Argues for keeping your workflows' real assets (instructions, edge cases, test examples) model-agnostic and routing routine PMM steps to cheaper models, since the model underneath will keep changing."
+    },
+    {
+      "title": "Bavaria's privacy regulator puts AI agents on its 2027 audit list",
+      "url": "https://ppc.land/bavarias-data-watchdog-puts-ai-agents-on-its-2027-audit-list/",
+      "source": "The AI Report",
+      "also_in": [],
+      "summary": "The Bavarian data protection authority says companies are responsible under GDPR for what their AI agents do with personal data, and it plans to audit agent deployments next year.",
+      "why": "Camunda is a German company, so any agent that touches customer or contact data needs a documented owner, data map and review step before an auditor asks; it is also a strong governance angle for Camunda's agentic orchestration story."
+    },
+    {
+      "title": "Google Cloud: coding agents that passed their own tests failed an independent check 73% of the time",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding",
+      "source": "The Neuron",
+      "also_in": [],
+      "summary": "In Google Cloud's multi-agent coding experiments, 27 of 37 runs that passed the tests the agents wrote for themselves failed against a separate answer key. The post lays out how to design loops where the checker is independent of the worker.",
+      "why": "The same failure applies to PMM workflows where one model drafts and grades its own output; build a separate checker step or a fixed reference set into anything that ships."
+    }
+  ],
+  "try_this": {
+    "title": "Ground a drafting workflow in a one-page fact sheet and make it write [ASK ME] for gaps",
+    "url": "https://app.therundown.ai/guides/answer-customer-emails-with-ai",
+    "how": "Turn your approved messaging and a few past answers into a facts-only sheet, load it into a Claude project or skill, and instruct the model to write [ASK ME: question] instead of guessing. Each time you answer a gap, add it to the sheet so the next draft has it."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "59% of developers now use agents at work, but 69% run one agent alone",
+        "url": "https://archive.techpresso.co/p/your-coding-agent-works-alone",
+        "source": "Techpresso (sponsored)",
+        "also_in": [],
+        "summary": "Stack Overflow data shows agent use at work nearly doubled in a year, yet most people keep agent work in private sessions, so context is lost at handoff. The sponsor, open-source Switch, puts agents like Claude Code and Codex into shared Slack or Teams channels with room-level instructions.",
+        "why": "The handoff problem is the same for a PMM team: shared rooms or shared project instructions keep agent context visible to everyone, not stuck in one person's chat."
+      }
+    ],
+    "governance": [
+      {
+        "title": "AWS Greenlight drafts and checks rules for what agents may do",
+        "url": "https://natesnewsletter.substack.com/p/ai-formal-verification",
+        "source": "Nate's Substack",
+        "also_in": [],
+        "summary": "AWS launched Greenlight on December 1 to draft formal rules for agent behavior and check actions against them, part of a wave of formal-verification work from Anthropic, Google DeepMind and startups. The hard part, Nate argues, is stating business intent precisely and keeping it current.",
+        "why": "Writing down what an agent is allowed to do, in plain rules you can check, is the same discipline your guardrail docs need, and it is close to Camunda's process-as-policy story."
+      },
+      {
+        "title": "Virginia's governor proposes emergency powers over dangerous AI models",
+        "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf",
+        "source": "The Rundown AI",
+        "also_in": [],
+        "summary": "Gov. Abigail Spanberger's AI agenda includes using emergency powers to cut off compute for models deemed dangerous and criminal charges for stripping an open model's guardrails. It lands the same weekend Dario Amodei called on 60 Minutes for a government agency to set the pace of AI development.",
+        "why": "State-level rules keep piling up; worth a line in any AI policy tracker Legal reviews."
+      }
+    ],
+    "competitive": [
+      {
+        "title": "Moody's routes service-call signals to sales with an AI agent and books 20% more meetings",
+        "url": "https://www.salesforce.com/customer-stories/moodys/agentic-sales-recon/",
+        "source": "The AI Report",
+        "also_in": [],
+        "summary": "Moody's used a Salesforce agent to spot expansion signals in service interactions and draft follow-up outreach for reps, lifting meeting rates about 20%.",
+        "why": "Salesforce is packaging cross-team agent workflows as customer proof; note it as a reference story in the agentic orchestration space and a CI signal on how CRM vendors frame orchestration."
+      }
+    ],
+    "measurement": [
+      {
+        "title": "A reusable 'Check the Claim' skill for vetting AI productivity stats",
+        "url": "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic",
+        "source": "The Neuron",
+        "also_in": [],
+        "summary": "Gemini in Chrome can now save reusable skills. The Neuron's example finds the original study behind a headline number and reports what was measured, against what, over what period, and what the headline leaves out.",
+        "why": "Useful before you cite a vendor's '30% more productive' number in an ROI deck, and a pattern for checking your own time-saved claims."
+      }
+    ],
+    "enablement": [],
+    "landscape": [
+      {
+        "title": "GPT-6.3 Astra follow-up: triple usage limits and a day-long 'Persistent mode'",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "source": "The Rundown AI",
+        "also_in": ["TLDR", "The AI Report", "The Neuron"],
+        "summary": "Plus, Pro and Business plans get three times the usage of GPT-6.2 at the same price, the API is 25% faster, and Persistent mode lets the model work on one problem for up to a day. Reports say OpenAI was behind its Q4 revenue plan after GPT-6.2 disappointed.",
+        "why": "Price and limits are moving fast enough that a Q1 review of which model runs which workflow is worth scheduling."
+      },
+      {
+        "title": "Anthropic ran 490,000 Claude-led interviews; safety was users' top ask",
+        "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+        "source": "The Neuron",
+        "also_in": [],
+        "summary": "A Claude-powered interviewer held 15-minute conversations with users in 180 countries. 32% asked for safer AI (a broad bucket including privacy and transparency) and 27% for better access; Anthropic notes respondents self-selected.",
+        "why": "AI-run interviews at this scale are a method you could borrow for internal adoption feedback or win/loss research."
+      }
+    ]
+  }
+}
