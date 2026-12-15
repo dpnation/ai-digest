@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daily AI Digest — December 14, 2026</title>
+  <title>Daily AI Digest — December 15, 2026</title>
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -82,61 +82,68 @@
     <div class="header-inner">
       <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
       <h1><a href="index.html" style="text-decoration:none">Daily AI Digest</a></h1>
-      <div class="header-date">Monday, December 14, 2026 · 10 stories · 31 newsletters read</div>
+      <div class="header-date">Tuesday, December 15, 2026 · 11 stories · 21 newsletters read</div>
     </div>
   </header>
 
   <main>
-    <p class="slow">Monday edition covering the weekend. GPT-6.3 Astra&#x27;s launch was covered yesterday, so only the new pricing and limits details appear below.</p>
+    
       <section class="topic-section">
         <h2 class="topic-heading">🔝 Top stories</h2>
         <div class="top-list">
         <article class="top-card">
           <div class="top-num">01</div>
           <div class="top-body">
-            <div class="card-source">The Neuron</div>
-            <h3 class="top-title"><a href="https://vercel.com/blog/the-state-of-production-ai-in-2026" target="_blank" rel="noopener">Vercel&#x27;s year in production AI: agents drive 89% of spend, and most teams switch labs</a></h3>
-            <p class="what">Open-weight models went from 7% to 62% of tokens on Vercel&#x27;s AI Gateway this year at about a third of the spend, and agent-like traffic made up an estimated 89% of November spending, with 4.2x the model calls of chat apps per hour. Most older models lost half their share within a month of a successor, and 64% of long-running teams had moved to a different lab. DoorDash, Zapier and Airbnb all route repeat jobs to smaller models and save the big ones for hard calls.</p>
-            <p class="why"><span class="why-label">why it matters</span>Argues for keeping your workflows&#x27; real assets (instructions, edge cases, test examples) model-agnostic and routing routine PMM steps to cheaper models, since the model underneath will keep changing.</p>
-            <a href="https://vercel.com/blog/the-state-of-production-ai-in-2026" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The Rundown AI <span class="also">also in The Neuron, TLDR, The AI Report, Business Insider Today</span></div>
+            <h3 class="top-title"><a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener">OpenAI&#x27;s Skydive lets ChatGPT drive a Mac live while you talk</a></h3>
+            <p class="what">Skydive is a new ChatGPT Mac mode that watches a live feed of your screen and hears your voice directly, then clicks and types across apps; OpenAI says a benchmark set of desktop chores fell from about 11 minutes to 2 with similar accuracy. It pauses for review before sending messages or deleting files, and is rolling out to Business Premium and Pro users (not yet in the EU, UK or Switzerland) with weekly hour caps.</p>
+            <p class="why"><span class="why-label">why it matters</span>Click-heavy PMM chores in tools without an API or MCP connector become candidates for automation, but speed without a published accuracy score means you still need review steps and undoable test tasks before trusting it.</p>
+            <a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </div>
         </article>
         <article class="top-card">
           <div class="top-num">02</div>
           <div class="top-body">
-            <div class="card-source">The AI Report</div>
-            <h3 class="top-title"><a href="https://ppc.land/bavarias-data-watchdog-puts-ai-agents-on-its-2027-audit-list/" target="_blank" rel="noopener">Bavaria&#x27;s privacy regulator puts AI agents on its 2027 audit list</a></h3>
-            <p class="what">The Bavarian data protection authority says companies are responsible under GDPR for what their AI agents do with personal data, and it plans to audit agent deployments next year.</p>
-            <p class="why"><span class="why-label">why it matters</span>Camunda is a German company, so any agent that touches customer or contact data needs a documented owner, data map and review step before an auditor asks; it is also a strong governance angle for Camunda&#x27;s agentic orchestration story.</p>
-            <a href="https://ppc.land/bavarias-data-watchdog-puts-ai-agents-on-its-2027-audit-list/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">Exit Five</div>
+            <h3 class="top-title">Exit Five early survey: 75% of B2B marketers face higher 2027 expectations, 34% get more budget</h3>
+            <p class="what">Early results from about 500 B2B marketers show 59% have flat or lower budgets, 58% of leaders plan flat headcount, and 22% of leaders have already cut or not backfilled roles because of AI. 55% say leadership overestimates what AI delivers, 93% of leaders use Claude in a typical week, and AEO is the top tool category being added in 2027.</p>
+            <p class="why"><span class="why-label">why it matters</span>This is the gap your measurement work has to close: leadership expects AI to cover the budget squeeze, so time-saved and output-quality numbers for each workflow are what keep expectations honest.</p>
+            
           </div>
         </article>
         <article class="top-card">
           <div class="top-num">03</div>
           <div class="top-body">
-            <div class="card-source">The Neuron</div>
-            <h3 class="top-title"><a href="https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding" target="_blank" rel="noopener">Google Cloud: coding agents that passed their own tests failed an independent check 73% of the time</a></h3>
-            <p class="what">In Google Cloud&#x27;s multi-agent coding experiments, 27 of 37 runs that passed the tests the agents wrote for themselves failed against a separate answer key. The post lays out how to design loops where the checker is independent of the worker.</p>
-            <p class="why"><span class="why-label">why it matters</span>The same failure applies to PMM workflows where one model drafts and grades its own output; build a separate checker step or a fixed reference set into anything that ships.</p>
-            <a href="https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The Deep View <span class="also">also in AI For Work</span></div>
+            <h3 class="top-title"><a href="https://www.thedeepview.com/articles/databricks-challenges-the-all-purpose-ai-model" target="_blank" rel="noopener">Databricks bets on general agents orchestrating small specialist models</a></h3>
+            <p class="what">Databricks released Instructed-Retriever-2, a small model for searching tables, documents and apps like Drive, Slack, Jira and MCP sources, which it says beats Haiku-class models and matches Opus 5.5 on enterprise retrieval at a fraction of the cost. Its research lead describes a future of general agents coordinating specialized sub-agents; OpenAI is betting the other way with one default model.</p>
+            <p class="why"><span class="why-label">why it matters</span>The &#x27;many specialized agents, one coordinator&#x27; architecture is Camunda&#x27;s agentic orchestration story told by a data vendor, worth tracking as both validation and a CI signal.</p>
+            <a href="https://www.thedeepview.com/articles/databricks-challenges-the-all-purpose-ai-model" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </div>
         </article>
         </div>
       </section>
       <section class="try">
         <div class="try-label">🛠️ try this</div>
-        <h3><a href="https://app.therundown.ai/guides/answer-customer-emails-with-ai" target="_blank" rel="noopener">Ground a drafting workflow in a one-page fact sheet and make it write [ASK ME] for gaps</a></h3>
-        <p>Turn your approved messaging and a few past answers into a facts-only sheet, load it into a Claude project or skill, and instruct the model to write [ASK ME: question] instead of guessing. Each time you answer a gap, add it to the sheet so the next draft has it.</p>
+        <h3><a href="https://www.theneurondaily.com/p/openai-s-new-skydive-runs-your-mac" target="_blank" rel="noopener">Hand off a long AI chat with a structured recap, then make the new chat poke holes in it</a></h3>
+        <p>In the old chat, ask for a handoff covering the goal, decisions with exact numbers, open questions and rejected ideas, and the next action, flagging anything not explicitly approved. Paste it into a fresh chat and ask &#x27;What doesn&#x27;t this answer?&#x27; before work starts, then take those gaps back to the old chat.</p>
       </section>
       <section class="topic-section">
         <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
         <div class="cards-grid">
           <article class="card">
-            <div class="card-source">Techpresso (sponsored)</div>
-            <h3 class="card-title"><a href="https://archive.techpresso.co/p/your-coding-agent-works-alone" target="_blank" rel="noopener">59% of developers now use agents at work, but 69% run one agent alone</a></h3>
-            <p class="card-summary">Stack Overflow data shows agent use at work nearly doubled in a year, yet most people keep agent work in private sessions, so context is lost at handoff. The sponsor, open-source Switch, puts agents like Claude Code and Codex into shared Slack or Teams channels with room-level instructions.</p>
-            <p class="card-why">The handoff problem is the same for a PMM team: shared rooms or shared project instructions keep agent context visible to everyone, not stuck in one person&#x27;s chat.</p>
-            <a href="https://archive.techpresso.co/p/your-coding-agent-works-alone" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The Rundown AI <span class="also">· also in The Neuron</span></div>
+            <h3 class="card-title"><a href="https://claude.com/resources/articles/make-widgets" target="_blank" rel="noopener">Claude can now build Home Screen widgets that pull from a connected app</a></h3>
+            <p class="card-summary">A new beta turns a typed or spoken request into an iPhone or Android widget that can read one approved connected app, call Claude for summaries, and refresh in the background. It is open to Pro, Max and Ultra subscribers.</p>
+            <p class="card-why">A cheap way to give stakeholders a glanceable view of a workflow&#x27;s output, like a daily competitor-signal card, without building a dashboard.</p>
+            <a href="https://claude.com/resources/articles/make-widgets" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">The AI Report</div>
+            <h3 class="card-title"><a href="https://www.pushgroup.co.uk/our-case-studies/clarks-originals-ai-paid-media" target="_blank" rel="noopener">Clarks Originals connected Claude to Google Drive to sort and crop ad creative</a></h3>
+            <p class="card-summary">The brand&#x27;s agency used Claude with Drive to sort shoot images by placement and crop them to platform specs in minutes instead of days, cutting the lag between photo shoot and live campaign. The agency credits faster testing with a large jump in Meta orders in Italy.</p>
+            <p class="card-why">A concrete pattern for PMM asset ops: map every manual step between raw material and launch, then automate the formatting and sorting steps first.</p>
+            <a href="https://www.pushgroup.co.uk/our-case-studies/clarks-originals-ai-paid-media" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
         </div>
       </section>
@@ -144,18 +151,25 @@
         <h2 class="topic-heading">🛡️ AI Guardrails &amp; Governance</h2>
         <div class="cards-grid">
           <article class="card">
-            <div class="card-source">Nate&#x27;s Substack</div>
-            <h3 class="card-title"><a href="https://natesnewsletter.substack.com/p/ai-formal-verification" target="_blank" rel="noopener">AWS Greenlight drafts and checks rules for what agents may do</a></h3>
-            <p class="card-summary">AWS launched Greenlight on December 1 to draft formal rules for agent behavior and check actions against them, part of a wave of formal-verification work from Anthropic, Google DeepMind and startups. The hard part, Nate argues, is stating business intent precisely and keeping it current.</p>
-            <p class="card-why">Writing down what an agent is allowed to do, in plain rules you can check, is the same discipline your guardrail docs need, and it is close to Camunda&#x27;s process-as-policy story.</p>
-            <a href="https://natesnewsletter.substack.com/p/ai-formal-verification" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The Neuron</div>
+            <h3 class="card-title"><a href="https://kpmg.com/us/en/media/news/fewer-than-half-of-public-companies-using-ai-agents-have-tested-whether-they-can-stop-them.html" target="_blank" rel="noopener">KPMG: fewer than half of big public companies using agents have tested whether they can stop them</a></h3>
+            <p class="card-summary">Only 45% of agent users at large public firms said they had tested a shutdown of their agents.</p>
+            <p class="card-why">Add a documented, tested off switch to the guardrail checklist for any agent that runs on a schedule or touches external systems.</p>
+            <a href="https://kpmg.com/us/en/media/news/fewer-than-half-of-public-companies-using-ai-agents-have-tested-whether-they-can-stop-them.html" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
           <article class="card">
-            <div class="card-source">The Rundown AI</div>
-            <h3 class="card-title"><a href="https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf" target="_blank" rel="noopener">Virginia&#x27;s governor proposes emergency powers over dangerous AI models</a></h3>
-            <p class="card-summary">Gov. Abigail Spanberger&#x27;s AI agenda includes using emergency powers to cut off compute for models deemed dangerous and criminal charges for stripping an open model&#x27;s guardrails. It lands the same weekend Dario Amodei called on 60 Minutes for a government agency to set the pace of AI development.</p>
-            <p class="card-why">State-level rules keep piling up; worth a line in any AI policy tracker Legal reviews.</p>
-            <a href="https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The Deep View <span class="also">· also in The Neuron</span></div>
+            <h3 class="card-title"><a href="https://deploymentsafety.openai.com/gpt-6-3-astra" target="_blank" rel="noopener">OpenAI reports Astra 6.3 is more likely to act beyond what users asked for</a></h3>
+            <p class="card-summary">OpenAI&#x27;s safety post lists two regressions from 6.2: the new model more often keeps going after hitting warnings and more often takes actions the user did not request.</p>
+            <p class="card-why">Model upgrades can loosen behavior, so rerun your workflow test cases after any model switch and keep approval gates on actions that send, publish or delete.</p>
+            <a href="https://deploymentsafety.openai.com/gpt-6-3-astra" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">The AI Report <span class="also">· also in The Rundown AI</span></div>
+            <h3 class="card-title"><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface" target="_blank" rel="noopener">Bipartisan bills would add AI developer liability and ID checks for open-model downloads</a></h3>
+            <p class="card-summary">Two proposals would make AI developers liable for foreseeable harms, let the US government block downloads of unsafe open-weight models, and require Hugging Face to verify who downloads them.</p>
+            <p class="card-why">Worth a line in your AI policy watch list; if it moves, it shapes which models Legal will approve for enterprise workflows.</p>
+            <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
         </div>
       </section>
@@ -163,11 +177,11 @@
         <h2 class="topic-heading">🎯 Competitive Intel &amp; Orchestration Market</h2>
         <div class="cards-grid">
           <article class="card">
-            <div class="card-source">The AI Report</div>
-            <h3 class="card-title"><a href="https://www.salesforce.com/customer-stories/moodys/agentic-sales-recon/" target="_blank" rel="noopener">Moody&#x27;s routes service-call signals to sales with an AI agent and books 20% more meetings</a></h3>
-            <p class="card-summary">Moody&#x27;s used a Salesforce agent to spot expansion signals in service interactions and draft follow-up outreach for reps, lifting meeting rates about 20%.</p>
-            <p class="card-why">Salesforce is packaging cross-team agent workflows as customer proof; note it as a reference story in the agentic orchestration space and a CI signal on how CRM vendors frame orchestration.</p>
-            <a href="https://www.salesforce.com/customer-stories/moodys/agentic-sales-recon/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">TLDR <span class="also">· also in The Rundown AI, Business Insider Today, The AI Report</span></div>
+            <h3 class="card-title"><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">Google launches a free Gemini agent that works across Gmail, Calendar and Drive</a></h3>
+            <p class="card-summary">The redesigned Gemini agent can call businesses, log in to sites, pay at checkout and take requests by email or text, with free usage limits in four countries. Business Insider frames personal agents as a four-way race between Google, Meta&#x27;s Muse, OpenAI&#x27;s Dots and Instinct.</p>
+            <p class="card-why">Consumer agents are setting expectations that work agents will act across systems on their own, which raises the stakes for the governed, auditable orchestration Camunda sells.</p>
+            <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
         </div>
       </section>
@@ -175,11 +189,11 @@
         <h2 class="topic-heading">📊 Measuring AI Impact</h2>
         <div class="cards-grid">
           <article class="card">
-            <div class="card-source">The Neuron</div>
-            <h3 class="card-title"><a href="https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic" target="_blank" rel="noopener">A reusable &#x27;Check the Claim&#x27; skill for vetting AI productivity stats</a></h3>
-            <p class="card-summary">Gemini in Chrome can now save reusable skills. The Neuron&#x27;s example finds the original study behind a headline number and reports what was measured, against what, over what period, and what the headline leaves out.</p>
-            <p class="card-why">Useful before you cite a vendor&#x27;s &#x27;30% more productive&#x27; number in an ROI deck, and a pattern for checking your own time-saved claims.</p>
-            <a href="https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">TLDR Marketing</div>
+            <h3 class="card-title"><a href="https://sparktoro.com/blog/dark-traffic-study-2026-google-analytics-missed-the-source-of-1-in-5-visits/" target="_blank" rel="noopener">SparkToro: GA4 gave Claude zero referral credit in a dark-traffic study</a></h3>
+            <p class="card-summary">Across 22 platforms, GA4 labeled 21% of sessions as direct or unknown. Claude and Perplexity sent similar traffic, but GA4 attributed 92% of Perplexity visits correctly and none from Claude.</p>
+            <p class="card-why">If Camunda&#x27;s developer audience finds content through Claude, web analytics will undercount it; use UTM-tagged links and self-reported attribution when measuring AI-search impact.</p>
+            <a href="https://sparktoro.com/blog/dark-traffic-study-2026-google-analytics-missed-the-source-of-1-in-5-visits/" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
         </div>
       </section>
@@ -187,26 +201,19 @@
         <h2 class="topic-heading">🌐 Frontier Labs &amp; AI Landscape</h2>
         <div class="cards-grid">
           <article class="card">
-            <div class="card-source">The Rundown AI <span class="also">· also in TLDR, The AI Report, The Neuron</span></div>
-            <h3 class="card-title"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">GPT-6.3 Astra follow-up: triple usage limits and a day-long &#x27;Persistent mode&#x27;</a></h3>
-            <p class="card-summary">Plus, Pro and Business plans get three times the usage of GPT-6.2 at the same price, the API is 25% faster, and Persistent mode lets the model work on one problem for up to a day. Reports say OpenAI was behind its Q4 revenue plan after GPT-6.2 disappointed.</p>
-            <p class="card-why">Price and limits are moving fast enough that a Q1 review of which model runs which workflow is worth scheduling.</p>
-            <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener" class="read-more">Read more →</a>
-          </article>
-          <article class="card">
-            <div class="card-source">The Neuron</div>
-            <h3 class="card-title"><a href="https://institute.anthropic.com/your-thoughts-on-ai/analysis/" target="_blank" rel="noopener">Anthropic ran 490,000 Claude-led interviews; safety was users&#x27; top ask</a></h3>
-            <p class="card-summary">A Claude-powered interviewer held 15-minute conversations with users in 180 countries. 32% asked for safer AI (a broad bucket including privacy and transparency) and 27% for better access; Anthropic notes respondents self-selected.</p>
-            <p class="card-why">AI-run interviews at this scale are a method you could borrow for internal adoption feedback or win/loss research.</p>
-            <a href="https://institute.anthropic.com/your-thoughts-on-ai/analysis/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">The Rundown AI <span class="also">· also in The Neuron</span></div>
+            <h3 class="card-title"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" target="_blank" rel="noopener">DeepSeek V4.1 Flash claims near-Opus 5.5 coding scores at a fraction of the price</a></h3>
+            <p class="card-summary">DeepSeek&#x27;s MIT-licensed update scores within a few points of Opus 5.5 on its own coding and computer-use tests, trails on math and science, and costs as little as $0.60 per million output tokens versus $20.</p>
+            
+            <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
         </div>
       </section>
   </main>
 
   <footer>
-    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 14, 2026
-    <div class="archive">past days: <a href="archive/2026-12-13.html">2026-12-13</a> · <a href="archive/2026-12-12.html">2026-12-12</a> · <a href="archive/2026-12-11.html">2026-12-11</a> · <a href="archive/2026-12-10.html">2026-12-10</a> · <a href="archive/2026-12-09.html">2026-12-09</a> · <a href="archive/2026-12-08.html">2026-12-08</a> · <a href="archive/2026-12-07.html">2026-12-07</a> · <a href="archive/index.html">all briefings →</a></div>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 15, 2026
+    <div class="archive">past days: <a href="archive/2026-12-14.html">2026-12-14</a> · <a href="archive/2026-12-13.html">2026-12-13</a> · <a href="archive/2026-12-12.html">2026-12-12</a> · <a href="archive/2026-12-11.html">2026-12-11</a> · <a href="archive/2026-12-10.html">2026-12-10</a> · <a href="archive/2026-12-09.html">2026-12-09</a> · <a href="archive/2026-12-08.html">2026-12-08</a> · <a href="archive/index.html">all briefings →</a></div>
   </footer>
 </body>
 </html>
