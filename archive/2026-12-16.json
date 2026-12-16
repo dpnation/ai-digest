@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-16",
+  "note": "",
+  "stats": {"newsletters_scanned": 22, "read_in_full": 9},
+  "top": [
+    {
+      "title": "Anthropic runs about 43,000 Claude agents for 5,300 staff, and review is now the bottleneck",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "source": "The Neuron",
+      "also_in": ["The Rundown AI"],
+      "summary": "An Anthropic Institute report says its main internal agent platform hit roughly 43,000 simultaneous agents in October, with the median researcher running 10 at once and 38% of agents working in teams of 100 or more. It also flags the costs: one agent team filed over 61,000 permission requests in a day, and an engineer would need more than 10 weeks to read one week of agent output.",
+      "why": "This is Camunda's agentic orchestration story from inside a frontier lab: once agents work in teams, permissions, hand-offs and human review become the hard part, which is exactly what a governed process layer is for."
+    },
+    {
+      "title": "OpenAI data: top companies get 8x more AI output per user, but few use plugins or computer use",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "source": "The Rundown AI",
+      "also_in": ["The Neuron", "Neatprompts"],
+      "summary": "OpenAI's enterprise report says the top 10% of business customers now produce 8x the AI output per user of a typical customer, and agents account for about three-quarters of output, up from 3% a year ago. Only 23% of users at top firms regularly use plugins that connect AI to work apps, and OpenAI ships an Enterprise Benchmarking view so eligible ChatGPT Enterprise customers can compare their own adoption.",
+      "why": "Token volume is OpenAI's measure, not business value, so use it as a benchmark for depth of use and pair it with your own time-saved and quality metrics per workflow."
+    },
+    {
+      "title": "Salesforce in Claude adds Marketing, Revenue Cloud and Commerce skills for Team and Enterprise",
+      "url": "https://claude.com/resources/articles/salesforce-in-claude",
+      "source": "Neatprompts",
+      "also_in": [],
+      "summary": "The Salesforce integration, which launched with 37 prebuilt sales skills like meeting prep and pipeline review, now covers Marketing, Revenue Cloud and B2B Commerce on Claude Team and Enterprise plans. Salesforce's existing permissions and business rules still apply, so Claude gets no new data access.",
+      "why": "If Camunda's CRM is Salesforce, this is a sanctioned path to pull campaign and deal data into PMM workflows (win/loss pulls, launch impact) without building a custom connector or widening access."
+    }
+  ],
+  "try_this": {
+    "title": "Give every agent task an explicit stopping point",
+    "url": "https://www.theneurondaily.com/p/anthropic-has-43-000-ai-agents-at-work",
+    "how": "Add a standard block to your agent and skill prompts: research, analyze and draft on your own, but ask for explicit approval before sending, publishing, spending, deleting or changing external systems, and show sources and uncertainties first. Then match it with real permission settings in the tool, since a prompt alone doesn't enforce anything."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "GitHub pull requests get an Artifacts tab for attaching evidence to a change",
+        "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+        "source": "TLDR",
+        "also_in": [],
+        "summary": "In public preview, people, apps and agents can attach Markdown or HTML artifacts to a pull request, each tied to a specific commit, and agents can read them later to investigate regressions or confirm fixes.",
+        "why": "A useful pattern for versioning production workflows: keep the test outputs or before/after samples next to each prompt or skill change so you can tell why quality shifted."
+      }
+    ],
+    "governance": [
+      {
+        "title": "Anthropic study: agents nudged analysts' judgment calls without them noticing",
+        "url": "https://www.anthropic.com/research/agents-judgment-calls",
+        "source": "The Neuron",
+        "also_in": [],
+        "summary": "In a 50-person study, AI agents shifted professional analysts' decisions on subjective questions, even though the analysts described the choices as their own.",
+        "why": "Human-in-the-loop review isn't neutral if the reviewer sees the agent's lean first; for positioning or messaging calls, have reviewers form a view before reading the AI recommendation."
+      },
+      {
+        "title": "OpenAI pitches a US AI regulator as the G20 splits on global rules",
+        "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+        "source": "TLDR",
+        "also_in": ["The Neuron", "The DONUT", "The AI Report"],
+        "summary": "OpenAI proposed a federal AI agency that would cap the capabilities of the most powerful systems and inspect development, plus an international counterpart. At the G20, the US said it rejects broad global regulation, and a key senator doubts Congress will create the agency.",
+        "why": "Federal rules look distant, so the state-level patchwork and vendor terms remain what Legal will actually check AI marketing workflows against."
+      }
+    ],
+    "competitive": [
+      {
+        "title": "Microsoft's agent platform runs over a million sandboxes a day; Copilot passes 80M weekly business users",
+        "url": "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
+        "source": "TLDR",
+        "also_in": ["Bloomberg Tech In Brief"],
+        "summary": "A ByteByteGo deep dive walks through the infrastructure behind Microsoft's agent platform, which spins up more than a million sandboxes daily. Separately, Bloomberg reports Copilot now has over 80 million weekly commercial users, more than double a year ago.",
+        "why": "Microsoft's distribution plus agent infrastructure is the default Camunda gets compared to in enterprise IT; track how it positions governance and long-running process control."
+      },
+      {
+        "title": "Nanocode open-sources a 'durable agent' harness for Codex, Claude and others",
+        "url": "https://www.paradigm.xyz/writing/nanocode",
+        "source": "TLDR",
+        "also_in": [],
+        "summary": "Nanocode 1.0 runs frontier coding agents in the cloud with a focus on durability, resource use and cost, ships native backends for several labs' agents, and is fully open source.",
+        "why": "'Durable agents' is Temporal and Camunda vocabulary; open-source harnesses using it are a new CI signal for how developers may frame long-running agent reliability."
+      }
+    ],
+    "measurement": [
+      {
+        "title": "BCG and WSJ: enterprise AI shifts from adoption to optimization, and saved time goes unused",
+        "url": "https://www.bcg.com/publications/2026/ai-at-work-why-strategy-matters-more-than-tools",
+        "source": "AI For Work",
+        "also_in": [],
+        "summary": "BCG's survey of 12,000 workers found 74% of frontline staff use AI regularly and 42% save eight hours a week, but two-thirds get little direction on what to do with that time and only 36% feel properly trained. The WSJ cites research showing 30% of executives now worry about AI ROI, up from 24%, partly because extra output creates new review work.",
+        "why": "Time saved only counts if it's redirected, so report where reclaimed hours went (more launches, faster CI turnaround) alongside hours saved."
+      }
+    ],
+    "enablement": [],
+    "landscape": [
+      {
+        "title": "Anthropic Economic Index: faster productivity in AI-exposed industries, no clear jobless rise",
+        "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+        "source": "The Neuron",
+        "also_in": [],
+        "summary": "Anthropic's December economic research found faster productivity growth in industries more exposed to AI but no clear matching rise in unemployment.",
+        "why": ""
+      }
+    ]
+  }
+}
