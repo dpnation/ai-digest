@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-17",
+  "note": "",
+  "stats": {"newsletters_scanned": 19, "read_in_full": 8},
+  "top": [
+    {
+      "title": "Four states sue OpenAI, Anthropic, Google and others to pause high-risk AI work",
+      "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+      "source": "The Rundown AI",
+      "also_in": ["The AI Report", "The Neuron", "1440 Daily Digest"],
+      "summary": "Attorneys general from four states want frontier labs barred from their riskiest model work until an independent monitor signs off, and want at least 10% of compute spent on safety. Sworn statements from former OpenAI and Anthropic researchers in the case allege both companies loosened their own safety checks under launch pressure.",
+      "why": "Expect Legal and Security to ask how you vet vendor safety claims; keep a short, dated vendor-risk note for each model provider your PMM workflows depend on."
+    },
+    {
+      "title": "Claude Code can now subscribe to events from MCP servers (beta)",
+      "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+      "source": "TLDR AI",
+      "also_in": [],
+      "summary": "MCP servers that publish events can now push them to Claude Code, so a session can react when something changes instead of being asked to check.",
+      "why": "This moves PMM agents from on-demand to trigger-driven (a competitor page changes, a launch ticket moves), and it is an event-driven story that lines up with how Camunda talks about orchestration."
+    },
+    {
+      "title": "ChatGPT memory keeps sensitive personal details users mention in chats",
+      "url": "https://www.bloomberg.com/newsletters/tech-in-depth/latest",
+      "source": "Bloomberg Technology",
+      "also_in": [],
+      "summary": "Bloomberg reports that ChatGPT's memory stores personal information people share in conversation, including categories that privacy laws treat as sensitive. OpenAI says it doesn't use that data for ads, but many users don't know it is kept.",
+      "why": "Add memory settings to the team's AI usage guidelines: what may go into a personal ChatGPT account, and whether memory stays on for work use."
+    }
+  ],
+  "try_this": {
+    "title": "Teach ChatGPT your writing style from one sample",
+    "url": "https://app.therundown.ai/guides/draft-email-replies-in-your-voice-with-chatgpt",
+    "how": "Turn on Settings > Personalization > Reference my writing style, or paste one scrubbed past email with 'use this for style only' and compare drafts before and after. Use the paste route rather than connecting a work inbox until IT has approved that connector."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "OpenAI publishes developer docs for building and publishing ChatGPT plugins",
+        "url": "https://developers.openai.com/plugins",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "OpenAI posted documentation covering how to build, test and publish plugins on its platform.",
+        "why": "Useful for comparing packaging options if a PMM skill you built for Claude also needs a ChatGPT version."
+      }
+    ],
+    "governance": [
+      {
+        "title": "Google pays $1B to the FTC and must offer schools Search without AI",
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+        "source": "The Rundown AI",
+        "also_in": ["The AI Report", "The Neuron", "Bloomberg Technology"],
+        "summary": "The record children's privacy settlement says Google turned on Gemini for kids without parental consent; schools now get an AI-free Search option for five years with no price penalty. Adobe also added a switch to turn off generative AI in Photoshop and Lightroom this week.",
+        "why": "Regulators and customers are treating a real AI off switch as table stakes, a point worth building into your own rollout and opt-out design."
+      },
+      {
+        "title": "Meta shares its method for anonymizing unstructured text",
+        "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+        "source": "TLDR",
+        "also_in": [],
+        "summary": "Meta describes a set of transformations that cut how often people can be re-identified from free-text data to a very low rate.",
+        "why": "A reference for scrubbing call transcripts and win/loss notes before they go into CI or messaging workflows."
+      }
+    ],
+    "competitive": [
+      {
+        "title": "Dataiku survey: only 19% of enterprises can name every production agent's purpose",
+        "url": "https://www.dataiku.com/lp/enterprise-ai-success-report-2026",
+        "source": "The Rundown AI (sponsored)",
+        "also_in": [],
+        "summary": "Dataiku's survey of 3,000+ AI decision-makers says 92% will raise AI budgets in 2027, but only 39% have fully operational AI governance and few can inventory their agents.",
+        "why": "A citable stat for Camunda's agent visibility and control message; note it is vendor research."
+      },
+      {
+        "title": "Cyera raises $1B at a $20B valuation to police AI agents' data access",
+        "url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise",
+        "source": "The Neuron",
+        "also_in": [],
+        "summary": "The data security company will expand tools that monitor which company data AI agents can reach.",
+        "why": "Agent governance is drawing big money from the security side; watch for overlap with orchestration vendors' governance claims."
+      },
+      {
+        "title": "Decision models become a product category: Gemini Decision 2, Nemotron 3.5 Decision, OpenRouter Decisions API",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "Google shipped a faster Gemini Decision model, NVIDIA released an open 8B model for picking among user-defined options, and OpenRouter merged judgments and data extraction into one endpoint.",
+        "why": "AI vendors are packaging 'decisions' for agents, which runs close to Camunda's decision automation story; worth a CI watch item."
+      }
+    ],
+    "measurement": [
+      {
+        "title": "BNY cut vendor contract review from four hours to one",
+        "url": "https://case-studies.ai/case-studies/document-intelligence/DI-012-legal-contract-review-bny/",
+        "source": "The AI Report",
+        "also_in": [],
+        "summary": "BNY's legal team uses AI to compare each contract against written internal standards, which cut review time by 75%. The write-up notes the standards had to be documented first.",
+        "why": "A clean time-saved pattern: baseline minutes per item, then measure the comparison step AI takes over."
+      },
+      {
+        "title": "Guru benchmark: direct MCP connections burn far more tokens than a curated knowledge layer",
+        "url": "https://www.getguru.com/token-consumption-in-knowledge-work",
+        "source": "The Deep View (sponsored)",
+        "also_in": [],
+        "summary": "Guru says 224 real employee questions answered through its verified knowledge layer used 79% fewer tokens than letting AI search connected tools directly, and includes a one-week test to run yourself.",
+        "why": "Token cost per answer is a metric worth tracking as PMM agents pick up more connectors; treat the numbers as vendor claims."
+      }
+    ],
+    "enablement": [],
+    "landscape": []
+  }
+}
