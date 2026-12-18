@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-18",
+  "note": "Lighter Friday: several newsletters are winding down for the holidays, and much of yesterday's news (state lawsuits, MCP events) was already covered.",
+  "stats": {"newsletters_scanned": 19, "read_in_full": 9},
+  "top": [
+    {
+      "title": "AI for GTM Report: 73% of GTM teams use Claude Code, but only 13% run a system that improves itself",
+      "url": "https://knowledge.gtmstrategist.com/p/ai-for-gtm-report",
+      "source": "GTM Strategist",
+      "also_in": [],
+      "summary": "Maja Voje and Kyle Poyar surveyed 300 GTM leaders: teams reporting big AI impact rose from 24% to 43%, but two-thirds still just speed up old tasks, only 20% have built real AI infrastructure, and custom skills add far less measured impact (+0.2 on a 10-point scale) than agents wired to real data and integrations (+0.9). They also propose a commit-or-kill matrix for AI experiments, since 38% of companies have a pilot stuck 'in evaluation' for over a year.",
+      "why": "Gives you external benchmarks and a ready-made argument for prioritizing data-connected agents over standalone skills in your 2027 PMM workflow roadmap."
+    },
+    {
+      "title": "Salesforce bundles four acquisitions into a suite for managing how AI describes your brand",
+      "url": "https://www.thedeepview.com/articles/salesforce-sees-ai-as-shopping-s-new-gatekeeper",
+      "source": "The Deep View",
+      "also_in": ["AI For Work", "TLDR Marketing"],
+      "summary": "Salesforce's new Marketing Cloud portfolio combines Palmata, Listen Labs, Qualified and Cimulate to audit how AI assistants represent a brand, recommend content fixes, and run AI research and website agents; it says its own team saw a 17% lift in positive AI brand perception in 30 days. Marketing Week's 2027 trends piece makes the same point: brands will need to track how often assistants choose them, not just mention them.",
+      "why": "AI answer-engine visibility is becoming a measurable PMM output; worth a workflow that regularly checks how assistants describe Camunda versus orchestration rivals."
+    },
+    {
+      "title": "Claude for Microsoft 365 adds Outlook, and plugins can now use Claude sign-in",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "source": "TLDR AI",
+      "also_in": [],
+      "summary": "Claude now works inside Outlook alongside Excel, PowerPoint and Word for email drafting, meeting handling and document redlining. Separately, users can sign up for or sign in to supported plugins with their Claude account, which removes a setup step for connecting tools.",
+      "why": "Puts Claude where enterprise marketers already work, which changes the enablement story and the data-access questions IT and Security will ask about mail."
+    }
+  ],
+  "try_this": {
+    "title": "Make the AI interview you before it drafts",
+    "url": "https://app.therundown.ai/guides/get-better-ai-drafts-with-five-questions",
+    "how": "For your next brief or handoff, add: 'Before you draft, ask me five questions, one at a time, using each answer to pick the next. Then write it using only my answers.' Then stress-test it with a scenario (for example, 'approval hasn't come back by Friday, what happens?') and move any condition that changes the decision to the first line."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "Claude Code best practices have moved from prompts to setup",
+        "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "A long guide argues that results now depend more on how you configure Claude Code (project files, skills, tools, context) than on how you word individual prompts.",
+        "why": "Supports treating PMM workflows as versioned setups with documentation, not prompt libraries."
+      },
+      {
+        "title": "Claude adds Quick Write dictation across desktop apps",
+        "url": "https://claude.com/resources/articles/talk-instead-of-type",
+        "source": "The Rundown AI",
+        "also_in": ["The Neuron"],
+        "summary": "A beta on individual plans lets you dictate into any desktop app's text field and have Claude rewrite selected text; it skips terminals and password fields and stores requests as text. Live voice translation in 50 languages also launched in beta.",
+        "why": "A low-friction entry point for teammates who don't yet open a chat window, but note it is individual-plan only for now."
+      },
+      {
+        "title": "Context Mode keeps tool output out of your agent's context window",
+        "url": "https://join.theaigent.xyz/p/new-post-f800",
+        "source": "TheAIgent",
+        "also_in": [],
+        "summary": "An open-source plugin with 41,000+ GitHub stars keeps full tool output on your machine and passes the agent only what it needs, cutting context use.",
+        "why": "Relevant if long-running research or CI agents are hitting context limits or token costs."
+      }
+    ],
+    "governance": [
+      {
+        "title": "Test: business rules in the prompt failed 10 of 60 times; checks below the model failed none",
+        "url": "https://www.cdata.com/lp/ai-governance-whitepaper/",
+        "source": "The Rundown AI (sponsored)",
+        "also_in": [],
+        "summary": "In a vendor whitepaper, five models tried to follow a rule spanning three live systems; with the rule only in instructions they broke it in 10 of 60 runs, and with the rule enforced by a tool check at the connector layer they broke it in none.",
+        "why": "Vendor data, but a useful framing for guardrail docs: put hard rules in tools and permissions, not only in prompts."
+      },
+      {
+        "title": "Agents now run more than half of shell commands on enterprise endpoints",
+        "url": "https://siliconangle.com/2026/12/14/ai-agents-now-run-more-than-half-of-shell-commands-on-enterprise-endpoints-bloom-finds/",
+        "source": "AI For Work",
+        "also_in": ["The Deep View"],
+        "summary": "Endpoint data from Bloom shows AI agents, not people, now issue the majority of shell commands on monitored enterprise machines.",
+        "why": "A concrete stat for Security and IT conversations about agent permissions and audit trails, and for Camunda's governed-orchestration story."
+      },
+      {
+        "title": "House Democrats publish an AI Bill of Rights as labs push their own rules",
+        "url": "https://www.thedeepview.com/articles/ai-regulation-is-becoming-a-battle-of-incentives",
+        "source": "The Deep View",
+        "also_in": ["AI For Work"],
+        "summary": "The ten-point framework, meant to guide legislation once Democrats control Congress in January, covers child safety, job protections, deepfakes, off-switches and a human final say in consequential decisions; analysts warn about regulatory capture as Anthropic pushes its own proposals.",
+        "why": "Signals that human-in-the-loop and shutoff requirements are likely to show up in 2027 US rules."
+      }
+    ],
+    "competitive": [
+      {
+        "title": "Quickbase pitches Pave: describe a process, get a governed workflow app",
+        "url": "https://www.quickbase.com/pave",
+        "source": "The Rundown AI (sponsored)",
+        "also_in": [],
+        "summary": "Pave builds an app and a visual workflow from a plain-language process description, connects to 350+ business platforms and ships with roles and permissions built in.",
+        "why": "Another low-code vendor using natural-language process modeling plus governance messaging; worth logging as a CI signal."
+      }
+    ],
+    "measurement": [
+      {
+        "title": "Why a single AI benchmark score shouldn't drive a decision",
+        "url": "https://hamel.dev/blog/posts/benchmarks/index.html",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "Hamel Husain lays out recurring flaws and misaligned incentives in public AI benchmarks and argues that looking at your own data beats relying on any third-party score.",
+        "why": "Backs evaluating model or tool swaps on your own PMM outputs rather than leaderboard claims."
+      }
+    ],
+    "enablement": [
+      {
+        "title": "CEO estimate: 90% of AI projects fail in year one, mostly from poor training and fit",
+        "url": "https://newsletter.theaireport.ai/p/why-this-robot-lasted-3-weeks",
+        "source": "The AI Report",
+        "also_in": [],
+        "summary": "Protex AI's CEO blames failures on tools that don't match how teams already work and on too little training, and says vendors should own training as part of what customers pay for.",
+        "why": "A reminder to fit new workflows into existing PMM routines and budget time for training, not just the build."
+      }
+    ],
+    "landscape": [
+      {
+        "title": "Anthropic releases 270 Claude-generated biology conjectures and up to $100M to test them",
+        "url": "https://www.anthropic.com/conjectures",
+        "source": "The Rundown AI",
+        "also_in": ["The Neuron"],
+        "summary": "Claude agents produced about 2.3M leads from public biology data, other agents critiqued them, and 270 made a public catalog; Anthropic offers per-conjecture cash and credit grants to independent labs.",
+        "why": ""
+      },
+      {
+        "title": "Google's Gemini Titanium makes gated cyber-defense models a three-way race",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "source": "The Deep View",
+        "also_in": ["TLDR AI", "AI For Work"],
+        "summary": "Google's vetted-access security model joins Anthropic's and OpenAI's offerings and claims top scores on vulnerability discovery and patching; broader reach comes through partner agents such as Wiz.",
+        "why": ""
+      }
+    ]
+  }
+}

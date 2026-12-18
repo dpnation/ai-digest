@@ -1,112 +1,138 @@
 {
-  "date": "2026-12-17",
-  "note": "",
-  "stats": {"newsletters_scanned": 19, "read_in_full": 8},
+  "date": "2026-12-18",
+  "note": "Lighter Friday: several newsletters are winding down for the holidays, and much of yesterday's news (state lawsuits, MCP events) was already covered.",
+  "stats": {"newsletters_scanned": 19, "read_in_full": 9},
   "top": [
     {
-      "title": "Four states sue OpenAI, Anthropic, Google and others to pause high-risk AI work",
-      "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
-      "source": "The Rundown AI",
-      "also_in": ["The AI Report", "The Neuron", "1440 Daily Digest"],
-      "summary": "Attorneys general from four states want frontier labs barred from their riskiest model work until an independent monitor signs off, and want at least 10% of compute spent on safety. Sworn statements from former OpenAI and Anthropic researchers in the case allege both companies loosened their own safety checks under launch pressure.",
-      "why": "Expect Legal and Security to ask how you vet vendor safety claims; keep a short, dated vendor-risk note for each model provider your PMM workflows depend on."
+      "title": "AI for GTM Report: 73% of GTM teams use Claude Code, but only 13% run a system that improves itself",
+      "url": "https://knowledge.gtmstrategist.com/p/ai-for-gtm-report",
+      "source": "GTM Strategist",
+      "also_in": [],
+      "summary": "Maja Voje and Kyle Poyar surveyed 300 GTM leaders: teams reporting big AI impact rose from 24% to 43%, but two-thirds still just speed up old tasks, only 20% have built real AI infrastructure, and custom skills add far less measured impact (+0.2 on a 10-point scale) than agents wired to real data and integrations (+0.9). They also propose a commit-or-kill matrix for AI experiments, since 38% of companies have a pilot stuck 'in evaluation' for over a year.",
+      "why": "Gives you external benchmarks and a ready-made argument for prioritizing data-connected agents over standalone skills in your 2027 PMM workflow roadmap."
     },
     {
-      "title": "Claude Code can now subscribe to events from MCP servers (beta)",
-      "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+      "title": "Salesforce bundles four acquisitions into a suite for managing how AI describes your brand",
+      "url": "https://www.thedeepview.com/articles/salesforce-sees-ai-as-shopping-s-new-gatekeeper",
+      "source": "The Deep View",
+      "also_in": ["AI For Work", "TLDR Marketing"],
+      "summary": "Salesforce's new Marketing Cloud portfolio combines Palmata, Listen Labs, Qualified and Cimulate to audit how AI assistants represent a brand, recommend content fixes, and run AI research and website agents; it says its own team saw a 17% lift in positive AI brand perception in 30 days. Marketing Week's 2027 trends piece makes the same point: brands will need to track how often assistants choose them, not just mention them.",
+      "why": "AI answer-engine visibility is becoming a measurable PMM output; worth a workflow that regularly checks how assistants describe Camunda versus orchestration rivals."
+    },
+    {
+      "title": "Claude for Microsoft 365 adds Outlook, and plugins can now use Claude sign-in",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
       "source": "TLDR AI",
       "also_in": [],
-      "summary": "MCP servers that publish events can now push them to Claude Code, so a session can react when something changes instead of being asked to check.",
-      "why": "This moves PMM agents from on-demand to trigger-driven (a competitor page changes, a launch ticket moves), and it is an event-driven story that lines up with how Camunda talks about orchestration."
-    },
-    {
-      "title": "ChatGPT memory keeps sensitive personal details users mention in chats",
-      "url": "https://www.bloomberg.com/newsletters/tech-in-depth/latest",
-      "source": "Bloomberg Technology",
-      "also_in": [],
-      "summary": "Bloomberg reports that ChatGPT's memory stores personal information people share in conversation, including categories that privacy laws treat as sensitive. OpenAI says it doesn't use that data for ads, but many users don't know it is kept.",
-      "why": "Add memory settings to the team's AI usage guidelines: what may go into a personal ChatGPT account, and whether memory stays on for work use."
+      "summary": "Claude now works inside Outlook alongside Excel, PowerPoint and Word for email drafting, meeting handling and document redlining. Separately, users can sign up for or sign in to supported plugins with their Claude account, which removes a setup step for connecting tools.",
+      "why": "Puts Claude where enterprise marketers already work, which changes the enablement story and the data-access questions IT and Security will ask about mail."
     }
   ],
   "try_this": {
-    "title": "Teach ChatGPT your writing style from one sample",
-    "url": "https://app.therundown.ai/guides/draft-email-replies-in-your-voice-with-chatgpt",
-    "how": "Turn on Settings > Personalization > Reference my writing style, or paste one scrubbed past email with 'use this for style only' and compare drafts before and after. Use the paste route rather than connecting a work inbox until IT has approved that connector."
+    "title": "Make the AI interview you before it drafts",
+    "url": "https://app.therundown.ai/guides/get-better-ai-drafts-with-five-questions",
+    "how": "For your next brief or handoff, add: 'Before you draft, ask me five questions, one at a time, using each answer to pick the next. Then write it using only my answers.' Then stress-test it with a scenario (for example, 'approval hasn't come back by Friday, what happens?') and move any condition that changes the decision to the first line."
   },
   "sections": {
     "workflows": [
       {
-        "title": "OpenAI publishes developer docs for building and publishing ChatGPT plugins",
-        "url": "https://developers.openai.com/plugins",
+        "title": "Claude Code best practices have moved from prompts to setup",
+        "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
         "source": "TLDR AI",
         "also_in": [],
-        "summary": "OpenAI posted documentation covering how to build, test and publish plugins on its platform.",
-        "why": "Useful for comparing packaging options if a PMM skill you built for Claude also needs a ChatGPT version."
+        "summary": "A long guide argues that results now depend more on how you configure Claude Code (project files, skills, tools, context) than on how you word individual prompts.",
+        "why": "Supports treating PMM workflows as versioned setups with documentation, not prompt libraries."
+      },
+      {
+        "title": "Claude adds Quick Write dictation across desktop apps",
+        "url": "https://claude.com/resources/articles/talk-instead-of-type",
+        "source": "The Rundown AI",
+        "also_in": ["The Neuron"],
+        "summary": "A beta on individual plans lets you dictate into any desktop app's text field and have Claude rewrite selected text; it skips terminals and password fields and stores requests as text. Live voice translation in 50 languages also launched in beta.",
+        "why": "A low-friction entry point for teammates who don't yet open a chat window, but note it is individual-plan only for now."
+      },
+      {
+        "title": "Context Mode keeps tool output out of your agent's context window",
+        "url": "https://join.theaigent.xyz/p/new-post-f800",
+        "source": "TheAIgent",
+        "also_in": [],
+        "summary": "An open-source plugin with 41,000+ GitHub stars keeps full tool output on your machine and passes the agent only what it needs, cutting context use.",
+        "why": "Relevant if long-running research or CI agents are hitting context limits or token costs."
       }
     ],
     "governance": [
       {
-        "title": "Google pays $1B to the FTC and must offer schools Search without AI",
-        "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
-        "source": "The Rundown AI",
-        "also_in": ["The AI Report", "The Neuron", "Bloomberg Technology"],
-        "summary": "The record children's privacy settlement says Google turned on Gemini for kids without parental consent; schools now get an AI-free Search option for five years with no price penalty. Adobe also added a switch to turn off generative AI in Photoshop and Lightroom this week.",
-        "why": "Regulators and customers are treating a real AI off switch as table stakes, a point worth building into your own rollout and opt-out design."
+        "title": "Test: business rules in the prompt failed 10 of 60 times; checks below the model failed none",
+        "url": "https://www.cdata.com/lp/ai-governance-whitepaper/",
+        "source": "The Rundown AI (sponsored)",
+        "also_in": [],
+        "summary": "In a vendor whitepaper, five models tried to follow a rule spanning three live systems; with the rule only in instructions they broke it in 10 of 60 runs, and with the rule enforced by a tool check at the connector layer they broke it in none.",
+        "why": "Vendor data, but a useful framing for guardrail docs: put hard rules in tools and permissions, not only in prompts."
       },
       {
-        "title": "Meta shares its method for anonymizing unstructured text",
-        "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
-        "source": "TLDR",
-        "also_in": [],
-        "summary": "Meta describes a set of transformations that cut how often people can be re-identified from free-text data to a very low rate.",
-        "why": "A reference for scrubbing call transcripts and win/loss notes before they go into CI or messaging workflows."
+        "title": "Agents now run more than half of shell commands on enterprise endpoints",
+        "url": "https://siliconangle.com/2026/12/14/ai-agents-now-run-more-than-half-of-shell-commands-on-enterprise-endpoints-bloom-finds/",
+        "source": "AI For Work",
+        "also_in": ["The Deep View"],
+        "summary": "Endpoint data from Bloom shows AI agents, not people, now issue the majority of shell commands on monitored enterprise machines.",
+        "why": "A concrete stat for Security and IT conversations about agent permissions and audit trails, and for Camunda's governed-orchestration story."
+      },
+      {
+        "title": "House Democrats publish an AI Bill of Rights as labs push their own rules",
+        "url": "https://www.thedeepview.com/articles/ai-regulation-is-becoming-a-battle-of-incentives",
+        "source": "The Deep View",
+        "also_in": ["AI For Work"],
+        "summary": "The ten-point framework, meant to guide legislation once Democrats control Congress in January, covers child safety, job protections, deepfakes, off-switches and a human final say in consequential decisions; analysts warn about regulatory capture as Anthropic pushes its own proposals.",
+        "why": "Signals that human-in-the-loop and shutoff requirements are likely to show up in 2027 US rules."
       }
     ],
     "competitive": [
       {
-        "title": "Dataiku survey: only 19% of enterprises can name every production agent's purpose",
-        "url": "https://www.dataiku.com/lp/enterprise-ai-success-report-2026",
+        "title": "Quickbase pitches Pave: describe a process, get a governed workflow app",
+        "url": "https://www.quickbase.com/pave",
         "source": "The Rundown AI (sponsored)",
         "also_in": [],
-        "summary": "Dataiku's survey of 3,000+ AI decision-makers says 92% will raise AI budgets in 2027, but only 39% have fully operational AI governance and few can inventory their agents.",
-        "why": "A citable stat for Camunda's agent visibility and control message; note it is vendor research."
-      },
-      {
-        "title": "Cyera raises $1B at a $20B valuation to police AI agents' data access",
-        "url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise",
-        "source": "The Neuron",
-        "also_in": [],
-        "summary": "The data security company will expand tools that monitor which company data AI agents can reach.",
-        "why": "Agent governance is drawing big money from the security side; watch for overlap with orchestration vendors' governance claims."
-      },
-      {
-        "title": "Decision models become a product category: Gemini Decision 2, Nemotron 3.5 Decision, OpenRouter Decisions API",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-        "source": "TLDR AI",
-        "also_in": [],
-        "summary": "Google shipped a faster Gemini Decision model, NVIDIA released an open 8B model for picking among user-defined options, and OpenRouter merged judgments and data extraction into one endpoint.",
-        "why": "AI vendors are packaging 'decisions' for agents, which runs close to Camunda's decision automation story; worth a CI watch item."
+        "summary": "Pave builds an app and a visual workflow from a plain-language process description, connects to 350+ business platforms and ships with roles and permissions built in.",
+        "why": "Another low-code vendor using natural-language process modeling plus governance messaging; worth logging as a CI signal."
       }
     ],
     "measurement": [
       {
-        "title": "BNY cut vendor contract review from four hours to one",
-        "url": "https://case-studies.ai/case-studies/document-intelligence/DI-012-legal-contract-review-bny/",
-        "source": "The AI Report",
+        "title": "Why a single AI benchmark score shouldn't drive a decision",
+        "url": "https://hamel.dev/blog/posts/benchmarks/index.html",
+        "source": "TLDR AI",
         "also_in": [],
-        "summary": "BNY's legal team uses AI to compare each contract against written internal standards, which cut review time by 75%. The write-up notes the standards had to be documented first.",
-        "why": "A clean time-saved pattern: baseline minutes per item, then measure the comparison step AI takes over."
-      },
-      {
-        "title": "Guru benchmark: direct MCP connections burn far more tokens than a curated knowledge layer",
-        "url": "https://www.getguru.com/token-consumption-in-knowledge-work",
-        "source": "The Deep View (sponsored)",
-        "also_in": [],
-        "summary": "Guru says 224 real employee questions answered through its verified knowledge layer used 79% fewer tokens than letting AI search connected tools directly, and includes a one-week test to run yourself.",
-        "why": "Token cost per answer is a metric worth tracking as PMM agents pick up more connectors; treat the numbers as vendor claims."
+        "summary": "Hamel Husain lays out recurring flaws and misaligned incentives in public AI benchmarks and argues that looking at your own data beats relying on any third-party score.",
+        "why": "Backs evaluating model or tool swaps on your own PMM outputs rather than leaderboard claims."
       }
     ],
-    "enablement": [],
-    "landscape": []
+    "enablement": [
+      {
+        "title": "CEO estimate: 90% of AI projects fail in year one, mostly from poor training and fit",
+        "url": "https://newsletter.theaireport.ai/p/why-this-robot-lasted-3-weeks",
+        "source": "The AI Report",
+        "also_in": [],
+        "summary": "Protex AI's CEO blames failures on tools that don't match how teams already work and on too little training, and says vendors should own training as part of what customers pay for.",
+        "why": "A reminder to fit new workflows into existing PMM routines and budget time for training, not just the build."
+      }
+    ],
+    "landscape": [
+      {
+        "title": "Anthropic releases 270 Claude-generated biology conjectures and up to $100M to test them",
+        "url": "https://www.anthropic.com/conjectures",
+        "source": "The Rundown AI",
+        "also_in": ["The Neuron"],
+        "summary": "Claude agents produced about 2.3M leads from public biology data, other agents critiqued them, and 270 made a public catalog; Anthropic offers per-conjecture cash and credit grants to independent labs.",
+        "why": ""
+      },
+      {
+        "title": "Google's Gemini Titanium makes gated cyber-defense models a three-way race",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "source": "The Deep View",
+        "also_in": ["TLDR AI", "AI For Work"],
+        "summary": "Google's vetted-access security model joins Anthropic's and OpenAI's offerings and claims top scores on vulnerability discovery and patching; broader reach comes through partner agents such as Wiz.",
+        "why": ""
+      }
+    ]
   }
 }
