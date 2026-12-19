@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily AI Digest — December 19, 2026</title>
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* dpnation brand: Ink #0D0D0D, Canvas #F7F6F3, Mist #EBEBEB, Smoke #7A7A7A, Spark #FF8C69 */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+           background: #F7F6F3; color: #0D0D0D; line-height: 1.6; }
+    a { color: inherit; }
+
+    header { background: #0D0D0D; color: #FFFFFF; padding: 2.25rem 2rem 1.75rem; border-bottom: 3px solid #FF8C69; }
+    .header-inner { max-width: 1100px; margin: 0 auto; }
+    .header-eyebrow { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.72rem; font-weight: 500;
+                       letter-spacing: 0.14em; text-transform: lowercase; color: #FF8C69; margin-bottom: 0.5rem; }
+    header h1 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 2rem; font-weight: 800;
+                 letter-spacing: -0.01em; margin-bottom: 0.3rem; }
+    .header-date { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.8rem; color: #EBEBEB; }
+
+    main { max-width: 1100px; margin: 2.25rem auto; padding: 0 1.5rem; }
+    .slow { font-size: 0.9rem; color: #7A7A7A; margin-bottom: 1.5rem; }
+
+    .topic-section { margin-bottom: 2.75rem; }
+    .topic-heading { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.05rem; font-weight: 700;
+                      border-bottom: 1px solid #EBEBEB; padding-bottom: 0.5rem; margin-bottom: 1.1rem; }
+
+    /* Top stories */
+    .top-list { display: flex; flex-direction: column; gap: 1rem; }
+    .top-card { background: #FFFFFF; border: 1px solid #EBEBEB; border-left: 4px solid #FF8C69; border-radius: 8px;
+                 padding: 1.25rem 1.4rem; display: flex; gap: 1.2rem; }
+    .top-num { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 1.4rem; font-weight: 500;
+                color: #FF8C69; line-height: 1.2; }
+    .top-body { display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+    .top-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+    .top-title a, .card-title a, .try h3 a { text-decoration: none; }
+    .top-title a:hover, .card-title a:hover, .try h3 a:hover { color: #FF8C69; }
+    .what { font-size: 0.92rem; }
+    .why { font-size: 0.88rem; color: #3A3A3A; background: #F7F6F3; border-radius: 6px; padding: 0.55rem 0.75rem; }
+    .why-label, .try-label { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.66rem; letter-spacing: 0.08em;
+                  text-transform: lowercase; color: #FF8C69; display: block; margin-bottom: 0.1rem; }
+
+    /* Try this */
+    .try { background: #0D0D0D; color: #FFFFFF; border-radius: 8px; padding: 1.2rem 1.4rem; margin-bottom: 2.75rem; }
+    .try h3 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.02rem; margin-bottom: 0.3rem; }
+    .try p { font-size: 0.9rem; color: #EBEBEB; }
+
+    /* Cards */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+    .card { background: #FFFFFF; border-radius: 8px; padding: 1.15rem 1.3rem 1rem; border: 1px solid #EBEBEB;
+             display: flex; flex-direction: column; gap: 0.45rem;
+             transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease; }
+    .card:hover { box-shadow: 0 6px 18px rgba(13,13,13,0.08); border-color: #FF8C69; transform: translateY(-1px); }
+    .card-source { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.68rem; font-weight: 500;
+                    letter-spacing: 0.08em; text-transform: lowercase; color: #7A7A7A; }
+    .also { color: #A0A0A0; }
+    .card-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 0.97rem; font-weight: 700; line-height: 1.4; }
+    .card-summary { font-size: 0.85rem; color: #4A4A4A; line-height: 1.55; }
+    .card-why { font-size: 0.82rem; color: #7A7A7A; line-height: 1.5; flex: 1; border-left: 2px solid #FF8C69; padding-left: 0.6rem; }
+    .read-more { font-size: 0.8rem; font-weight: 600; color: #0D0D0D; text-decoration: none;
+                  border-bottom: 2px solid #FF8C69; align-self: flex-start; margin-top: auto; }
+    .read-more:hover { color: #FF8C69; }
+
+    footer { text-align: center; padding: 2rem 1rem; font-family: "JetBrains Mono", ui-monospace, monospace;
+              font-size: 0.75rem; color: #7A7A7A; border-top: 1px solid #EBEBEB; margin-top: 1rem; }
+    footer a { color: #0D0D0D; text-decoration: none; border-bottom: 1px solid #FF8C69; }
+    .archive { margin-top: 0.6rem; }
+
+    @media (max-width: 600px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.5rem; }
+      .top-card { flex-direction: column; gap: 0.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
+      <h1><a href="../index.html" style="text-decoration:none">Daily AI Digest</a></h1>
+      <div class="header-date">Saturday, December 19, 2026 · 8 stories · 17 newsletters read</div>
+    </div>
+  </header>
+
+  <main>
+    <p class="slow">Light Saturday. This week&#x27;s big launches (Skydive, Claude Explore and widgets, Quick Write, the Google FTC fine) were covered earlier in the week, so today is mostly year-end data and practice.</p>
+      <section class="topic-section">
+        <h2 class="topic-heading">🔝 Top stories</h2>
+        <div class="top-list">
+        <article class="top-card">
+          <div class="top-num">01</div>
+          <div class="top-body">
+            <div class="card-source">Section (The Transformation Brief)</div>
+            <h3 class="top-title">A Head of AI&#x27;s year-end list: one-off prompting is out, standing systems are in</h3>
+            <p class="what">Section mined a year of its own meetings, Slack and updates and found ten shifts: people now build personal dashboards and project-watching agents instead of prompting per task, prototype in Artifacts instead of decks, query 2,700+ call transcripts for win/loss and competitive insight, and build agent versions of themselves so coworkers can borrow their judgment. They also say every five-figure SaaS tool is now up for a build-vs-buy debate.</p>
+            <p class="why"><span class="why-label">why it matters</span>It is a ready-made maturity model for your PMM workflow roadmap: move the team from ad hoc prompts to context-fed systems, and treat call transcripts as a CI source anyone can query.</p>
+            
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">02</div>
+          <div class="top-body">
+            <div class="card-source">Neatprompts</div>
+            <h3 class="top-title"><a href="https://www.globenewswire.com/news-release/2026/12/14/3420787/0/en/from-ai-hype-to-reality-international-cmos-face-the-hard-part-of-transformation.html" target="_blank" rel="noopener">CMO survey: 38 cents of every AI euro goes to governance</a></h3>
+            <p class="what">Serviceplan Group&#x27;s CMO Barometer 2027, run with the University of St. Gallen and others, surveyed 655 marketing decision makers in 16 countries. For each euro spent on AI applications, marketing teams spend about 38 cents on governance.</p>
+            <p class="why"><span class="why-label">why it matters</span>A benchmark ratio you can use when you ask Legal, Security and finance to fund review, guardrails and documentation alongside new tools.</p>
+            <a href="https://www.globenewswire.com/news-release/2026/12/14/3420787/0/en/from-ai-hype-to-reality-international-cmos-face-the-hard-part-of-transformation.html" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">03</div>
+          <div class="top-body">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="top-title"><a href="https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges" target="_blank" rel="noopener">Agent pull requests needed fixing twice as often, and human review didn&#x27;t help</a></h3>
+            <p class="what">An analysis of merged code found 13.7% of agent pull requests later needed a fix, versus 7% for human ones, mostly because agent changes were larger. Only a third of agent PRs got human review, and that review made no significant difference to defects, while passing automated CI checks reduced them slightly.</p>
+            <p class="why"><span class="why-label">why it matters</span>Supports building automated checks and smaller output units into your marketing workflows rather than relying on a reviewer skimming large AI drafts.</p>
+            <a href="https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="try">
+        <div class="try-label">🛠️ try this</div>
+        <h3>Hand one project&#x27;s tracking to an agent with explicit escalation rules</h3>
+        <p>Pick one live project (a launch or a CI refresh) and set up a scheduled Claude task that checks its Slack channel, email thread and meeting notes daily. Give it written rules for what to surface (a missed date, an unanswered question older than two days, a scope change) and tell it to stay quiet otherwise, then compare after a week how many follow-ups it caught that you would have tracked by hand.</p>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title"><a href="https://devin.ai/blog/neon-vs-opus" target="_blank" rel="noopener">Devin: two models with similar benchmarks felt very different in real sessions</a></h3>
+            <p class="card-summary">Cognition put Google&#x27;s Gemini 4 Neon into Devin and compared it with Opus 5.5. Benchmark scores were close, but Neon sessions finished more tasks with fewer scope complaints thanks to better progress updates, while Opus was stronger at verification and UI work.</p>
+            <p class="card-why">A case for picking models per workflow step by how they behave in your harness, and for logging user frustration and scope overreach, not only output quality.</p>
+            <a href="https://devin.ai/blog/neon-vs-opus" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🎯 Competitive Intel &amp; Orchestration Market</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title"><a href="https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview" target="_blank" rel="noopener">Salesforce&#x27;s Koa Decisions model enters the decision-model race at the top</a></h3>
+            <p class="card-summary">Salesforce&#x27;s proprietary Koa Decisions model debuted at #1 on Artificial Analysis&#x27;s Decision Index v2.1 with a score of 81. It&#x27;s available in preview through the Agentforce Labs API.</p>
+            <p class="card-why">Another large vendor is staking a claim on AI-driven business decisions, which sits next to Camunda&#x27;s decision-automation story; worth a line in the agentic orchestration CI tracker.</p>
+            <a href="https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">📊 Measuring AI Impact</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">Neatprompts</div>
+            <h3 class="card-title"><a href="https://www.globenewswire.com/news-release/2026/12/15/3421543/0/en/ai-in-b2b-marketing-report-finds-95-adoption-but-only-8-of-marketers-have-reached-advanced-implementation.html" target="_blank" rel="noopener">B2B marketing report: 95% have adopted AI, 8% have reached advanced use</a></h3>
+            <p class="card-summary">Vereigen Media&#x27;s 2026 research finds nearly all B2B marketers use AI, but only 8% have advanced implementations, and argues the next gains come from redesigning workflows rather than adding tools.</p>
+            <p class="card-why">A useful external baseline for adoption reporting: track how many PMM use cases are redesigned workflows versus tool trials, not just how many people log in.</p>
+            <a href="https://www.globenewswire.com/news-release/2026/12/15/3421543/0/en/ai-in-b2b-marketing-report-finds-95-adoption-but-only-8-of-marketers-have-reached-advanced-implementation.html" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🌐 Frontier Labs &amp; AI Landscape</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title"><a href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener">Mistral 5 Flash: open weights at $0.21 per million input tokens</a></h3>
+            <p class="card-summary">Mistral released previews of Mistral 5 Nano and Flash, open-weight models built with Nvidia. Flash scores 40.4 on the Artificial Analysis Intelligence Index at $0.21 input and $0.60 output per million tokens.</p>
+            
+            <a href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">TLDR AI <span class="also">· also in AI For Work</span></div>
+            <h3 class="card-title"><a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering" target="_blank" rel="noopener">Perplexity launches a coding agent that runs locally, on servers or in the cloud</a></h3>
+            <p class="card-summary">Perplexity for Engineering is a persistent coding agent that works across a developer&#x27;s machine, remote servers and the cloud, putting Perplexity in direct competition with Claude Code and Codex.</p>
+            
+            <a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+  </main>
+
+  <footer>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 19, 2026
+    <div class="archive">past days: <a href="../archive/2026-12-18.html">2026-12-18</a> · <a href="../archive/2026-12-17.html">2026-12-17</a> · <a href="../archive/2026-12-16.html">2026-12-16</a> · <a href="../archive/2026-12-15.html">2026-12-15</a> · <a href="../archive/2026-12-14.html">2026-12-14</a> · <a href="../archive/2026-12-13.html">2026-12-13</a> · <a href="../archive/2026-12-12.html">2026-12-12</a> · <a href="../archive/index.html">all briefings →</a></div>
+  </footer>
+</body>
+</html>
