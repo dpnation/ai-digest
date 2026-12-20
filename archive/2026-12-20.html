@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily AI Digest — December 20, 2026</title>
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* dpnation brand: Ink #0D0D0D, Canvas #F7F6F3, Mist #EBEBEB, Smoke #7A7A7A, Spark #FF8C69 */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+           background: #F7F6F3; color: #0D0D0D; line-height: 1.6; }
+    a { color: inherit; }
+
+    header { background: #0D0D0D; color: #FFFFFF; padding: 2.25rem 2rem 1.75rem; border-bottom: 3px solid #FF8C69; }
+    .header-inner { max-width: 1100px; margin: 0 auto; }
+    .header-eyebrow { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.72rem; font-weight: 500;
+                       letter-spacing: 0.14em; text-transform: lowercase; color: #FF8C69; margin-bottom: 0.5rem; }
+    header h1 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 2rem; font-weight: 800;
+                 letter-spacing: -0.01em; margin-bottom: 0.3rem; }
+    .header-date { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.8rem; color: #EBEBEB; }
+
+    main { max-width: 1100px; margin: 2.25rem auto; padding: 0 1.5rem; }
+    .slow { font-size: 0.9rem; color: #7A7A7A; margin-bottom: 1.5rem; }
+
+    .topic-section { margin-bottom: 2.75rem; }
+    .topic-heading { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.05rem; font-weight: 700;
+                      border-bottom: 1px solid #EBEBEB; padding-bottom: 0.5rem; margin-bottom: 1.1rem; }
+
+    /* Top stories */
+    .top-list { display: flex; flex-direction: column; gap: 1rem; }
+    .top-card { background: #FFFFFF; border: 1px solid #EBEBEB; border-left: 4px solid #FF8C69; border-radius: 8px;
+                 padding: 1.25rem 1.4rem; display: flex; gap: 1.2rem; }
+    .top-num { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 1.4rem; font-weight: 500;
+                color: #FF8C69; line-height: 1.2; }
+    .top-body { display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+    .top-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+    .top-title a, .card-title a, .try h3 a { text-decoration: none; }
+    .top-title a:hover, .card-title a:hover, .try h3 a:hover { color: #FF8C69; }
+    .what { font-size: 0.92rem; }
+    .why { font-size: 0.88rem; color: #3A3A3A; background: #F7F6F3; border-radius: 6px; padding: 0.55rem 0.75rem; }
+    .why-label, .try-label { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.66rem; letter-spacing: 0.08em;
+                  text-transform: lowercase; color: #FF8C69; display: block; margin-bottom: 0.1rem; }
+
+    /* Try this */
+    .try { background: #0D0D0D; color: #FFFFFF; border-radius: 8px; padding: 1.2rem 1.4rem; margin-bottom: 2.75rem; }
+    .try h3 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.02rem; margin-bottom: 0.3rem; }
+    .try p { font-size: 0.9rem; color: #EBEBEB; }
+
+    /* Cards */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+    .card { background: #FFFFFF; border-radius: 8px; padding: 1.15rem 1.3rem 1rem; border: 1px solid #EBEBEB;
+             display: flex; flex-direction: column; gap: 0.45rem;
+             transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease; }
+    .card:hover { box-shadow: 0 6px 18px rgba(13,13,13,0.08); border-color: #FF8C69; transform: translateY(-1px); }
+    .card-source { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.68rem; font-weight: 500;
+                    letter-spacing: 0.08em; text-transform: lowercase; color: #7A7A7A; }
+    .also { color: #A0A0A0; }
+    .card-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 0.97rem; font-weight: 700; line-height: 1.4; }
+    .card-summary { font-size: 0.85rem; color: #4A4A4A; line-height: 1.55; }
+    .card-why { font-size: 0.82rem; color: #7A7A7A; line-height: 1.5; flex: 1; border-left: 2px solid #FF8C69; padding-left: 0.6rem; }
+    .read-more { font-size: 0.8rem; font-weight: 600; color: #0D0D0D; text-decoration: none;
+                  border-bottom: 2px solid #FF8C69; align-self: flex-start; margin-top: auto; }
+    .read-more:hover { color: #FF8C69; }
+
+    footer { text-align: center; padding: 2rem 1rem; font-family: "JetBrains Mono", ui-monospace, monospace;
+              font-size: 0.75rem; color: #7A7A7A; border-top: 1px solid #EBEBEB; margin-top: 1rem; }
+    footer a { color: #0D0D0D; text-decoration: none; border-bottom: 1px solid #FF8C69; }
+    .archive { margin-top: 0.6rem; }
+
+    @media (max-width: 600px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.5rem; }
+      .top-card { flex-direction: column; gap: 0.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
+      <h1><a href="../index.html" style="text-decoration:none">Daily AI Digest</a></h1>
+      <div class="header-date">Sunday, December 20, 2026 · 6 stories · 6 newsletters read</div>
+    </div>
+  </header>
+
+  <main>
+    <p class="slow">Quiet Sunday: six newsletters, most of them weekly recaps of stories already covered this week (GPT-6.3 Astra, the state AG lawsuit, Guru&#x27;s token benchmark). Today is mostly Claude Code updates and one useful measurement argument.</p>
+      <section class="topic-section">
+        <h2 class="topic-heading">🔝 Top stories</h2>
+        <div class="top-list">
+        <article class="top-card">
+          <div class="top-num">01</div>
+          <div class="top-body">
+            <div class="card-source">Claude Code newsletter</div>
+            <h3 class="top-title"><a href="https://claude.com/changelog/voice-conversations-in-claude-code" target="_blank" rel="noopener">Claude Code adds voice conversations and replies while it works</a></h3>
+            <p class="what">You can now talk with Claude Code in beta on desktop, web and the mobile app, and it reports back what it finds while you keep talking. On desktop you can also message Claude mid-task and get an answer without interrupting the work, and Claude Duet, the proactive agent that picks up work from email and calendar, can now start and message Claude Code sessions.</p>
+            <p class="why"><span class="why-label">why it matters</span>Lowers the barrier for non-technical marketers to brief and steer agent work, which is worth testing as an on-ramp in your enablement program; Duet&#x27;s email and calendar access also belongs on your governance review list.</p>
+            <a href="https://claude.com/changelog/voice-conversations-in-claude-code" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">02</div>
+          <div class="top-body">
+            <div class="card-source">MarketingHQ</div>
+            <h3 class="top-title"><a href="https://www.newsletter.marketinghq.io/p/when-execution-takes-the-blame" target="_blank" rel="noopener">Measure marketing by deal outcomes, not campaign credit</a></h3>
+            <p class="what">Rob Young argues that AI is being used to cover the gap between rising targets and shrinking budgets, and that faster output can&#x27;t fix weak positioning, a wrong ICP or undefined lead criteria. He suggests B2B teams stop arguing over attribution and track what marketing can move: deal size, win rate, cycle length, discounting and sales effort per deal.</p>
+            <p class="why"><span class="why-label">why it matters</span>Gives you a better outcome set for AI workflow ROI: tie battlecards and enablement workflows to win rate and cycle length instead of counting assets produced.</p>
+            <a href="https://www.newsletter.marketinghq.io/p/when-execution-takes-the-blame" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">03</div>
+          <div class="top-body">
+            <div class="card-source">The AI Report</div>
+            <h3 class="top-title"><a href="https://www.theaireport.ai/newsletter/ai-labs-accused-of-safety-lapses-dec-20" target="_blank" rel="noopener">Leaders add AI tools while piloting, then settle on a few</a></h3>
+            <p class="what">In The AI Report&#x27;s benchmark of 15,565 business leaders, the share using three or more AI tools climbs from the exploring to the piloting stage and then flattens for teams that are operating and scaling. About one in five leaders still exploring use none of the listed tools.</p>
+            <p class="why"><span class="why-label">why it matters</span>Supports an enablement plan that goes deeper on a small, approved tool set rather than adding more tools, and gives you a simple adoption-stage metric to track.</p>
+            <a href="https://www.theaireport.ai/newsletter/ai-labs-accused-of-safety-lapses-dec-20" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="try">
+        <div class="try-label">🛠️ try this</div>
+        <h3><a href="https://code.claude.com/docs/en/hooks-guide" target="_blank" rel="noopener">Add a Stop hook that won&#x27;t let a draft finish until it passes your checks</a></h3>
+        <p>Claude Code&#x27;s Stop hook runs a command every time Claude tries to finish and sends it back if the command exits with code 2. Point one at a small script that checks a PMM output (banned terms, required sections, claim citations present) so drafts get fixed before they reach you, rather than relying on an instruction in CLAUDE.md.</p>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">Claude Code newsletter</div>
+            <h3 class="card-title"><a href="https://code.claude.com/docs/en/mcp#use-skills-from-mcp-servers" target="_blank" rel="noopener">MCP servers can now ship their own skills in Claude Code</a></h3>
+            <p class="card-summary">Connected MCP servers can now include skills that show up in Claude Code&#x27;s slash menu. On Team plans an Owner has to turn this on first.</p>
+            <p class="card-why">A cleaner way to distribute shared PMM skills alongside the tools they use, and one more setting to put in your admin and governance checklist.</p>
+            <a href="https://code.claude.com/docs/en/mcp#use-skills-from-mcp-servers" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">Claude Code newsletter</div>
+            <h3 class="card-title"><a href="https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list" target="_blank" rel="noopener">Sonnet 4.6 leaves the Claude model list</a></h3>
+            <p class="card-summary">Sonnet 4.6 is gone from the model selector, and sessions still on it should switch to Sonnet 5.5. Claude Code also now auto-compacts near 400K tokens on 1M-context models unless you opt out.</p>
+            <p class="card-why">A reminder to keep a model and version field in each production workflow&#x27;s documentation so retirements like this are a quick check, not a hunt.</p>
+            <a href="https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🛡️ AI Guardrails &amp; Governance</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">Claude Code newsletter</div>
+            <h3 class="card-title"><a href="https://code.claude.com/docs/en/desktop" target="_blank" rel="noopener">Claude desktop&#x27;s broadcast mode hides emails and keys when you share your screen</a></h3>
+            <p class="card-summary">A beta setting in the desktop app masks things like emails, billing details and API keys during screen shares. Anthropic notes it may not catch everything.</p>
+            <p class="card-why">Worth adding to your guidance for demos and training sessions, with the caveat that it is a backstop, not a guarantee.</p>
+            <a href="https://code.claude.com/docs/en/desktop" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+  </main>
+
+  <footer>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 20, 2026
+    <div class="archive">past days: <a href="../archive/2026-12-19.html">2026-12-19</a> · <a href="../archive/2026-12-18.html">2026-12-18</a> · <a href="../archive/2026-12-17.html">2026-12-17</a> · <a href="../archive/2026-12-16.html">2026-12-16</a> · <a href="../archive/2026-12-15.html">2026-12-15</a> · <a href="../archive/2026-12-14.html">2026-12-14</a> · <a href="../archive/2026-12-13.html">2026-12-13</a> · <a href="../archive/index.html">all briefings →</a></div>
+  </footer>
+</body>
+</html>

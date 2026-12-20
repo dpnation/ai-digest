@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-20",
+  "note": "Quiet Sunday: six newsletters, most of them weekly recaps of stories already covered this week (GPT-6.3 Astra, the state AG lawsuit, Guru's token benchmark). Today is mostly Claude Code updates and one useful measurement argument.",
+  "stats": {"newsletters_scanned": 6, "read_in_full": 4},
+  "top": [
+    {
+      "title": "Claude Code adds voice conversations and replies while it works",
+      "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+      "source": "Claude Code newsletter",
+      "also_in": [],
+      "summary": "You can now talk with Claude Code in beta on desktop, web and the mobile app, and it reports back what it finds while you keep talking. On desktop you can also message Claude mid-task and get an answer without interrupting the work, and Claude Duet, the proactive agent that picks up work from email and calendar, can now start and message Claude Code sessions.",
+      "why": "Lowers the barrier for non-technical marketers to brief and steer agent work, which is worth testing as an on-ramp in your enablement program; Duet's email and calendar access also belongs on your governance review list."
+    },
+    {
+      "title": "Measure marketing by deal outcomes, not campaign credit",
+      "url": "https://www.newsletter.marketinghq.io/p/when-execution-takes-the-blame",
+      "source": "MarketingHQ",
+      "also_in": [],
+      "summary": "Rob Young argues that AI is being used to cover the gap between rising targets and shrinking budgets, and that faster output can't fix weak positioning, a wrong ICP or undefined lead criteria. He suggests B2B teams stop arguing over attribution and track what marketing can move: deal size, win rate, cycle length, discounting and sales effort per deal.",
+      "why": "Gives you a better outcome set for AI workflow ROI: tie battlecards and enablement workflows to win rate and cycle length instead of counting assets produced."
+    },
+    {
+      "title": "Leaders add AI tools while piloting, then settle on a few",
+      "url": "https://www.theaireport.ai/newsletter/ai-labs-accused-of-safety-lapses-dec-20",
+      "source": "The AI Report",
+      "also_in": [],
+      "summary": "In The AI Report's benchmark of 15,565 business leaders, the share using three or more AI tools climbs from the exploring to the piloting stage and then flattens for teams that are operating and scaling. About one in five leaders still exploring use none of the listed tools.",
+      "why": "Supports an enablement plan that goes deeper on a small, approved tool set rather than adding more tools, and gives you a simple adoption-stage metric to track."
+    }
+  ],
+  "try_this": {
+    "title": "Add a Stop hook that won't let a draft finish until it passes your checks",
+    "url": "https://code.claude.com/docs/en/hooks-guide",
+    "how": "Claude Code's Stop hook runs a command every time Claude tries to finish and sends it back if the command exits with code 2. Point one at a small script that checks a PMM output (banned terms, required sections, claim citations present) so drafts get fixed before they reach you, rather than relying on an instruction in CLAUDE.md."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "MCP servers can now ship their own skills in Claude Code",
+        "url": "https://code.claude.com/docs/en/mcp#use-skills-from-mcp-servers",
+        "source": "Claude Code newsletter",
+        "also_in": [],
+        "summary": "Connected MCP servers can now include skills that show up in Claude Code's slash menu. On Team plans an Owner has to turn this on first.",
+        "why": "A cleaner way to distribute shared PMM skills alongside the tools they use, and one more setting to put in your admin and governance checklist."
+      },
+      {
+        "title": "Sonnet 4.6 leaves the Claude model list",
+        "url": "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list",
+        "source": "Claude Code newsletter",
+        "also_in": [],
+        "summary": "Sonnet 4.6 is gone from the model selector, and sessions still on it should switch to Sonnet 5.5. Claude Code also now auto-compacts near 400K tokens on 1M-context models unless you opt out.",
+        "why": "A reminder to keep a model and version field in each production workflow's documentation so retirements like this are a quick check, not a hunt."
+      }
+    ],
+    "governance": [
+      {
+        "title": "Claude desktop's broadcast mode hides emails and keys when you share your screen",
+        "url": "https://code.claude.com/docs/en/desktop",
+        "source": "Claude Code newsletter",
+        "also_in": [],
+        "summary": "A beta setting in the desktop app masks things like emails, billing details and API keys during screen shares. Anthropic notes it may not catch everything.",
+        "why": "Worth adding to your guidance for demos and training sessions, with the caveat that it is a backstop, not a guarantee."
+      }
+    ],
+    "competitive": [],
+    "measurement": [],
+    "enablement": [],
+    "landscape": []
+  }
+}
