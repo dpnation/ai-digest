@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-24",
+  "note": "Quiet Christmas Eve: a short list, and no notable moves from workflow or orchestration vendors.",
+  "stats": {"newsletters_scanned": 24, "read_in_full": 14},
+  "top": [
+    {
+      "title": "Skills written for older models may now be holding you back",
+      "url": "https://akdarrah.com/posts/my-skills-were-getting-in-the-way",
+      "source": "TLDR",
+      "also_in": ["Peter Yang"],
+      "summary": "A developer argues that many skills and rules built for earlier AI models are obsolete and can get in the way of newer ones. Peter Yang reaches a similar conclusion after reading Anthropic's Opus 5.6 guides: use fewer instructions, and run Claude Code's built-in prompt audit to remove outdated rules.",
+      "why": "Add a skill review to your maintenance routine whenever the model changes, and retire rules that no longer improve the output."
+    },
+    {
+      "title": "Remote lets its AI agents draft and suggest, but not touch payroll payments",
+      "url": "https://youtu.be/jInuZMQFoA8",
+      "source": "The AI Report",
+      "also_in": [],
+      "summary": "On The AI Report podcast, CEO Job van der Voort explains why the company's agents have no write access to anything sensitive. He also describes a company-wide AI rollout that included a mandatory course and spending caps.",
+      "why": "It gives you a simple guardrail to bring to Legal and Security: agents can draft anything, but a person makes any change to a sensitive system."
+    },
+    {
+      "title": "At OpenAI, 29% of the sales team's AI prompts are about marketing",
+      "url": "",
+      "source": "CMO Insider",
+      "also_in": [],
+      "summary": "OpenAI's analysis of employee ChatGPT and Codex use found that sales prompted more about marketing than about sales work (12%). Marketing also made up 20% of engineering's prompts and about 25% of finance's. OpenAI's own marketers aim to spend 20% of their time experimenting, 60% producing and 20% refining.",
+      "why": "Other teams are probably making their own marketing materials too, so approved messaging and skills need to reach sales, not only PMM."
+    }
+  ],
+  "try_this": {
+    "title": "Test a skill against your own past decisions",
+    "url": "https://natesnewsletter.substack.com/p/ai-skills-edge-same-model",
+    "how": "Collect drafts you accepted or sent back, with your reasons, and use most of them to improve one skill. Run the rest with and without the skill, then pick the better version before you know which is which. The idea comes from Nate's newsletter; his ready-made skills are paid."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "Claude projects can now message each other",
+        "url": "https://claude.com/changelog/projects-can-message-each-other",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "One project can ask another a question and get the answer back. The beta covers Pro, Max and Ultra plans; you approve the first message, and you can turn messaging off for any project.",
+        "why": "A launch project could ask your messaging project for current positioning instead of keeping its own copy. The announcement doesn't mention Team or Enterprise plans."
+      }
+    ],
+    "governance": [
+      {
+        "title": "Google DeepMind tests an agent that checks other agents' actions first",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "DeepMind shared an early assessment of a built-in oversight agent that inspects what another agent is about to do before the action runs.",
+        "why": "Checking before the action, rather than reviewing afterward, is a useful pattern for any workflow step that publishes or sends."
+      }
+    ],
+    "competitive": [],
+    "measurement": [
+      {
+        "title": "AI startups including Sierra, Harvey and Perplexity face negative gross margins",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey",
+        "source": "AI For Work",
+        "also_in": [],
+        "summary": "Bloomberg reports that the cost of Anthropic and OpenAI models is forcing changes at companies that build on them.",
+        "why": "Watch for price increases or tighter usage limits in the AI tools you rely on, and track cost per workflow as well as time saved."
+      },
+      {
+        "title": "Guru: a verified knowledge layer used 79% fewer tokens than searching each system",
+        "url": "https://www.getguru.com/token-consumption-in-knowledge-work",
+        "source": "AI For Work (sponsored)",
+        "also_in": [],
+        "summary": "Guru says a large financial company tested 224 real employee questions with the same model on every path. The report also includes a one-week test that teams can run on their own questions.",
+        "why": "This is a vendor's own benchmark, but the test design could help you make the case for one approved source of PMM content."
+      }
+    ],
+    "enablement": [
+      {
+        "title": "A free 12-week AI plan puts context and skills before agents",
+        "url": "https://taylaburrell.substack.com/p/your-2027-ai-maxxing-roadmap-realistic",
+        "source": "Dangerously Educated",
+        "also_in": [],
+        "summary": "Tayla Burrell's plan takes about two hours a week: one month on context and habits, one on skills and systems, and one on a single working agent. It opens with a prompt that works out which week you should start at.",
+        "why": "You could adapt the order and the starting-level check for PMM onboarding."
+      }
+    ],
+    "landscape": [
+      {
+        "title": "Sam Altman calls for a federal agency to oversee the most capable AI labs",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "source": "TLDR",
+        "also_in": [],
+        "summary": "The proposed agency would hold labs to shared capability limits and safety case requirements, and would eventually cap how capable AI can be relative to people.",
+        "why": "It's only a proposal, so nothing changes for your workflows yet, but it could come up in enterprise conversations about AI risk."
+      }
+    ]
+  }
+}

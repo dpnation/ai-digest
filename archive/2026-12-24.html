@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily AI Digest — December 24, 2026</title>
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* dpnation brand: Ink #0D0D0D, Canvas #F7F6F3, Mist #EBEBEB, Smoke #7A7A7A, Spark #FF8C69 */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+           background: #F7F6F3; color: #0D0D0D; line-height: 1.6; }
+    a { color: inherit; }
+
+    header { background: #0D0D0D; color: #FFFFFF; padding: 2.25rem 2rem 1.75rem; border-bottom: 3px solid #FF8C69; }
+    .header-inner { max-width: 1100px; margin: 0 auto; }
+    .header-eyebrow { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.72rem; font-weight: 500;
+                       letter-spacing: 0.14em; text-transform: lowercase; color: #FF8C69; margin-bottom: 0.5rem; }
+    header h1 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 2rem; font-weight: 800;
+                 letter-spacing: -0.01em; margin-bottom: 0.3rem; }
+    .header-date { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.8rem; color: #EBEBEB; }
+
+    main { max-width: 1100px; margin: 2.25rem auto; padding: 0 1.5rem; }
+    .slow { font-size: 0.9rem; color: #7A7A7A; margin-bottom: 1.5rem; }
+
+    .topic-section { margin-bottom: 2.75rem; }
+    .topic-heading { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.05rem; font-weight: 700;
+                      border-bottom: 1px solid #EBEBEB; padding-bottom: 0.5rem; margin-bottom: 1.1rem; }
+
+    /* Top stories */
+    .top-list { display: flex; flex-direction: column; gap: 1rem; }
+    .top-card { background: #FFFFFF; border: 1px solid #EBEBEB; border-left: 4px solid #FF8C69; border-radius: 8px;
+                 padding: 1.25rem 1.4rem; display: flex; gap: 1.2rem; }
+    .top-num { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 1.4rem; font-weight: 500;
+                color: #FF8C69; line-height: 1.2; }
+    .top-body { display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+    .top-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+    .top-title a, .card-title a, .try h3 a { text-decoration: none; }
+    .top-title a:hover, .card-title a:hover, .try h3 a:hover { color: #FF8C69; }
+    .what { font-size: 0.92rem; }
+    .why { font-size: 0.88rem; color: #3A3A3A; background: #F7F6F3; border-radius: 6px; padding: 0.55rem 0.75rem; }
+    .why-label, .try-label { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.66rem; letter-spacing: 0.08em;
+                  text-transform: lowercase; color: #FF8C69; display: block; margin-bottom: 0.1rem; }
+
+    /* Try this */
+    .try { background: #0D0D0D; color: #FFFFFF; border-radius: 8px; padding: 1.2rem 1.4rem; margin-bottom: 2.75rem; }
+    .try h3 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.02rem; margin-bottom: 0.3rem; }
+    .try p { font-size: 0.9rem; color: #EBEBEB; }
+
+    /* Cards */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+    .card { background: #FFFFFF; border-radius: 8px; padding: 1.15rem 1.3rem 1rem; border: 1px solid #EBEBEB;
+             display: flex; flex-direction: column; gap: 0.45rem;
+             transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease; }
+    .card:hover { box-shadow: 0 6px 18px rgba(13,13,13,0.08); border-color: #FF8C69; transform: translateY(-1px); }
+    .card-source { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.68rem; font-weight: 500;
+                    letter-spacing: 0.08em; text-transform: lowercase; color: #7A7A7A; }
+    .also { color: #A0A0A0; }
+    .card-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 0.97rem; font-weight: 700; line-height: 1.4; }
+    .card-summary { font-size: 0.85rem; color: #4A4A4A; line-height: 1.55; }
+    .card-why { font-size: 0.82rem; color: #7A7A7A; line-height: 1.5; flex: 1; border-left: 2px solid #FF8C69; padding-left: 0.6rem; }
+    .read-more { font-size: 0.8rem; font-weight: 600; color: #0D0D0D; text-decoration: none;
+                  border-bottom: 2px solid #FF8C69; align-self: flex-start; margin-top: auto; }
+    .read-more:hover { color: #FF8C69; }
+
+    footer { text-align: center; padding: 2rem 1rem; font-family: "JetBrains Mono", ui-monospace, monospace;
+              font-size: 0.75rem; color: #7A7A7A; border-top: 1px solid #EBEBEB; margin-top: 1rem; }
+    footer a { color: #0D0D0D; text-decoration: none; border-bottom: 1px solid #FF8C69; }
+    .archive { margin-top: 0.6rem; }
+
+    @media (max-width: 600px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.5rem; }
+      .top-card { flex-direction: column; gap: 0.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
+      <h1><a href="../index.html" style="text-decoration:none">Daily AI Digest</a></h1>
+      <div class="header-date">Thursday, December 24, 2026 · 9 stories · 24 newsletters read</div>
+    </div>
+  </header>
+
+  <main>
+    <p class="slow">Quiet Christmas Eve: a short list, and no notable moves from workflow or orchestration vendors.</p>
+      <section class="topic-section">
+        <h2 class="topic-heading">🔝 Top stories</h2>
+        <div class="top-list">
+        <article class="top-card">
+          <div class="top-num">01</div>
+          <div class="top-body">
+            <div class="card-source">TLDR <span class="also">also in Peter Yang</span></div>
+            <h3 class="top-title"><a href="https://akdarrah.com/posts/my-skills-were-getting-in-the-way" target="_blank" rel="noopener">Skills written for older models may now be holding you back</a></h3>
+            <p class="what">A developer argues that many skills and rules built for earlier AI models are obsolete and can get in the way of newer ones. Peter Yang reaches a similar conclusion after reading Anthropic&#x27;s Opus 5.6 guides: use fewer instructions, and run Claude Code&#x27;s built-in prompt audit to remove outdated rules.</p>
+            <p class="why"><span class="why-label">why it matters</span>Add a skill review to your maintenance routine whenever the model changes, and retire rules that no longer improve the output.</p>
+            <a href="https://akdarrah.com/posts/my-skills-were-getting-in-the-way" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">02</div>
+          <div class="top-body">
+            <div class="card-source">The AI Report</div>
+            <h3 class="top-title"><a href="https://youtu.be/jInuZMQFoA8" target="_blank" rel="noopener">Remote lets its AI agents draft and suggest, but not touch payroll payments</a></h3>
+            <p class="what">On The AI Report podcast, CEO Job van der Voort explains why the company&#x27;s agents have no write access to anything sensitive. He also describes a company-wide AI rollout that included a mandatory course and spending caps.</p>
+            <p class="why"><span class="why-label">why it matters</span>It gives you a simple guardrail to bring to Legal and Security: agents can draft anything, but a person makes any change to a sensitive system.</p>
+            <a href="https://youtu.be/jInuZMQFoA8" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">03</div>
+          <div class="top-body">
+            <div class="card-source">CMO Insider</div>
+            <h3 class="top-title">At OpenAI, 29% of the sales team&#x27;s AI prompts are about marketing</h3>
+            <p class="what">OpenAI&#x27;s analysis of employee ChatGPT and Codex use found that sales prompted more about marketing than about sales work (12%). Marketing also made up 20% of engineering&#x27;s prompts and about 25% of finance&#x27;s. OpenAI&#x27;s own marketers aim to spend 20% of their time experimenting, 60% producing and 20% refining.</p>
+            <p class="why"><span class="why-label">why it matters</span>Other teams are probably making their own marketing materials too, so approved messaging and skills need to reach sales, not only PMM.</p>
+            
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="try">
+        <div class="try-label">🛠️ try this</div>
+        <h3><a href="https://natesnewsletter.substack.com/p/ai-skills-edge-same-model" target="_blank" rel="noopener">Test a skill against your own past decisions</a></h3>
+        <p>Collect drafts you accepted or sent back, with your reasons, and use most of them to improve one skill. Run the rest with and without the skill, then pick the better version before you know which is which. The idea comes from Nate&#x27;s newsletter; his ready-made skills are paid.</p>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title"><a href="https://claude.com/changelog/projects-can-message-each-other" target="_blank" rel="noopener">Claude projects can now message each other</a></h3>
+            <p class="card-summary">One project can ask another a question and get the answer back. The beta covers Pro, Max and Ultra plans; you approve the first message, and you can turn messaging off for any project.</p>
+            <p class="card-why">A launch project could ask your messaging project for current positioning instead of keeping its own copy. The announcement doesn&#x27;t mention Team or Enterprise plans.</p>
+            <a href="https://claude.com/changelog/projects-can-message-each-other" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🛡️ AI Guardrails &amp; Governance</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title"><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/" target="_blank" rel="noopener">Google DeepMind tests an agent that checks other agents&#x27; actions first</a></h3>
+            <p class="card-summary">DeepMind shared an early assessment of a built-in oversight agent that inspects what another agent is about to do before the action runs.</p>
+            <p class="card-why">Checking before the action, rather than reviewing afterward, is a useful pattern for any workflow step that publishes or sends.</p>
+            <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">📊 Measuring AI Impact</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">AI For Work</div>
+            <h3 class="card-title"><a href="https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey" target="_blank" rel="noopener">AI startups including Sierra, Harvey and Perplexity face negative gross margins</a></h3>
+            <p class="card-summary">Bloomberg reports that the cost of Anthropic and OpenAI models is forcing changes at companies that build on them.</p>
+            <p class="card-why">Watch for price increases or tighter usage limits in the AI tools you rely on, and track cost per workflow as well as time saved.</p>
+            <a href="https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">AI For Work (sponsored)</div>
+            <h3 class="card-title"><a href="https://www.getguru.com/token-consumption-in-knowledge-work" target="_blank" rel="noopener">Guru: a verified knowledge layer used 79% fewer tokens than searching each system</a></h3>
+            <p class="card-summary">Guru says a large financial company tested 224 real employee questions with the same model on every path. The report also includes a one-week test that teams can run on their own questions.</p>
+            <p class="card-why">This is a vendor&#x27;s own benchmark, but the test design could help you make the case for one approved source of PMM content.</p>
+            <a href="https://www.getguru.com/token-consumption-in-knowledge-work" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🚀 Enablement &amp; Adoption</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">Dangerously Educated</div>
+            <h3 class="card-title"><a href="https://taylaburrell.substack.com/p/your-2027-ai-maxxing-roadmap-realistic" target="_blank" rel="noopener">A free 12-week AI plan puts context and skills before agents</a></h3>
+            <p class="card-summary">Tayla Burrell&#x27;s plan takes about two hours a week: one month on context and habits, one on skills and systems, and one on a single working agent. It opens with a prompt that works out which week you should start at.</p>
+            <p class="card-why">You could adapt the order and the starting-level check for PMM onboarding.</p>
+            <a href="https://taylaburrell.substack.com/p/your-2027-ai-maxxing-roadmap-realistic" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🌐 Frontier Labs &amp; AI Landscape</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR</div>
+            <h3 class="card-title"><a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" target="_blank" rel="noopener">Sam Altman calls for a federal agency to oversee the most capable AI labs</a></h3>
+            <p class="card-summary">The proposed agency would hold labs to shared capability limits and safety case requirements, and would eventually cap how capable AI can be relative to people.</p>
+            <p class="card-why">It&#x27;s only a proposal, so nothing changes for your workflows yet, but it could come up in enterprise conversations about AI risk.</p>
+            <a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+  </main>
+
+  <footer>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 24, 2026
+    <div class="archive">past days: <a href="../archive/2026-12-23.html">2026-12-23</a> · <a href="../archive/2026-12-22.html">2026-12-22</a> · <a href="../archive/2026-12-21.html">2026-12-21</a> · <a href="../archive/2026-12-20.html">2026-12-20</a> · <a href="../archive/2026-12-19.html">2026-12-19</a> · <a href="../archive/2026-12-18.html">2026-12-18</a> · <a href="../archive/2026-12-17.html">2026-12-17</a> · <a href="../archive/index.html">all briefings →</a></div>
+  </footer>
+</body>
+</html>

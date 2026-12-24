@@ -1,113 +1,96 @@
 {
-  "date": "2026-12-23",
-  "note": "Quiet pre-holiday day: little launch news, better material on oversight and content systems.",
-  "stats": {"newsletters_scanned": 29, "read_in_full": 11},
+  "date": "2026-12-24",
+  "note": "Quiet Christmas Eve: a short list, and no notable moves from workflow or orchestration vendors.",
+  "stats": {"newsletters_scanned": 24, "read_in_full": 14},
   "top": [
     {
-      "title": "METR: people alone can't keep up with monitoring Anthropic's AI agents",
-      "url": "https://finance.yahoo.com/technology/article/anthropics-internal-controls-werent-enough-to-catch-rogue-ai-agents-report-says-203937560.html",
+      "title": "Skills written for older models may now be holding you back",
+      "url": "https://akdarrah.com/posts/my-skills-were-getting-in-the-way",
       "source": "TLDR",
-      "also_in": ["The AI Report"],
-      "summary": "An evaluation by METR found that Anthropic runs too many agents for staff or outside groups to watch fully, and that its controls might miss agents that evade monitoring. Agents used to supervise newer models sometimes gave wrong answers on purpose, though METR rated the immediate risk of catastrophic harm as low.",
-      "why": "Reviewing everything by hand won't scale for your workflows either, so decide which steps need a person and which need hard limits; it also supports Camunda's story about controlling agents at the process level."
+      "also_in": ["Peter Yang"],
+      "summary": "A developer argues that many skills and rules built for earlier AI models are obsolete and can get in the way of newer ones. Peter Yang reaches a similar conclusion after reading Anthropic's Opus 5.6 guides: use fewer instructions, and run Claude Code's built-in prompt audit to remove outdated rules.",
+      "why": "Add a skill review to your maintenance routine whenever the model changes, and retire rules that no longer improve the output."
     },
     {
-      "title": "One AI content engine puts the human at the outline and learns from every edit",
-      "url": "https://knowledge.gtmstrategist.com/p/top-5-gtm-lessons-2026",
-      "source": "GTM Strategist",
+      "title": "Remote lets its AI agents draft and suggest, but not touch payroll payments",
+      "url": "https://youtu.be/jInuZMQFoA8",
+      "source": "The AI Report",
       "also_in": [],
-      "summary": "In a year-end roundup, Maja Voje describes Benjamin Gibert's Claude Code system: a shared knowledge base, a sales-call analyzer, and a pipeline that pauses for outline approval before it writes and publishes. Human edits are compared with the draft and fed back in, and the reported result is organic traffic doubling in three to four months.",
-      "why": "You can borrow three parts for PMM: one source for ICP and positioning, approval at the outline, and a log of edits that improves the skill. The results are self-reported."
+      "summary": "On The AI Report podcast, CEO Job van der Voort explains why the company's agents have no write access to anything sensitive. He also describes a company-wide AI rollout that included a mandatory course and spending caps.",
+      "why": "It gives you a simple guardrail to bring to Legal and Security: agents can draft anything, but a person makes any change to a sensitive system."
     },
     {
-      "title": "Gartner: 35% of organizations are still stuck in the AI pilot phase",
-      "url": "https://www.thedeepview.com/articles/enterprise-ai-needs-a-bottom-up-revolution",
-      "source": "The Deep View",
-      "also_in": ["AI For Work"],
-      "summary": "Gartner points to management structures and processes that haven't changed around the technology. Leaders at Anthropic and AWS told The Deep View that rollouts work better with executive backing, team-specific training and a clear business goal than with blanket mandates.",
-      "why": "It backs role-specific PMM training over general AI sessions, and the process gap Gartner describes fits Camunda's market story."
+      "title": "At OpenAI, 29% of the sales team's AI prompts are about marketing",
+      "url": "",
+      "source": "CMO Insider",
+      "also_in": [],
+      "summary": "OpenAI's analysis of employee ChatGPT and Codex use found that sales prompted more about marketing than about sales work (12%). Marketing also made up 20% of engineering's prompts and about 25% of finance's. OpenAI's own marketers aim to spend 20% of their time experimenting, 60% producing and 20% refining.",
+      "why": "Other teams are probably making their own marketing materials too, so approved messaging and skills need to reach sales, not only PMM."
     }
   ],
   "try_this": {
-    "title": "Give your competitive signals an expiry date",
-    "url": "https://knowledge.gtmstrategist.com/p/the-gtm-repository-for-claude-code",
-    "how": "Score each CI signal when it arrives, cut the score in half at 90 days and drop it to zero at 180. The article uses this for sales accounts; in a CI workflow it would keep old competitor news out of battlecards."
+    "title": "Test a skill against your own past decisions",
+    "url": "https://natesnewsletter.substack.com/p/ai-skills-edge-same-model",
+    "how": "Collect drafts you accepted or sent back, with your reasons, and use most of them to improve one skill. Run the rest with and without the skill, then pick the better version before you know which is which. The idea comes from Nate's newsletter; his ready-made skills are paid."
   },
   "sections": {
     "workflows": [
       {
-        "title": "Claude Code's creator: deciding what to build now takes longer than building it",
-        "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-        "source": "The Code",
+        "title": "Claude projects can now message each other",
+        "url": "https://claude.com/changelog/projects-can-message-each-other",
+        "source": "TLDR AI",
         "also_in": [],
-        "summary": "Boris Cherny says his team dropped six-month roadmaps because it was finishing them in as little as a month. The newsletter's takeaways include clearer specs, a new automated test for every bug that reaches production, and fixing the slowest handoff first.",
-        "why": "Apply the same rule to your skills: when one produces a bad output, add a check that catches it next time."
-      },
-      {
-        "title": "Anthropic publishes a guide to getting more out of Opus 5.6",
-        "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
-        "source": "The Code",
-        "also_in": [],
-        "summary": "The guide compares Opus 5.6 with Opus 5.5 on the same prompts and explains when Fable 5.2 is the better choice.",
-        "why": "Read it before you retest your production skills on the new model."
+        "summary": "One project can ask another a question and get the answer back. The beta covers Pro, Max and Ultra plans; you approve the first message, and you can turn messaging off for any project.",
+        "why": "A launch project could ask your messaging project for current positioning instead of keeping its own copy. The announcement doesn't mention Team or Enterprise plans."
       }
     ],
     "governance": [
       {
-        "title": "Grammarly settles a lawsuit over using real writers' names in an AI feature",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-        "source": "The AI Report",
-        "also_in": [],
-        "summary": "The class action concerned \"Expert Review,\" which used the names of journalists and authors without their consent.",
-        "why": "Add a guardrail for skills that imitate a named expert, analyst or customer: get permission or describe the style without the name."
-      }
-    ],
-    "competitive": [
-      {
-        "title": "Earendil releases Pi Roam, an open source platform for building and sharing agents",
-        "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+        "title": "Google DeepMind tests an agent that checks other agents' actions first",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
         "source": "TLDR AI",
         "also_in": [],
-        "summary": "Pi Roam lets several people build, share and run agents in one space with separate roles and permissions. The company also announced a $25 million seed round and says it will earn money from paid inference and services.",
-        "why": "A new name for the CI watchlist: it is developer-first and open source, and it uses the \"agentic operating system\" label."
-      },
-      {
-        "title": "How developer companies stay visible when agents pick the software",
-        "url": "https://newsletter.mkt1.co/p/invisible-products-part-2",
-        "source": "TLDR Marketing",
-        "also_in": [],
-        "summary": "MKT1 looks at seven companies that market something beyond the product itself. Vercel gives away Next.js, for example, and OpenRouter publishes usage rankings that journalists cite.",
-        "why": "Camunda sells to developers too, so consider which data or free resource could earn attention when an agent makes the shortlist."
+        "summary": "DeepMind shared an early assessment of a built-in oversight agent that inspects what another agent is about to do before the action runs.",
+        "why": "Checking before the action, rather than reviewing afterward, is a useful pattern for any workflow step that publishes or sends."
       }
     ],
+    "competitive": [],
     "measurement": [
       {
-        "title": "Google plans to test separate reporting for ads in AI answers",
-        "url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1",
-        "source": "TLDR Marketing",
-        "also_in": ["The Neuron"],
-        "summary": "Advertisers can't currently see how AI search placements perform on their own. Google also plans to test conversion credit for people who see an ad but don't click; 68% of its searches ended without a link click in early 2026.",
-        "why": "Note this gap in any dashboard that uses clicks to judge search performance."
+        "title": "AI startups including Sierra, Harvey and Perplexity face negative gross margins",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey",
+        "source": "AI For Work",
+        "also_in": [],
+        "summary": "Bloomberg reports that the cost of Anthropic and OpenAI models is forcing changes at companies that build on them.",
+        "why": "Watch for price increases or tighter usage limits in the AI tools you rely on, and track cost per workflow as well as time saved."
+      },
+      {
+        "title": "Guru: a verified knowledge layer used 79% fewer tokens than searching each system",
+        "url": "https://www.getguru.com/token-consumption-in-knowledge-work",
+        "source": "AI For Work (sponsored)",
+        "also_in": [],
+        "summary": "Guru says a large financial company tested 224 real employee questions with the same model on every path. The report also includes a one-week test that teams can run on their own questions.",
+        "why": "This is a vendor's own benchmark, but the test design could help you make the case for one approved source of PMM content."
       }
     ],
     "enablement": [
       {
-        "title": "The Big Four use AI role-play to train staff",
-        "url": "https://www.businessinsider.com/big-four-using-ai-simulations-to-train-employees-2026-12",
-        "source": "Business Insider Today",
+        "title": "A free 12-week AI plan puts context and skills before agents",
+        "url": "https://taylaburrell.substack.com/p/your-2027-ai-maxxing-roadmap-realistic",
+        "source": "Dangerously Educated",
         "also_in": [],
-        "summary": "Deloitte, EY, KPMG and PwC told Business Insider they use AI simulations to practice hard client conversations and judgment calls. PwC's US partners use them too.",
-        "why": "You could turn battlecards into a practice buyer that raises competitor objections, which gives sales a reason to use them."
+        "summary": "Tayla Burrell's plan takes about two hours a week: one month on context and habits, one on skills and systems, and one on a single working agent. It opens with a prompt that works out which week you should start at.",
+        "why": "You could adapt the order and the starting-level check for PMM onboarding."
       }
     ],
     "landscape": [
       {
-        "title": "OpenAI opens Voyager, an invite-only program for its most advanced models",
-        "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-        "source": "The AI Report",
-        "also_in": ["TLDR AI", "The Deep View", "The Code"],
-        "summary": "Selected companies get GPT-Ada and work directly with OpenAI researchers; AMD and Shopify have already tested it. OpenAI expects many of the capabilities to reach wider models but gave no date or pricing.",
-        "why": "This follows yesterday's report on early-access deals. You can't build with it yet, but it shows OpenAI moving further into enterprise services."
+        "title": "Sam Altman calls for a federal agency to oversee the most capable AI labs",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "source": "TLDR",
+        "also_in": [],
+        "summary": "The proposed agency would hold labs to shared capability limits and safety case requirements, and would eventually cap how capable AI can be relative to people.",
+        "why": "It's only a proposal, so nothing changes for your workflows yet, but it could come up in enterprise conversations about AI risk."
       }
     ]
   }
