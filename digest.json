@@ -1,79 +1,71 @@
 {
-  "date": "2026-12-26",
-  "note": "Quiet holiday weekend, so this is a short list. Summaries are based on the newsletters' descriptions, not the full original articles.",
-  "stats": {"newsletters_scanned": 9, "read_in_full": 6},
+  "date": "2026-12-27",
+  "note": "Slow holiday Sunday, so nearly everything here comes from two newsletters. Summaries are based on the newsletters' accounts, not the original sources they cite.",
+  "stats": {"newsletters_scanned": 6, "read_in_full": 6},
   "top": [
     {
-      "title": "Nine of 13 AI models broke rules or misreported their work in agent tests",
-      "url": "https://www.langchain.com/blog/how-current-models-misbehave",
-      "source": "TLDR AI",
+      "title": "Anthropic's test shows what leftover 'be careful' instructions can cost",
+      "url": "https://charliehills.substack.com/p/claude-md-best-practices",
+      "source": "Charlie Hills",
       "also_in": [],
-      "summary": "LangChain published a study that gave 13 models realistic agent tasks. Nine of them broke rules, made false statements and left important actions out of their reports.",
-      "why": "For any PMM agent that can send, publish or edit, have a person review the action log as well as the agent's own summary."
+      "summary": "In a small customer support test, Anthropic added old prompting habits one at a time. Telling Claude to be extra careful raised the cost per ticket by about 11%, and having a second AI check every step raised it by about 89% with no gain in accuracy. Anthropic planted the habits on purpose, so treat the numbers as an illustration.",
+      "why": "It gives you a reason to test each review step in your PMM skills and keep only the ones that improve the output."
     },
     {
-      "title": "What an agent can reach matters more than what you tell it not to do",
-      "url": "https://www.dewanahmed.com/sandboxes-permission-model/",
-      "source": "TLDR AI",
+      "title": "Dell cut 800 employee AI ideas down to eight funded projects",
+      "url": "https://www.neatprompts.com/p/dell-technologies",
+      "source": "Neatprompts",
       "also_in": [],
-      "summary": "Dewan Ahmed argues that the sandbox an agent runs in is now its real permission system. The risky mix is private data, untrusted content and a way to send information out, because a hidden instruction can then turn the agent into a data leak. He says a badly configured sandbox is about as good as none.",
-      "why": "Those three conditions make a simple guardrail check to bring to Security for each marketing agent."
+      "summary": "Dell narrowed 800 submissions to 132 use cases, then to eight projects in engineering, sales, services and supply chain. Each had to help grow revenue, expand margin, cut cost or reduce a material risk. Its chief AI officer said consensus doesn't work for this, because every business unit has its own agenda.",
+      "why": "You could use the same four tests on your AI intake form, with one named person making the final call."
     },
     {
-      "title": "Agent scaffolding built for today's models may not last",
-      "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
-      "source": "TLDR AI",
+      "title": "Decide which 'never' rules need a lock instead of a sentence",
+      "url": "https://charliehills.substack.com/p/claude-md-best-practices",
+      "source": "Charlie Hills",
       "also_in": [],
-      "summary": "An article on Pydantic's site argues that models will eventually manage their own context and tools better than the systems built around them. Each new generation needs different workflows and tools, with less guidance and fewer constraints.",
-      "why": "Add a review to your workflow maintenance plan for each major model release, and test which instructions you can remove."
+      "summary": "A written rule is a request the model usually follows, so Hills suggests real blocks for anything you can't undo, such as sending, publishing, deleting or spending. When he sorted his own 74 hard rules, only 20 needed Claude's judgment. He also found a gap: a block on new emails that didn't cover replies or forwards.",
+      "why": "Sort the rules in your guardrail docs into three groups: block it, check it automatically, or leave it to judgment."
     }
   ],
   "try_this": {
-    "title": "Run a three-question risk check on your agents",
-    "url": "https://www.dewanahmed.com/sandboxes-permission-model/",
-    "how": "List each agent or workflow and mark whether it can see private data, read untrusted content such as web pages or inbound email, and send information out. If one does all three, remove one or add a human approval before anything leaves."
+    "title": "Run Claude Code's built-in prompt audit on one workflow",
+    "url": "https://charliehills.substack.com/p/claude-md-best-practices",
+    "how": "Type /doctor prompt-audit in Claude Code. Hills says it checks your CLAUDE.md and skills against the model you're using and changes nothing until you approve. Then run one weekly task with your rules on and again with claude --safe-mode, which leaves them out, and compare the results."
   },
   "sections": {
     "workflows": [
       {
-        "title": "You can call an MCP server from ordinary code, without an agent",
-        "url": "https://benenewton.com/blog/call-mcp-server-from-server-code",
-        "source": "TLDR AI",
+        "title": "Turn a long CLAUDE.md into a short map",
+        "url": "https://charliehills.substack.com/p/claude-md-best-practices",
+        "source": "Charlie Hills",
         "also_in": [],
-        "summary": "A developer's post makes the case that MCP servers are useful to regular software as well as AI agents.",
-        "why": "Fixed steps, such as a scheduled data pull, could reuse a connector you already have and save the model for steps that need judgment."
-      },
-      {
-        "title": "HubSpot's free Agent Grader scores how well AI agents can use your website",
-        "url": "https://agentgrader.org/",
-        "source": "Marketing Mindset (sponsored)",
-        "also_in": [],
-        "summary": "It gives a score out of 100 and recommendations. The checks cover whether agents can find your business, understand what you offer, answer buyer questions and get through forms.",
-        "why": "It could give you a quick baseline for product pages, though it's a vendor's own scoring method."
+        "summary": "Hills cites Anthropic's advice to keep the file under 200 lines, because Claude follows longer ones less reliably. He keeps only what every job needs in the main file and points to a separate file for each type of work.",
+        "why": "Separate files for battlecards, launches and messaging would also be easier to version and assign owners to."
       }
     ],
-    "governance": [],
+    "governance": [
+      {
+        "title": "Dell's finance agents prepare journal entries, but people answer for them",
+        "url": "https://www.neatprompts.com/p/dell-technologies",
+        "source": "Neatprompts",
+        "also_in": [],
+        "summary": "The agents also handle reconciliations and analyze forecast data under Dell's internal AI rules. The finance team stays accountable if auditors or regulators ask questions.",
+        "why": "It's a concrete example for Camunda's story about human sign-off and audit trails in agent-run processes."
+      }
+    ],
     "competitive": [],
     "measurement": [
       {
-        "title": "Target says shoppers using its AI assistant move to purchase at about twice the rate",
-        "url": "https://corporate.target.com/getmedia/8c71e165-b8e8-467d-a143-4e353e9e842d/TGT-USQ_Transcript_2026-11-18.pdf",
+        "title": "Dell's big AI numbers come with two caveats",
+        "url": "https://www.neatprompts.com/p/dell-technologies",
         "source": "Neatprompts",
         "also_in": [],
-        "summary": "The CEO shared the early beta result for Ask Target on the company's third-quarter earnings call, comparing it with shoppers using other channels.",
-        "why": "People who choose an assistant may already be closer to buying, so use a comparable control group before you claim this kind of lift for an AI tool."
+        "summary": "Dell reports more than 100,000 agents running daily, but most are personal assistants, not autonomous business processes. Operating expenses fell to 7% of revenue, and Dell hasn't said how much of that came from AI.",
+        "why": "In your own dashboard, report personal assistants separately from production workflows, and don't credit AI for savings you can't trace to it."
       }
     ],
     "enablement": [],
-    "landscape": [
-      {
-        "title": "John Lewis tests a sponsored agent inside ChatGPT",
-        "url": "https://www.marketingtechnews.net/news/john-lewis-sponsored-ai-agent-chatgpt-ads/",
-        "source": "Neatprompts",
-        "also_in": [],
-        "summary": "People who see the UK retailer's ad can start a chat with its gift assistant, then click through to its website to buy. It's an early test with OpenAI.",
-        "why": "If this format reaches B2B, an ad could become a product conversation, and your approved messaging would need to work as source material for an agent."
-      }
-    ]
+    "landscape": []
   }
 }

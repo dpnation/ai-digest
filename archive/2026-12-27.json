@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-27",
+  "note": "Slow holiday Sunday, so nearly everything here comes from two newsletters. Summaries are based on the newsletters' accounts, not the original sources they cite.",
+  "stats": {"newsletters_scanned": 6, "read_in_full": 6},
+  "top": [
+    {
+      "title": "Anthropic's test shows what leftover 'be careful' instructions can cost",
+      "url": "https://charliehills.substack.com/p/claude-md-best-practices",
+      "source": "Charlie Hills",
+      "also_in": [],
+      "summary": "In a small customer support test, Anthropic added old prompting habits one at a time. Telling Claude to be extra careful raised the cost per ticket by about 11%, and having a second AI check every step raised it by about 89% with no gain in accuracy. Anthropic planted the habits on purpose, so treat the numbers as an illustration.",
+      "why": "It gives you a reason to test each review step in your PMM skills and keep only the ones that improve the output."
+    },
+    {
+      "title": "Dell cut 800 employee AI ideas down to eight funded projects",
+      "url": "https://www.neatprompts.com/p/dell-technologies",
+      "source": "Neatprompts",
+      "also_in": [],
+      "summary": "Dell narrowed 800 submissions to 132 use cases, then to eight projects in engineering, sales, services and supply chain. Each had to help grow revenue, expand margin, cut cost or reduce a material risk. Its chief AI officer said consensus doesn't work for this, because every business unit has its own agenda.",
+      "why": "You could use the same four tests on your AI intake form, with one named person making the final call."
+    },
+    {
+      "title": "Decide which 'never' rules need a lock instead of a sentence",
+      "url": "https://charliehills.substack.com/p/claude-md-best-practices",
+      "source": "Charlie Hills",
+      "also_in": [],
+      "summary": "A written rule is a request the model usually follows, so Hills suggests real blocks for anything you can't undo, such as sending, publishing, deleting or spending. When he sorted his own 74 hard rules, only 20 needed Claude's judgment. He also found a gap: a block on new emails that didn't cover replies or forwards.",
+      "why": "Sort the rules in your guardrail docs into three groups: block it, check it automatically, or leave it to judgment."
+    }
+  ],
+  "try_this": {
+    "title": "Run Claude Code's built-in prompt audit on one workflow",
+    "url": "https://charliehills.substack.com/p/claude-md-best-practices",
+    "how": "Type /doctor prompt-audit in Claude Code. Hills says it checks your CLAUDE.md and skills against the model you're using and changes nothing until you approve. Then run one weekly task with your rules on and again with claude --safe-mode, which leaves them out, and compare the results."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "Turn a long CLAUDE.md into a short map",
+        "url": "https://charliehills.substack.com/p/claude-md-best-practices",
+        "source": "Charlie Hills",
+        "also_in": [],
+        "summary": "Hills cites Anthropic's advice to keep the file under 200 lines, because Claude follows longer ones less reliably. He keeps only what every job needs in the main file and points to a separate file for each type of work.",
+        "why": "Separate files for battlecards, launches and messaging would also be easier to version and assign owners to."
+      }
+    ],
+    "governance": [
+      {
+        "title": "Dell's finance agents prepare journal entries, but people answer for them",
+        "url": "https://www.neatprompts.com/p/dell-technologies",
+        "source": "Neatprompts",
+        "also_in": [],
+        "summary": "The agents also handle reconciliations and analyze forecast data under Dell's internal AI rules. The finance team stays accountable if auditors or regulators ask questions.",
+        "why": "It's a concrete example for Camunda's story about human sign-off and audit trails in agent-run processes."
+      }
+    ],
+    "competitive": [],
+    "measurement": [
+      {
+        "title": "Dell's big AI numbers come with two caveats",
+        "url": "https://www.neatprompts.com/p/dell-technologies",
+        "source": "Neatprompts",
+        "also_in": [],
+        "summary": "Dell reports more than 100,000 agents running daily, but most are personal assistants, not autonomous business processes. Operating expenses fell to 7% of revenue, and Dell hasn't said how much of that came from AI.",
+        "why": "In your own dashboard, report personal assistants separately from production workflows, and don't credit AI for savings you can't trace to it."
+      }
+    ],
+    "enablement": [],
+    "landscape": []
+  }
+}

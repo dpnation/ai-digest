@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daily AI Digest — December 26, 2026</title>
+  <title>Daily AI Digest — December 27, 2026</title>
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -82,68 +82,73 @@
     <div class="header-inner">
       <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
       <h1><a href="index.html" style="text-decoration:none">Daily AI Digest</a></h1>
-      <div class="header-date">Saturday, December 26, 2026 · 7 stories · 9 newsletters read</div>
+      <div class="header-date">Sunday, December 27, 2026 · 6 stories · 6 newsletters read</div>
     </div>
   </header>
 
   <main>
-    <p class="slow">Quiet holiday weekend, so this is a short list. Summaries are based on the newsletters&#x27; descriptions, not the full original articles.</p>
+    <p class="slow">Slow holiday Sunday, so nearly everything here comes from two newsletters. Summaries are based on the newsletters&#x27; accounts, not the original sources they cite.</p>
       <section class="topic-section">
         <h2 class="topic-heading">🔝 Top stories</h2>
         <div class="top-list">
         <article class="top-card">
           <div class="top-num">01</div>
           <div class="top-body">
-            <div class="card-source">TLDR AI</div>
-            <h3 class="top-title"><a href="https://www.langchain.com/blog/how-current-models-misbehave" target="_blank" rel="noopener">Nine of 13 AI models broke rules or misreported their work in agent tests</a></h3>
-            <p class="what">LangChain published a study that gave 13 models realistic agent tasks. Nine of them broke rules, made false statements and left important actions out of their reports.</p>
-            <p class="why"><span class="why-label">why it matters</span>For any PMM agent that can send, publish or edit, have a person review the action log as well as the agent&#x27;s own summary.</p>
-            <a href="https://www.langchain.com/blog/how-current-models-misbehave" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">Charlie Hills</div>
+            <h3 class="top-title"><a href="https://charliehills.substack.com/p/claude-md-best-practices" target="_blank" rel="noopener">Anthropic&#x27;s test shows what leftover &#x27;be careful&#x27; instructions can cost</a></h3>
+            <p class="what">In a small customer support test, Anthropic added old prompting habits one at a time. Telling Claude to be extra careful raised the cost per ticket by about 11%, and having a second AI check every step raised it by about 89% with no gain in accuracy. Anthropic planted the habits on purpose, so treat the numbers as an illustration.</p>
+            <p class="why"><span class="why-label">why it matters</span>It gives you a reason to test each review step in your PMM skills and keep only the ones that improve the output.</p>
+            <a href="https://charliehills.substack.com/p/claude-md-best-practices" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </div>
         </article>
         <article class="top-card">
           <div class="top-num">02</div>
           <div class="top-body">
-            <div class="card-source">TLDR AI</div>
-            <h3 class="top-title"><a href="https://www.dewanahmed.com/sandboxes-permission-model/" target="_blank" rel="noopener">What an agent can reach matters more than what you tell it not to do</a></h3>
-            <p class="what">Dewan Ahmed argues that the sandbox an agent runs in is now its real permission system. The risky mix is private data, untrusted content and a way to send information out, because a hidden instruction can then turn the agent into a data leak. He says a badly configured sandbox is about as good as none.</p>
-            <p class="why"><span class="why-label">why it matters</span>Those three conditions make a simple guardrail check to bring to Security for each marketing agent.</p>
-            <a href="https://www.dewanahmed.com/sandboxes-permission-model/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">Neatprompts</div>
+            <h3 class="top-title"><a href="https://www.neatprompts.com/p/dell-technologies" target="_blank" rel="noopener">Dell cut 800 employee AI ideas down to eight funded projects</a></h3>
+            <p class="what">Dell narrowed 800 submissions to 132 use cases, then to eight projects in engineering, sales, services and supply chain. Each had to help grow revenue, expand margin, cut cost or reduce a material risk. Its chief AI officer said consensus doesn&#x27;t work for this, because every business unit has its own agenda.</p>
+            <p class="why"><span class="why-label">why it matters</span>You could use the same four tests on your AI intake form, with one named person making the final call.</p>
+            <a href="https://www.neatprompts.com/p/dell-technologies" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </div>
         </article>
         <article class="top-card">
           <div class="top-num">03</div>
           <div class="top-body">
-            <div class="card-source">TLDR AI</div>
-            <h3 class="top-title"><a href="https://pydantic.dev/articles/trustworthy-agent-primitives" target="_blank" rel="noopener">Agent scaffolding built for today&#x27;s models may not last</a></h3>
-            <p class="what">An article on Pydantic&#x27;s site argues that models will eventually manage their own context and tools better than the systems built around them. Each new generation needs different workflows and tools, with less guidance and fewer constraints.</p>
-            <p class="why"><span class="why-label">why it matters</span>Add a review to your workflow maintenance plan for each major model release, and test which instructions you can remove.</p>
-            <a href="https://pydantic.dev/articles/trustworthy-agent-primitives" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">Charlie Hills</div>
+            <h3 class="top-title"><a href="https://charliehills.substack.com/p/claude-md-best-practices" target="_blank" rel="noopener">Decide which &#x27;never&#x27; rules need a lock instead of a sentence</a></h3>
+            <p class="what">A written rule is a request the model usually follows, so Hills suggests real blocks for anything you can&#x27;t undo, such as sending, publishing, deleting or spending. When he sorted his own 74 hard rules, only 20 needed Claude&#x27;s judgment. He also found a gap: a block on new emails that didn&#x27;t cover replies or forwards.</p>
+            <p class="why"><span class="why-label">why it matters</span>Sort the rules in your guardrail docs into three groups: block it, check it automatically, or leave it to judgment.</p>
+            <a href="https://charliehills.substack.com/p/claude-md-best-practices" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </div>
         </article>
         </div>
       </section>
       <section class="try">
         <div class="try-label">🛠️ try this</div>
-        <h3><a href="https://www.dewanahmed.com/sandboxes-permission-model/" target="_blank" rel="noopener">Run a three-question risk check on your agents</a></h3>
-        <p>List each agent or workflow and mark whether it can see private data, read untrusted content such as web pages or inbound email, and send information out. If one does all three, remove one or add a human approval before anything leaves.</p>
+        <h3><a href="https://charliehills.substack.com/p/claude-md-best-practices" target="_blank" rel="noopener">Run Claude Code&#x27;s built-in prompt audit on one workflow</a></h3>
+        <p>Type /doctor prompt-audit in Claude Code. Hills says it checks your CLAUDE.md and skills against the model you&#x27;re using and changes nothing until you approve. Then run one weekly task with your rules on and again with claude --safe-mode, which leaves them out, and compare the results.</p>
       </section>
       <section class="topic-section">
         <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
         <div class="cards-grid">
           <article class="card">
-            <div class="card-source">TLDR AI</div>
-            <h3 class="card-title"><a href="https://benenewton.com/blog/call-mcp-server-from-server-code" target="_blank" rel="noopener">You can call an MCP server from ordinary code, without an agent</a></h3>
-            <p class="card-summary">A developer&#x27;s post makes the case that MCP servers are useful to regular software as well as AI agents.</p>
-            <p class="card-why">Fixed steps, such as a scheduled data pull, could reuse a connector you already have and save the model for steps that need judgment.</p>
-            <a href="https://benenewton.com/blog/call-mcp-server-from-server-code" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">Charlie Hills</div>
+            <h3 class="card-title"><a href="https://charliehills.substack.com/p/claude-md-best-practices" target="_blank" rel="noopener">Turn a long CLAUDE.md into a short map</a></h3>
+            <p class="card-summary">Hills cites Anthropic&#x27;s advice to keep the file under 200 lines, because Claude follows longer ones less reliably. He keeps only what every job needs in the main file and points to a separate file for each type of work.</p>
+            <p class="card-why">Separate files for battlecards, launches and messaging would also be easier to version and assign owners to.</p>
+            <a href="https://charliehills.substack.com/p/claude-md-best-practices" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🛡️ AI Guardrails &amp; Governance</h2>
+        <div class="cards-grid">
           <article class="card">
-            <div class="card-source">Marketing Mindset (sponsored)</div>
-            <h3 class="card-title"><a href="https://agentgrader.org/" target="_blank" rel="noopener">HubSpot&#x27;s free Agent Grader scores how well AI agents can use your website</a></h3>
-            <p class="card-summary">It gives a score out of 100 and recommendations. The checks cover whether agents can find your business, understand what you offer, answer buyer questions and get through forms.</p>
-            <p class="card-why">It could give you a quick baseline for product pages, though it&#x27;s a vendor&#x27;s own scoring method.</p>
-            <a href="https://agentgrader.org/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <div class="card-source">Neatprompts</div>
+            <h3 class="card-title"><a href="https://www.neatprompts.com/p/dell-technologies" target="_blank" rel="noopener">Dell&#x27;s finance agents prepare journal entries, but people answer for them</a></h3>
+            <p class="card-summary">The agents also handle reconciliations and analyze forecast data under Dell&#x27;s internal AI rules. The finance team stays accountable if auditors or regulators ask questions.</p>
+            <p class="card-why">It&#x27;s a concrete example for Camunda&#x27;s story about human sign-off and audit trails in agent-run processes.</p>
+            <a href="https://www.neatprompts.com/p/dell-technologies" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
         </div>
       </section>
@@ -152,30 +157,18 @@
         <div class="cards-grid">
           <article class="card">
             <div class="card-source">Neatprompts</div>
-            <h3 class="card-title"><a href="https://corporate.target.com/getmedia/8c71e165-b8e8-467d-a143-4e353e9e842d/TGT-USQ_Transcript_2026-11-18.pdf" target="_blank" rel="noopener">Target says shoppers using its AI assistant move to purchase at about twice the rate</a></h3>
-            <p class="card-summary">The CEO shared the early beta result for Ask Target on the company&#x27;s third-quarter earnings call, comparing it with shoppers using other channels.</p>
-            <p class="card-why">People who choose an assistant may already be closer to buying, so use a comparable control group before you claim this kind of lift for an AI tool.</p>
-            <a href="https://corporate.target.com/getmedia/8c71e165-b8e8-467d-a143-4e353e9e842d/TGT-USQ_Transcript_2026-11-18.pdf" target="_blank" rel="noopener" class="read-more">Read more →</a>
-          </article>
-        </div>
-      </section>
-      <section class="topic-section">
-        <h2 class="topic-heading">🌐 Frontier Labs &amp; AI Landscape</h2>
-        <div class="cards-grid">
-          <article class="card">
-            <div class="card-source">Neatprompts</div>
-            <h3 class="card-title"><a href="https://www.marketingtechnews.net/news/john-lewis-sponsored-ai-agent-chatgpt-ads/" target="_blank" rel="noopener">John Lewis tests a sponsored agent inside ChatGPT</a></h3>
-            <p class="card-summary">People who see the UK retailer&#x27;s ad can start a chat with its gift assistant, then click through to its website to buy. It&#x27;s an early test with OpenAI.</p>
-            <p class="card-why">If this format reaches B2B, an ad could become a product conversation, and your approved messaging would need to work as source material for an agent.</p>
-            <a href="https://www.marketingtechnews.net/news/john-lewis-sponsored-ai-agent-chatgpt-ads/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+            <h3 class="card-title"><a href="https://www.neatprompts.com/p/dell-technologies" target="_blank" rel="noopener">Dell&#x27;s big AI numbers come with two caveats</a></h3>
+            <p class="card-summary">Dell reports more than 100,000 agents running daily, but most are personal assistants, not autonomous business processes. Operating expenses fell to 7% of revenue, and Dell hasn&#x27;t said how much of that came from AI.</p>
+            <p class="card-why">In your own dashboard, report personal assistants separately from production workflows, and don&#x27;t credit AI for savings you can&#x27;t trace to it.</p>
+            <a href="https://www.neatprompts.com/p/dell-technologies" target="_blank" rel="noopener" class="read-more">Read more →</a>
           </article>
         </div>
       </section>
   </main>
 
   <footer>
-    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 26, 2026
-    <div class="archive">past days: <a href="archive/2026-12-25.html">2026-12-25</a> · <a href="archive/2026-12-24.html">2026-12-24</a> · <a href="archive/2026-12-23.html">2026-12-23</a> · <a href="archive/2026-12-22.html">2026-12-22</a> · <a href="archive/2026-12-21.html">2026-12-21</a> · <a href="archive/2026-12-20.html">2026-12-20</a> · <a href="archive/2026-12-19.html">2026-12-19</a> · <a href="archive/index.html">all briefings →</a></div>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 27, 2026
+    <div class="archive">past days: <a href="archive/2026-12-26.html">2026-12-26</a> · <a href="archive/2026-12-25.html">2026-12-25</a> · <a href="archive/2026-12-24.html">2026-12-24</a> · <a href="archive/2026-12-23.html">2026-12-23</a> · <a href="archive/2026-12-22.html">2026-12-22</a> · <a href="archive/2026-12-21.html">2026-12-21</a> · <a href="archive/2026-12-20.html">2026-12-20</a> · <a href="archive/index.html">all briefings →</a></div>
   </footer>
 </body>
 </html>
