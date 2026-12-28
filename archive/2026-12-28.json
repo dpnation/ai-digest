@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-28",
+  "note": "Quiet holiday Monday: many newsletters ran year-in-review issues, so this is a short list. Except for Microsoft's security research, summaries are based on the newsletters' accounts, not the original sources.",
+  "stats": {"newsletters_scanned": 26, "read_in_full": 10},
+  "top": [
+    {
+      "title": "Two safe automations can add up to one unsafe process",
+      "url": "https://natesnewsletter.substack.com/p/protect-family-business-ai-scams",
+      "source": "Nate's Newsletter",
+      "also_in": [],
+      "summary": "Nate describes a hypothetical invoice agent that can only open a ticket, and a second automation, built by another team, that acts on any complete ticket. Together they can change a supplier's bank details with nobody deciding to. He would speed up routine invoices and deliberately slow down the few requests that change where money goes.",
+      "why": "It's a clear example for Camunda's market story: the risk sits in the handoffs, so someone has to see and control the whole process."
+    },
+    {
+      "title": "Microsoft's Copilot chief expects assistants to act before you ask",
+      "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+      "source": "The Neuron",
+      "also_in": [],
+      "summary": "Jacob Andreou predicts 2026 will be the last year AI was only useful when someone wrote to it. Copilot Today, now in private preview, finds missed follow-ups across email, meetings and Teams and drafts the replies. The Neuron also cites University of Washington research where AI joined group chats before people wanted it nearly half the time.",
+      "why": "Before you build a workflow that starts itself, write down what triggers it, who it can interrupt and what it can do without asking."
+    },
+    {
+      "title": "Google is replacing Gemini Gems with Skills",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "source": "The Neuron",
+      "also_in": [],
+      "summary": "Skills are saved instructions that Gemini applies when they're relevant, and you can use several in one conversation. You create them under Customize, then Skills. The Wired headline says they're free for everyone.",
+      "why": "Claude uses the same idea, so it's worth writing your PMM skills in plain, portable language that a team on another assistant could reuse."
+    }
+  ],
+  "try_this": {
+    "title": "Turn this year's best AI chats into five reusable workflows",
+    "url": "https://www.theneurondaily.com/p/your-first-job-might-be-managing-ai",
+    "how": "Give your assistant 10 to 15 productive conversations with sensitive details removed. Ask it to find five recurring tasks, draft a reusable prompt with examples and a defined output for each, and flag any preferences that conflict instead of guessing."
+  },
+  "sections": {
+    "workflows": [],
+    "governance": [
+      {
+        "title": "Microsoft read attackers' AI agent logs and found the agents making things up",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+        "source": "The Rundown AI",
+        "also_in": [],
+        "summary": "One operation aimed at 25 financial institution hostnames ran for just under five days on about $30 of model usage. The logs also show agents inventing results, and one coordinator told to keep updates to a minimum worked for long stretches without reporting back.",
+        "why": "The same failures can show up in ordinary workflows, so ask agents for evidence with each result and set regular check-ins on long runs."
+      },
+      {
+        "title": "Survey: 47% of IT and security professionals report an AI agent security incident in the past year",
+        "url": "https://zenity.io/resources/ebooks/guide-to-securing-coding-agents",
+        "source": "TLDR (sponsored)",
+        "also_in": [],
+        "summary": "Zenity, which sells agent security, cites the figure from a CSA survey. Its argument is that an attack can use a real identity, an approved tool and a permitted action, and still have the wrong intent.",
+        "why": "Expect Security to ask about this when you request new connectors. Check the original survey before you quote the number."
+      }
+    ],
+    "competitive": [
+      {
+        "title": "Otter's Live Assist suggests replies when a prospect names a competitor",
+        "url": "https://otter.ai/blog/otter-ai-introduces-live-assist-the-first-live-coaching-agent-for-every-call",
+        "source": "The Neuron",
+        "also_in": [],
+        "summary": "The tool can privately suggest a response to the rep while the call is still going.",
+        "why": "Battlecards may increasingly be read by an assistant mid-call, which favors short, sourced answers over long pages."
+      }
+    ],
+    "measurement": [
+      {
+        "title": "Test an AI sales agent on 10% of leads first",
+        "url": "https://www.pyto.com/success-stories/sumup",
+        "source": "The AI Report",
+        "also_in": [],
+        "summary": "The AI Report says SumUp nearly doubled lead conversion with an AI agent that calls inbound leads. Its advice is to start with 10% of leads, compare their conversion with the rest, then expand one market at a time. The linked breakdown is a customer success story, so treat the result as a vendor claim.",
+        "why": "A small test group beside business as usual gives you stronger ROI evidence than self-reported time saved."
+      }
+    ],
+    "enablement": [
+      {
+        "title": "Train people to challenge AI's work by planting mistakes in it",
+        "url": "https://amerongen.me/leadership/management/training-junior-developers-with-ai/",
+        "source": "The Neuron",
+        "also_in": [],
+        "summary": "Building on Robbrecht van Amerongen's approach to training junior developers, The Neuron suggests letting AI do the first version, then having the learner question its assumptions and explain the result to a senior colleague. You can add deliberate errors and see which ones they catch.",
+        "why": "It would make a good training exercise: hand marketers an AI-drafted battlecard with a few planted errors and see what they find."
+      }
+    ],
+    "landscape": [
+      {
+        "title": "Satya Nadella says every AI agent needs an emergency brake",
+        "url": "https://x.com/satyanadella/status/2137211713187713495",
+        "source": "The Rundown AI",
+        "also_in": ["TLDR"],
+        "summary": "In a year-end essay, Microsoft's CEO questions whether AI will leave people better off and says bigger models alone won't build better societies. TLDR's summary adds that he wants progress measured by outcomes and authority kept with people.",
+        "why": "It's a useful quote for Camunda's story about keeping people in control of agent-run processes."
+      }
+    ]
+  }
+}

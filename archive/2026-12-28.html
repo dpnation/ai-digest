@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily AI Digest — December 28, 2026</title>
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* dpnation brand: Ink #0D0D0D, Canvas #F7F6F3, Mist #EBEBEB, Smoke #7A7A7A, Spark #FF8C69 */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+           background: #F7F6F3; color: #0D0D0D; line-height: 1.6; }
+    a { color: inherit; }
+
+    header { background: #0D0D0D; color: #FFFFFF; padding: 2.25rem 2rem 1.75rem; border-bottom: 3px solid #FF8C69; }
+    .header-inner { max-width: 1100px; margin: 0 auto; }
+    .header-eyebrow { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.72rem; font-weight: 500;
+                       letter-spacing: 0.14em; text-transform: lowercase; color: #FF8C69; margin-bottom: 0.5rem; }
+    header h1 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 2rem; font-weight: 800;
+                 letter-spacing: -0.01em; margin-bottom: 0.3rem; }
+    .header-date { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.8rem; color: #EBEBEB; }
+
+    main { max-width: 1100px; margin: 2.25rem auto; padding: 0 1.5rem; }
+    .slow { font-size: 0.9rem; color: #7A7A7A; margin-bottom: 1.5rem; }
+
+    .topic-section { margin-bottom: 2.75rem; }
+    .topic-heading { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.05rem; font-weight: 700;
+                      border-bottom: 1px solid #EBEBEB; padding-bottom: 0.5rem; margin-bottom: 1.1rem; }
+
+    /* Top stories */
+    .top-list { display: flex; flex-direction: column; gap: 1rem; }
+    .top-card { background: #FFFFFF; border: 1px solid #EBEBEB; border-left: 4px solid #FF8C69; border-radius: 8px;
+                 padding: 1.25rem 1.4rem; display: flex; gap: 1.2rem; }
+    .top-num { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 1.4rem; font-weight: 500;
+                color: #FF8C69; line-height: 1.2; }
+    .top-body { display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+    .top-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+    .top-title a, .card-title a, .try h3 a { text-decoration: none; }
+    .top-title a:hover, .card-title a:hover, .try h3 a:hover { color: #FF8C69; }
+    .what { font-size: 0.92rem; }
+    .why { font-size: 0.88rem; color: #3A3A3A; background: #F7F6F3; border-radius: 6px; padding: 0.55rem 0.75rem; }
+    .why-label, .try-label { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.66rem; letter-spacing: 0.08em;
+                  text-transform: lowercase; color: #FF8C69; display: block; margin-bottom: 0.1rem; }
+
+    /* Try this */
+    .try { background: #0D0D0D; color: #FFFFFF; border-radius: 8px; padding: 1.2rem 1.4rem; margin-bottom: 2.75rem; }
+    .try h3 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.02rem; margin-bottom: 0.3rem; }
+    .try p { font-size: 0.9rem; color: #EBEBEB; }
+
+    /* Cards */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+    .card { background: #FFFFFF; border-radius: 8px; padding: 1.15rem 1.3rem 1rem; border: 1px solid #EBEBEB;
+             display: flex; flex-direction: column; gap: 0.45rem;
+             transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease; }
+    .card:hover { box-shadow: 0 6px 18px rgba(13,13,13,0.08); border-color: #FF8C69; transform: translateY(-1px); }
+    .card-source { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.68rem; font-weight: 500;
+                    letter-spacing: 0.08em; text-transform: lowercase; color: #7A7A7A; }
+    .also { color: #A0A0A0; }
+    .card-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 0.97rem; font-weight: 700; line-height: 1.4; }
+    .card-summary { font-size: 0.85rem; color: #4A4A4A; line-height: 1.55; }
+    .card-why { font-size: 0.82rem; color: #7A7A7A; line-height: 1.5; flex: 1; border-left: 2px solid #FF8C69; padding-left: 0.6rem; }
+    .read-more { font-size: 0.8rem; font-weight: 600; color: #0D0D0D; text-decoration: none;
+                  border-bottom: 2px solid #FF8C69; align-self: flex-start; margin-top: auto; }
+    .read-more:hover { color: #FF8C69; }
+
+    footer { text-align: center; padding: 2rem 1rem; font-family: "JetBrains Mono", ui-monospace, monospace;
+              font-size: 0.75rem; color: #7A7A7A; border-top: 1px solid #EBEBEB; margin-top: 1rem; }
+    footer a { color: #0D0D0D; text-decoration: none; border-bottom: 1px solid #FF8C69; }
+    .archive { margin-top: 0.6rem; }
+
+    @media (max-width: 600px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.5rem; }
+      .top-card { flex-direction: column; gap: 0.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
+      <h1><a href="../index.html" style="text-decoration:none">Daily AI Digest</a></h1>
+      <div class="header-date">Monday, December 28, 2026 · 9 stories · 26 newsletters read</div>
+    </div>
+  </header>
+
+  <main>
+    <p class="slow">Quiet holiday Monday: many newsletters ran year-in-review issues, so this is a short list. Except for Microsoft&#x27;s security research, summaries are based on the newsletters&#x27; accounts, not the original sources.</p>
+      <section class="topic-section">
+        <h2 class="topic-heading">🔝 Top stories</h2>
+        <div class="top-list">
+        <article class="top-card">
+          <div class="top-num">01</div>
+          <div class="top-body">
+            <div class="card-source">Nate&#x27;s Newsletter</div>
+            <h3 class="top-title"><a href="https://natesnewsletter.substack.com/p/protect-family-business-ai-scams" target="_blank" rel="noopener">Two safe automations can add up to one unsafe process</a></h3>
+            <p class="what">Nate describes a hypothetical invoice agent that can only open a ticket, and a second automation, built by another team, that acts on any complete ticket. Together they can change a supplier&#x27;s bank details with nobody deciding to. He would speed up routine invoices and deliberately slow down the few requests that change where money goes.</p>
+            <p class="why"><span class="why-label">why it matters</span>It&#x27;s a clear example for Camunda&#x27;s market story: the risk sits in the handoffs, so someone has to see and control the whole process.</p>
+            <a href="https://natesnewsletter.substack.com/p/protect-family-business-ai-scams" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">02</div>
+          <div class="top-body">
+            <div class="card-source">The Neuron</div>
+            <h3 class="top-title"><a href="https://www.axios.com/2026/12/27/proactive-ai-agents-prompts" target="_blank" rel="noopener">Microsoft&#x27;s Copilot chief expects assistants to act before you ask</a></h3>
+            <p class="what">Jacob Andreou predicts 2026 will be the last year AI was only useful when someone wrote to it. Copilot Today, now in private preview, finds missed follow-ups across email, meetings and Teams and drafts the replies. The Neuron also cites University of Washington research where AI joined group chats before people wanted it nearly half the time.</p>
+            <p class="why"><span class="why-label">why it matters</span>Before you build a workflow that starts itself, write down what triggers it, who it can interrupt and what it can do without asking.</p>
+            <a href="https://www.axios.com/2026/12/27/proactive-ai-agents-prompts" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">03</div>
+          <div class="top-body">
+            <div class="card-source">The Neuron</div>
+            <h3 class="top-title"><a href="https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/" target="_blank" rel="noopener">Google is replacing Gemini Gems with Skills</a></h3>
+            <p class="what">Skills are saved instructions that Gemini applies when they&#x27;re relevant, and you can use several in one conversation. You create them under Customize, then Skills. The Wired headline says they&#x27;re free for everyone.</p>
+            <p class="why"><span class="why-label">why it matters</span>Claude uses the same idea, so it&#x27;s worth writing your PMM skills in plain, portable language that a team on another assistant could reuse.</p>
+            <a href="https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="try">
+        <div class="try-label">🛠️ try this</div>
+        <h3><a href="https://www.theneurondaily.com/p/your-first-job-might-be-managing-ai" target="_blank" rel="noopener">Turn this year&#x27;s best AI chats into five reusable workflows</a></h3>
+        <p>Give your assistant 10 to 15 productive conversations with sensitive details removed. Ask it to find five recurring tasks, draft a reusable prompt with examples and a defined output for each, and flag any preferences that conflict instead of guessing.</p>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🛡️ AI Guardrails &amp; Governance</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Rundown AI</div>
+            <h3 class="card-title"><a href="https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/" target="_blank" rel="noopener">Microsoft read attackers&#x27; AI agent logs and found the agents making things up</a></h3>
+            <p class="card-summary">One operation aimed at 25 financial institution hostnames ran for just under five days on about $30 of model usage. The logs also show agents inventing results, and one coordinator told to keep updates to a minimum worked for long stretches without reporting back.</p>
+            <p class="card-why">The same failures can show up in ordinary workflows, so ask agents for evidence with each result and set regular check-ins on long runs.</p>
+            <a href="https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">TLDR (sponsored)</div>
+            <h3 class="card-title"><a href="https://zenity.io/resources/ebooks/guide-to-securing-coding-agents" target="_blank" rel="noopener">Survey: 47% of IT and security professionals report an AI agent security incident in the past year</a></h3>
+            <p class="card-summary">Zenity, which sells agent security, cites the figure from a CSA survey. Its argument is that an attack can use a real identity, an approved tool and a permitted action, and still have the wrong intent.</p>
+            <p class="card-why">Expect Security to ask about this when you request new connectors. Check the original survey before you quote the number.</p>
+            <a href="https://zenity.io/resources/ebooks/guide-to-securing-coding-agents" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🎯 Competitive Intel &amp; Orchestration Market</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Neuron</div>
+            <h3 class="card-title"><a href="https://otter.ai/blog/otter-ai-introduces-live-assist-the-first-live-coaching-agent-for-every-call" target="_blank" rel="noopener">Otter&#x27;s Live Assist suggests replies when a prospect names a competitor</a></h3>
+            <p class="card-summary">The tool can privately suggest a response to the rep while the call is still going.</p>
+            <p class="card-why">Battlecards may increasingly be read by an assistant mid-call, which favors short, sourced answers over long pages.</p>
+            <a href="https://otter.ai/blog/otter-ai-introduces-live-assist-the-first-live-coaching-agent-for-every-call" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">📊 Measuring AI Impact</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The AI Report</div>
+            <h3 class="card-title"><a href="https://www.pyto.com/success-stories/sumup" target="_blank" rel="noopener">Test an AI sales agent on 10% of leads first</a></h3>
+            <p class="card-summary">The AI Report says SumUp nearly doubled lead conversion with an AI agent that calls inbound leads. Its advice is to start with 10% of leads, compare their conversion with the rest, then expand one market at a time. The linked breakdown is a customer success story, so treat the result as a vendor claim.</p>
+            <p class="card-why">A small test group beside business as usual gives you stronger ROI evidence than self-reported time saved.</p>
+            <a href="https://www.pyto.com/success-stories/sumup" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🚀 Enablement &amp; Adoption</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Neuron</div>
+            <h3 class="card-title"><a href="https://amerongen.me/leadership/management/training-junior-developers-with-ai/" target="_blank" rel="noopener">Train people to challenge AI&#x27;s work by planting mistakes in it</a></h3>
+            <p class="card-summary">Building on Robbrecht van Amerongen&#x27;s approach to training junior developers, The Neuron suggests letting AI do the first version, then having the learner question its assumptions and explain the result to a senior colleague. You can add deliberate errors and see which ones they catch.</p>
+            <p class="card-why">It would make a good training exercise: hand marketers an AI-drafted battlecard with a few planted errors and see what they find.</p>
+            <a href="https://amerongen.me/leadership/management/training-junior-developers-with-ai/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🌐 Frontier Labs &amp; AI Landscape</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Rundown AI <span class="also">· also in TLDR</span></div>
+            <h3 class="card-title"><a href="https://x.com/satyanadella/status/2137211713187713495" target="_blank" rel="noopener">Satya Nadella says every AI agent needs an emergency brake</a></h3>
+            <p class="card-summary">In a year-end essay, Microsoft&#x27;s CEO questions whether AI will leave people better off and says bigger models alone won&#x27;t build better societies. TLDR&#x27;s summary adds that he wants progress measured by outcomes and authority kept with people.</p>
+            <p class="card-why">It&#x27;s a useful quote for Camunda&#x27;s story about keeping people in control of agent-run processes.</p>
+            <a href="https://x.com/satyanadella/status/2137211713187713495" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+  </main>
+
+  <footer>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 28, 2026
+    <div class="archive">past days: <a href="../archive/2026-12-27.html">2026-12-27</a> · <a href="../archive/2026-12-26.html">2026-12-26</a> · <a href="../archive/2026-12-25.html">2026-12-25</a> · <a href="../archive/2026-12-24.html">2026-12-24</a> · <a href="../archive/2026-12-23.html">2026-12-23</a> · <a href="../archive/2026-12-22.html">2026-12-22</a> · <a href="../archive/2026-12-21.html">2026-12-21</a> · <a href="../archive/index.html">all briefings →</a></div>
+  </footer>
+</body>
+</html>
