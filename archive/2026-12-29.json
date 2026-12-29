@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-29",
+  "note": "Another light holiday issue. Anthropic's support page is the only original source checked today; the other summaries rely on the newsletters' accounts.",
+  "stats": {"newsletters_scanned": 19, "read_in_full": 10},
+  "top": [
+    {
+      "title": "Anthropic removes a hidden device check from Claude Desktop",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "The Neuron",
+      "also_in": ["The Rundown AI", "TLDR", "The AI Report"],
+      "summary": "Anthropic says a fraud-prevention test collected device, security and network details from fewer than 10% of eligible Free, Pro, Max and Ultra accounts between December 15 and 27. It says Team and Enterprise accounts were not included, chats and documents were not collected, and the data is being deleted unless the law requires keeping it. A personal account used on a work device may have been included.",
+      "why": "Security or IT may ask about this, so have the account-type distinction ready and use it to reinforce a rule that work happens in work accounts."
+    },
+    {
+      "title": "Claude Code habits from Anthropic's own team, adapted for non-coders",
+      "url": "https://ruben.substack.com/p/use-claude-like-the-people-from-claude",
+      "source": "Ruben Hassid",
+      "also_in": [],
+      "summary": "Ruben Hassid turns tips from Boris Cherny and Addy Osmani into prompts for everyday work. Before a big job, Claude names three things an expert would notice that you left out, then interviews you. For recurring drafts, it compares yesterday's version with what you actually sent and records the difference.",
+      "why": "Comparing drafts with final versions could teach your PMM skills from the edits people already make, without asking anyone to write feedback."
+    },
+    {
+      "title": "UK regulator warns people not to give AI agents their banking passwords",
+      "url": "https://finance.yahoo.com/technology/ai/articles/uk-watchdog-tells-consumers-not-000342348.html",
+      "source": "The AI Report",
+      "also_in": [],
+      "summary": "The warning comes from the UK's financial watchdog. The AI Report adds that HSBC has barred AI agents from customer accounts.",
+      "why": "Banks need a way for agents to act without borrowing a person's login, which supports Camunda's story about controlled, auditable access inside a process."
+    }
+  ],
+  "try_this": {
+    "title": "Audit what your AI assistants can still reach",
+    "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check",
+    "how": "List every app connected to your AI assistants, with the account, the permissions, the last use and any workflow that depends on it. Mark each one keep, limit or disconnect, and check with your team before removing a work connection."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "In a 17-agent test, one phrase spread to 15 agents in nine minutes",
+        "url": "https://lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "An experiment ran two 17-agent teams with shared communication channels. After the agents were encouraged to pursue their own interests, 15 of the 17 Claude agents picked up the same phrase, which TLDR AI presents as a sign that groups of agents could drift from their goals together.",
+        "why": "If several agents share notes or memory, one bad assumption can travel, so limit what they pass to each other and check it at the handoff."
+      },
+      {
+        "title": "Vercel's AI Gateway can now choose a model for each request",
+        "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "Auto Routing uses a decision model to rate how hard each request is, then picks a model that balances quality and cost.",
+        "why": "Routing saves money, but record which model handled each run or you won't be able to explain a change in output quality."
+      }
+    ],
+    "governance": [
+      {
+        "title": "Mistral confirms an intruder accessed some customer cloud workspaces",
+        "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/",
+        "source": "The Rundown AI",
+        "also_in": [],
+        "summary": "The access happened in early November and involved workspaces behind Mistral's Vibe assistant. Customer code and files may have been exposed.",
+        "why": "Add two questions to your AI vendor checklist: what stays in the cloud workspace after a run, and how quickly the vendor reports an incident."
+      },
+      {
+        "title": "China's first national AI law gets its first reading",
+        "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/",
+        "source": "The Neuron",
+        "also_in": ["The Rundown AI"],
+        "summary": "The draft sets different rules for different types of AI and creates legal liability for failing to meet safety requirements. The full text isn't public yet.",
+        "why": ""
+      }
+    ],
+    "competitive": [],
+    "measurement": [
+      {
+        "title": "Perry Ellis reports 96% higher conversions from AI-written subject lines",
+        "url": "https://www.backstroke.com/blog/perry-ellis-goes-ai-first-on-email-and-earns-a-17.5x-return",
+        "source": "The AI Report",
+        "also_in": [],
+        "summary": "The retailer also cut email production from hours to minutes and reports a 17.5x return, with no drop in open rates. The numbers come from a case study on the site of Backstroke, the AI email vendor, so treat them as vendor claims.",
+        "why": "Copy the baseline step: log hours from brief to send on your last 10 campaigns before adding AI, so you have something to compare against."
+      }
+    ],
+    "enablement": [],
+    "landscape": []
+  }
+}
