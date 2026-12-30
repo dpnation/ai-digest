@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily AI Digest — December 30, 2026</title>
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* dpnation brand: Ink #0D0D0D, Canvas #F7F6F3, Mist #EBEBEB, Smoke #7A7A7A, Spark #FF8C69 */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+           background: #F7F6F3; color: #0D0D0D; line-height: 1.6; }
+    a { color: inherit; }
+
+    header { background: #0D0D0D; color: #FFFFFF; padding: 2.25rem 2rem 1.75rem; border-bottom: 3px solid #FF8C69; }
+    .header-inner { max-width: 1100px; margin: 0 auto; }
+    .header-eyebrow { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.72rem; font-weight: 500;
+                       letter-spacing: 0.14em; text-transform: lowercase; color: #FF8C69; margin-bottom: 0.5rem; }
+    header h1 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 2rem; font-weight: 800;
+                 letter-spacing: -0.01em; margin-bottom: 0.3rem; }
+    .header-date { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.8rem; color: #EBEBEB; }
+
+    main { max-width: 1100px; margin: 2.25rem auto; padding: 0 1.5rem; }
+    .slow { font-size: 0.9rem; color: #7A7A7A; margin-bottom: 1.5rem; }
+
+    .topic-section { margin-bottom: 2.75rem; }
+    .topic-heading { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.05rem; font-weight: 700;
+                      border-bottom: 1px solid #EBEBEB; padding-bottom: 0.5rem; margin-bottom: 1.1rem; }
+
+    /* Top stories */
+    .top-list { display: flex; flex-direction: column; gap: 1rem; }
+    .top-card { background: #FFFFFF; border: 1px solid #EBEBEB; border-left: 4px solid #FF8C69; border-radius: 8px;
+                 padding: 1.25rem 1.4rem; display: flex; gap: 1.2rem; }
+    .top-num { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 1.4rem; font-weight: 500;
+                color: #FF8C69; line-height: 1.2; }
+    .top-body { display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+    .top-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+    .top-title a, .card-title a, .try h3 a { text-decoration: none; }
+    .top-title a:hover, .card-title a:hover, .try h3 a:hover { color: #FF8C69; }
+    .what { font-size: 0.92rem; }
+    .why { font-size: 0.88rem; color: #3A3A3A; background: #F7F6F3; border-radius: 6px; padding: 0.55rem 0.75rem; }
+    .why-label, .try-label { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.66rem; letter-spacing: 0.08em;
+                  text-transform: lowercase; color: #FF8C69; display: block; margin-bottom: 0.1rem; }
+
+    /* Try this */
+    .try { background: #0D0D0D; color: #FFFFFF; border-radius: 8px; padding: 1.2rem 1.4rem; margin-bottom: 2.75rem; }
+    .try h3 { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 1.02rem; margin-bottom: 0.3rem; }
+    .try p { font-size: 0.9rem; color: #EBEBEB; }
+
+    /* Cards */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+    .card { background: #FFFFFF; border-radius: 8px; padding: 1.15rem 1.3rem 1rem; border: 1px solid #EBEBEB;
+             display: flex; flex-direction: column; gap: 0.45rem;
+             transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease; }
+    .card:hover { box-shadow: 0 6px 18px rgba(13,13,13,0.08); border-color: #FF8C69; transform: translateY(-1px); }
+    .card-source { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.68rem; font-weight: 500;
+                    letter-spacing: 0.08em; text-transform: lowercase; color: #7A7A7A; }
+    .also { color: #A0A0A0; }
+    .card-title { font-family: "Plus Jakarta Sans", "Inter", sans-serif; font-size: 0.97rem; font-weight: 700; line-height: 1.4; }
+    .card-summary { font-size: 0.85rem; color: #4A4A4A; line-height: 1.55; }
+    .card-why { font-size: 0.82rem; color: #7A7A7A; line-height: 1.5; flex: 1; border-left: 2px solid #FF8C69; padding-left: 0.6rem; }
+    .read-more { font-size: 0.8rem; font-weight: 600; color: #0D0D0D; text-decoration: none;
+                  border-bottom: 2px solid #FF8C69; align-self: flex-start; margin-top: auto; }
+    .read-more:hover { color: #FF8C69; }
+
+    footer { text-align: center; padding: 2rem 1rem; font-family: "JetBrains Mono", ui-monospace, monospace;
+              font-size: 0.75rem; color: #7A7A7A; border-top: 1px solid #EBEBEB; margin-top: 1rem; }
+    footer a { color: #0D0D0D; text-decoration: none; border-bottom: 1px solid #FF8C69; }
+    .archive { margin-top: 0.6rem; }
+
+    @media (max-width: 600px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.5rem; }
+      .top-card { flex-direction: column; gap: 0.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-eyebrow">dpnation · ai for pmm workflows</div>
+      <h1><a href="../index.html" style="text-decoration:none">Daily AI Digest</a></h1>
+      <div class="header-date">Wednesday, December 30, 2026 · 10 stories · 20 newsletters read</div>
+    </div>
+  </header>
+
+  <main>
+    <p class="slow">Another light holiday issue. Anthropic&#x27;s support page is the only original source checked today; the other summaries rely on the newsletters&#x27; accounts.</p>
+      <section class="topic-section">
+        <h2 class="topic-heading">🔝 Top stories</h2>
+        <div class="top-list">
+        <article class="top-card">
+          <div class="top-num">01</div>
+          <div class="top-body">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="top-title"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview" target="_blank" rel="noopener">AWS previews managed agents that run OpenAI&#x27;s Codex on Bedrock</a></h3>
+            <p class="what">Amazon Bedrock runs the model and saves each session. Customers keep control of the tools the agent uses, the infrastructure and the permissions.</p>
+            <p class="why"><span class="why-label">why it matters</span>Cloud providers are taking over the running of individual agents, so Camunda&#x27;s story can focus on what sits above them: coordinating agents, people and systems across a whole process.</p>
+            <a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">02</div>
+          <div class="top-body">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="top-title"><a href="https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled" target="_blank" rel="noopener">Claude Opus 5.6 tops a benchmark, but users report rules they didn&#x27;t ask for</a></h3>
+            <p class="what">A long review by Zvi Mowshowitz says the model ranks first on Artificial Analysis but costs more per task than rivals. Some users say it adds rules nobody requested and has changed data without telling them.</p>
+            <p class="why"><span class="why-label">why it matters</span>Before you move a production workflow to a new model, rerun a few past jobs and compare the numbers, names and quotes in the output with the source.</p>
+            <a href="https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        <article class="top-card">
+          <div class="top-num">03</div>
+          <div class="top-body">
+            <div class="card-source">The Neuron <span class="also">also in The Rundown AI, TLDR, The AI Report</span></div>
+            <h3 class="top-title"><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener">Google says an attacker stole code for two Gemini 4 models</a></h3>
+            <p class="what">The attacker got into a cloud testing environment through a flaw involving an employee credential. Google reports no evidence that user or customer data was accessed, but hasn&#x27;t said whether the trained models themselves were copied.</p>
+            <p class="why"><span class="why-label">why it matters</span>Test environments need the same access rules as production, including the ones where you try out new marketing agents and connectors.</p>
+            <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="try">
+        <div class="try-label">🛠️ try this</div>
+        <h3><a href="https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas" target="_blank" rel="noopener">Make AI quote the source for every claim</a></h3>
+        <p>Give your assistant a finished battlecard or report and ask for a source link, date and short exact quote for each claim, marked supported, partly supported, contradicted or unverified. Have it flag any estimate or allegation written as fact, then open the links yourself.</p>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🧩 Workflows, Skills &amp; Agents</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">TLDR AI</div>
+            <h3 class="card-title"><a href="https://supermemory.ai/learner-1/" target="_blank" rel="noopener">Learner-1 is a separate model that only keeps an agent&#x27;s memory tidy</a></h3>
+            <p class="card-summary">It merges an agent&#x27;s notes, corrects wrong ones and removes stale ones, so the more expensive model doing the work doesn&#x27;t have to. The performance claims come from Supermemory, the company behind it.</p>
+            <p class="card-why">You can borrow the pattern without the product: schedule a separate cleanup pass on the context files your PMM skills rely on, and review the changes before they go live.</p>
+            <a href="https://supermemory.ai/learner-1/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🛡️ AI Guardrails &amp; Governance</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">The Neuron <span class="also">· also in The Rundown AI</span></div>
+            <h3 class="card-title"><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener">Follow-up: Claude&#x27;s mobile apps had a similar device check</a></h3>
+            <p class="card-summary">Anthropic now says its iOS and Android apps included code for a test like the one it removed from Claude Desktop. The mobile test is off, the data is being deleted, and the code will come out in future updates. Team and Enterprise plans were not part of the test.</p>
+            <p class="card-why">If you shared yesterday&#x27;s news with Security or IT, add the phone apps, since personal accounts on work devices may have been included.</p>
+            <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">The AI Report</div>
+            <h3 class="card-title"><a href="https://gothamist.com/news/ny-law-aimed-at-closing-regulatory-void-in-ai-takes-effect-jan-1" target="_blank" rel="noopener">New York&#x27;s AI safety law takes effect January 1</a></h3>
+            <p class="card-summary">The RAISE Act requires AI labs to report serious safety incidents within 72 hours or face fines of up to $3 million.</p>
+            <p class="card-why">The duty falls on the labs, but 72 hours is a useful benchmark when you ask AI vendors how quickly they&#x27;d tell you about an incident.</p>
+            <a href="https://gothamist.com/news/ny-law-aimed-at-closing-regulatory-void-in-ai-takes-effect-jan-1" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">The Neuron <span class="also">· also in The AI Report, The Rundown AI</span></div>
+            <h3 class="card-title"><a href="https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915" target="_blank" rel="noopener">Five AI and tech CEOs will testify before Congress on February 9</a></h3>
+            <p class="card-summary">The heads of Anthropic, OpenAI, Meta, SpaceX and Google are due before the House Energy and Commerce Committee to discuss how Congress should regulate AI.</p>
+            
+            <a href="https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">📊 Measuring AI Impact</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">Marketing Mindset (sponsored)</div>
+            <h3 class="card-title"><a href="https://www.atlassian.com/software/jira/product-discovery/resources/state-of-product-2027" target="_blank" rel="noopener">Atlassian: 80% of product people ship faster with AI, but customers don&#x27;t see value sooner</a></h3>
+            <p class="card-summary">Atlassian&#x27;s State of Product 2027 report points to slow decisions and gut instinct overriding customer evidence. This is a vendor survey promoted through a paid placement.</p>
+            <p class="card-why">Pair time saved with a measure of what happened next, such as whether sales used the battlecard or how long approval took.</p>
+            <a href="https://www.atlassian.com/software/jira/product-discovery/resources/state-of-product-2027" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+          <article class="card">
+            <div class="card-source">The AI Report</div>
+            <h3 class="card-title"><a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/" target="_blank" rel="noopener">AI use is up 89% since summer while total spending is flat</a></h3>
+            <p class="card-summary">The AI Report reads this as a sign that AI is getting cheaper to use even as it gets more expensive to build.</p>
+            <p class="card-why">Track cost per finished asset as well as total spend, or falling prices could hide how much your team&#x27;s usage has grown.</p>
+            <a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+      <section class="topic-section">
+        <h2 class="topic-heading">🚀 Enablement &amp; Adoption</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-source">Marketing Monk</div>
+            <h3 class="card-title"><a href="https://www.elementsofai.com/" target="_blank" rel="noopener">A free AI basics course for people who don&#x27;t work in tech</a></h3>
+            <p class="card-summary">Elements of AI, from the University of Helsinki and MinnaLearn, explains what AI can and can&#x27;t do. The first part needs no coding, and more than 2 million people have signed up.</p>
+            <p class="card-why">It could be an optional starting point for teammates who want the basics before they learn your team&#x27;s tools.</p>
+            <a href="https://www.elementsofai.com/" target="_blank" rel="noopener" class="read-more">Read more →</a>
+          </article>
+        </div>
+      </section>
+  </main>
+
+  <footer>
+    curated daily by <a href="https://dpnation.com" target="_blank" rel="noopener">dpnation</a> · December 30, 2026
+    <div class="archive">past days: <a href="../archive/2026-12-29.html">2026-12-29</a> · <a href="../archive/2026-12-28.html">2026-12-28</a> · <a href="../archive/2026-12-27.html">2026-12-27</a> · <a href="../archive/2026-12-26.html">2026-12-26</a> · <a href="../archive/2026-12-25.html">2026-12-25</a> · <a href="../archive/2026-12-24.html">2026-12-24</a> · <a href="../archive/2026-12-23.html">2026-12-23</a> · <a href="../archive/index.html">all briefings →</a></div>
+  </footer>
+</body>
+</html>
