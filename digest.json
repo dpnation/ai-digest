@@ -1,102 +1,77 @@
 {
-  "date": "2026-12-30",
-  "note": "Another light holiday issue. Anthropic's support page is the only original source checked today; the other summaries rely on the newsletters' accounts.",
-  "stats": {"newsletters_scanned": 20, "read_in_full": 9},
+  "date": "2026-12-31",
+  "note": "A short New Year's Eve issue. Summaries rely on the newsletters' accounts; none of the linked articles were checked directly today.",
+  "stats": {"newsletters_scanned": 19, "read_in_full": 11},
   "top": [
     {
-      "title": "AWS previews managed agents that run OpenAI's Codex on Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
-      "source": "TLDR AI",
+      "title": "Before you hand AI a job, ask what it will cost to check",
+      "url": "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review",
+      "source": "The Rundown AI",
       "also_in": [],
-      "summary": "Amazon Bedrock runs the model and saves each session. Customers keep control of the tools the agent uses, the infrastructure and the permissions.",
-      "why": "Cloud providers are taking over the running of individual agents, so Camunda's story can focus on what sits above them: coordinating agents, people and systems across a whole process."
+      "summary": "Educator Nate Grahek points out that AI can finish work faster than people can review it. If it flags 80 sales calls out of 10,000, someone still has to work out which ones it missed. He suggests testing it first on 100 calls your team has already labeled.",
+      "why": "Add review time to your intake form for new PMM workflows, so a request that creates more checking than it saves gets caught before you build it."
     },
     {
-      "title": "Claude Opus 5.6 tops a benchmark, but users report rules they didn't ask for",
-      "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
-      "source": "TLDR AI",
-      "also_in": [],
-      "summary": "A long review by Zvi Mowshowitz says the model ranks first on Artificial Analysis but costs more per task than rivals. Some users say it adds rules nobody requested and has changed data without telling them.",
-      "why": "Before you move a production workflow to a new model, rerun a few past jobs and compare the numbers, names and quotes in the output with the source."
-    },
-    {
-      "title": "Google says an attacker stole code for two Gemini 4 models",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title": "SpaceX reportedly used Claude's answers to train Grok, then lost access for a time",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "source": "The Neuron",
-      "also_in": ["The Rundown AI", "TLDR", "The AI Report"],
-      "summary": "The attacker got into a cloud testing environment through a flaw involving an employee credential. Google reports no evidence that user or customer data was accessed, but hasn't said whether the trained models themselves were copied.",
-      "why": "Test environments need the same access rules as production, including the ones where you try out new marketing agents and connectors."
+      "also_in": ["TLDR", "The Rundown AI"],
+      "summary": "The New York Times reports that engineers collected Claude's coding examples for more than a year, and that staff at SpaceX and Tesla lost access after Anthropic complained. Elon Musk says he cut the access himself, restored it within days, and that the amount of data was microscopic.",
+      "why": "A dispute over terms can take a tool away from a whole company, so note what each AI vendor lets you do with its output and keep a fallback for your most important workflows."
+    },
+    {
+      "title": "DeepL's CEO says the technology alone no longer sets AI vendors apart",
+      "url": "https://www.thedeepview.com/articles/deepl-tests-the-staying-power-of-specialized-ai",
+      "source": "The Deep View",
+      "also_in": ["AI For Work"],
+      "summary": "Jarek Kutylowski says companies struggle to deploy AI across the organization and to work out the return. DeepL plans to focus more on helping customers build its product into their own workflows.",
+      "why": "This is one vendor's view, but it supports Camunda's market story: the hard part is fitting AI into the process around it."
     }
   ],
   "try_this": {
-    "title": "Make AI quote the source for every claim",
-    "url": "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas",
-    "how": "Give your assistant a finished battlecard or report and ask for a source link, date and short exact quote for each claim, marked supported, partly supported, contradicted or unverified. Have it flag any estimate or allegation written as fact, then open the links yourself."
+    "title": "Build a small answer key for one AI workflow",
+    "url": "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review",
+    "how": "Take 25 call notes your team has already reviewed and record whether each one mentions a competitor, including a few where the mention is indirect. Run your prompt without showing it the answers, count the misses and false alarms, then change one sentence and run it again."
   },
   "sections": {
     "workflows": [
       {
-        "title": "Learner-1 is a separate model that only keeps an agent's memory tidy",
-        "url": "https://supermemory.ai/learner-1/",
-        "source": "TLDR AI",
+        "title": "An agent that checks the docs and speaks up only when something is wrong",
+        "url": "https://resources.coder.com/webinar-how-to-build/build-autonomous-ai-agent-workflows",
+        "source": "The Deep View (sponsored)",
+        "also_in": ["AI For Work (sponsored)"],
+        "summary": "At Coder, each code change triggers an agent that searches the documentation and comments only if something is missing or incorrect. The company explains the setup in an on-demand webinar that comes with a launch checklist.",
+        "why": "The same pattern could work for messaging: when a product page changes, an agent checks the related battlecards and flags only the ones that no longer match."
+      },
+      {
+        "title": "Varonis got more AI citations from deleting old content than from publishing new",
+        "url": "",
+        "source": "Exit Five",
         "also_in": [],
-        "summary": "It merges an agent's notes, corrects wrong ones and removes stale ones, so the more expensive model doing the work doesn't have to. The performance claims come from Supermemory, the company behind it.",
-        "why": "You can borrow the pattern without the product: schedule a separate cleanup pass on the context files your PMM skills rely on, and review the changes before they go live."
+        "summary": "Rob Sobers of Varonis shared this in a roundup of the year's marketing lessons. The same list cites Muck Rack's finding that pages a company owns make up only 16% of what AI cites. The newsletter doesn't explain how either result was measured.",
+        "why": "A recurring workflow that finds outdated pages and sends them to an owner to update or remove may be worth building before another content generator."
       }
     ],
     "governance": [
       {
-        "title": "Follow-up: Claude's mobile apps had a similar device check",
-        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-        "source": "The Neuron",
-        "also_in": ["The Rundown AI"],
-        "summary": "Anthropic now says its iOS and Android apps included code for a test like the one it removed from Claude Desktop. The mobile test is off, the data is being deleted, and the code will come out in future updates. Team and Enterprise plans were not part of the test.",
-        "why": "If you shared yesterday's news with Security or IT, add the phone apps, since personal accounts on work devices may have been included."
-      },
-      {
-        "title": "New York's AI safety law takes effect January 1",
-        "url": "https://gothamist.com/news/ny-law-aimed-at-closing-regulatory-void-in-ai-takes-effect-jan-1",
-        "source": "The AI Report",
+        "title": "One developer gave coding agents their own GitHub account",
+        "url": "https://www.alexghr.me/blog/coding-agent-identity",
+        "source": "TLDR AI",
         "also_in": [],
-        "summary": "The RAISE Act requires AI labs to report serious safety incidents within 72 hours or face fines of up to $3 million.",
-        "why": "The duty falls on the labs, but 72 hours is a useful benchmark when you ask AI vendors how quickly they'd tell you about an incident."
-      },
-      {
-        "title": "Five AI and tech CEOs will testify before Congress on February 9",
-        "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
-        "source": "The Neuron",
-        "also_in": ["The AI Report", "The Rundown AI"],
-        "summary": "The heads of Anthropic, OpenAI, Meta, SpaceX and Google are due before the House Energy and Commerce Committee to discuss how Congress should regulate AI.",
-        "why": ""
+        "summary": "With a separate account and access key, teammates can see whether a person or an agent pushed a change or opened a pull request.",
+        "why": "If your skills and prompts live in a shared repo, separate identities give Security a clear record of who changed what."
       }
     ],
     "competitive": [],
-    "measurement": [
-      {
-        "title": "Atlassian: 80% of product people ship faster with AI, but customers don't see value sooner",
-        "url": "https://www.atlassian.com/software/jira/product-discovery/resources/state-of-product-2027",
-        "source": "Marketing Mindset (sponsored)",
-        "also_in": [],
-        "summary": "Atlassian's State of Product 2027 report points to slow decisions and gut instinct overriding customer evidence. This is a vendor survey promoted through a paid placement.",
-        "why": "Pair time saved with a measure of what happened next, such as whether sales used the battlecard or how long approval took."
-      },
-      {
-        "title": "AI use is up 89% since summer while total spending is flat",
-        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-        "source": "The AI Report",
-        "also_in": [],
-        "summary": "The AI Report reads this as a sign that AI is getting cheaper to use even as it gets more expensive to build.",
-        "why": "Track cost per finished asset as well as total spend, or falling prices could hide how much your team's usage has grown."
-      }
-    ],
+    "measurement": [],
     "enablement": [
       {
-        "title": "A free AI basics course for people who don't work in tech",
-        "url": "https://www.elementsofai.com/",
-        "source": "Marketing Monk",
+        "title": "Each new model resets part of what people have learned",
+        "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+        "source": "TLDR AI",
         "also_in": [],
-        "summary": "Elements of AI, from the University of Helsinki and MinnaLearn, explains what AI can and can't do. The first part needs no coding, and more than 2 million people have signed up.",
-        "why": "It could be an optional starting point for teammates who want the basics before they learn your team's tools."
+        "summary": "Drew Breunig argues that people learn AI models mainly by experimenting with them, and that frequent releases make it hard to build up experience.",
+        "why": "Teach skills that carry over, such as writing a clear brief and checking output, and share a short note on what changed when your team switches models."
       }
     ],
     "landscape": []

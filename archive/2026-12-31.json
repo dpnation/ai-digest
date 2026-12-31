@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-31",
+  "note": "A short New Year's Eve issue. Summaries rely on the newsletters' accounts; none of the linked articles were checked directly today.",
+  "stats": {"newsletters_scanned": 19, "read_in_full": 11},
+  "top": [
+    {
+      "title": "Before you hand AI a job, ask what it will cost to check",
+      "url": "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review",
+      "source": "The Rundown AI",
+      "also_in": [],
+      "summary": "Educator Nate Grahek points out that AI can finish work faster than people can review it. If it flags 80 sales calls out of 10,000, someone still has to work out which ones it missed. He suggests testing it first on 100 calls your team has already labeled.",
+      "why": "Add review time to your intake form for new PMM workflows, so a request that creates more checking than it saves gets caught before you build it."
+    },
+    {
+      "title": "SpaceX reportedly used Claude's answers to train Grok, then lost access for a time",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "The Neuron",
+      "also_in": ["TLDR", "The Rundown AI"],
+      "summary": "The New York Times reports that engineers collected Claude's coding examples for more than a year, and that staff at SpaceX and Tesla lost access after Anthropic complained. Elon Musk says he cut the access himself, restored it within days, and that the amount of data was microscopic.",
+      "why": "A dispute over terms can take a tool away from a whole company, so note what each AI vendor lets you do with its output and keep a fallback for your most important workflows."
+    },
+    {
+      "title": "DeepL's CEO says the technology alone no longer sets AI vendors apart",
+      "url": "https://www.thedeepview.com/articles/deepl-tests-the-staying-power-of-specialized-ai",
+      "source": "The Deep View",
+      "also_in": ["AI For Work"],
+      "summary": "Jarek Kutylowski says companies struggle to deploy AI across the organization and to work out the return. DeepL plans to focus more on helping customers build its product into their own workflows.",
+      "why": "This is one vendor's view, but it supports Camunda's market story: the hard part is fitting AI into the process around it."
+    }
+  ],
+  "try_this": {
+    "title": "Build a small answer key for one AI workflow",
+    "url": "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review",
+    "how": "Take 25 call notes your team has already reviewed and record whether each one mentions a competitor, including a few where the mention is indirect. Run your prompt without showing it the answers, count the misses and false alarms, then change one sentence and run it again."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "An agent that checks the docs and speaks up only when something is wrong",
+        "url": "https://resources.coder.com/webinar-how-to-build/build-autonomous-ai-agent-workflows",
+        "source": "The Deep View (sponsored)",
+        "also_in": ["AI For Work (sponsored)"],
+        "summary": "At Coder, each code change triggers an agent that searches the documentation and comments only if something is missing or incorrect. The company explains the setup in an on-demand webinar that comes with a launch checklist.",
+        "why": "The same pattern could work for messaging: when a product page changes, an agent checks the related battlecards and flags only the ones that no longer match."
+      },
+      {
+        "title": "Varonis got more AI citations from deleting old content than from publishing new",
+        "url": "",
+        "source": "Exit Five",
+        "also_in": [],
+        "summary": "Rob Sobers of Varonis shared this in a roundup of the year's marketing lessons. The same list cites Muck Rack's finding that pages a company owns make up only 16% of what AI cites. The newsletter doesn't explain how either result was measured.",
+        "why": "A recurring workflow that finds outdated pages and sends them to an owner to update or remove may be worth building before another content generator."
+      }
+    ],
+    "governance": [
+      {
+        "title": "One developer gave coding agents their own GitHub account",
+        "url": "https://www.alexghr.me/blog/coding-agent-identity",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "With a separate account and access key, teammates can see whether a person or an agent pushed a change or opened a pull request.",
+        "why": "If your skills and prompts live in a shared repo, separate identities give Security a clear record of who changed what."
+      }
+    ],
+    "competitive": [],
+    "measurement": [],
+    "enablement": [
+      {
+        "title": "Each new model resets part of what people have learned",
+        "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "Drew Breunig argues that people learn AI models mainly by experimenting with them, and that frequent releases make it hard to build up experience.",
+        "why": "Teach skills that carry over, such as writing a clear brief and checking output, and share a short note on what changed when your team switches models."
+      }
+    ],
+    "landscape": []
+  }
+}
