@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-02",
+  "note": "A short holiday-weekend issue. Several items come from one long Section article. Summaries rely on the newsletters' accounts, because the original articles couldn't be opened today.",
+  "stats": {
+    "newsletters_scanned": 7,
+    "read_in_full": 6
+  },
+  "top": [
+    {
+      "title": "Four things to require before a team starts using a new AI agent",
+      "url": "https://www.sectionai.com/blog/the-top-30-questions-about-ai-transformation-answered",
+      "source": "Section (The Transformation Brief)",
+      "also_in": [],
+      "summary": "Section's head of AI, Michael Domanic, asks for a named owner, a listing in a shared directory, a way to monitor usage and output quality, and a date to decide whether the agent is still worth running. He also separates permission to build from permission to deploy, with stricter checks once an agent touches sensitive data or live systems.",
+      "why": "You could use the four requirements as the intake form for every PMM workflow you put into production."
+    },
+    {
+      "title": "AI reviewers caught more errors when they worked alone first",
+      "url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness",
+      "source": "TLDR AI",
+      "also_in": [],
+      "summary": "In a developer's 240-session test, agents that reviewed files separately before comparing notes caught 96.6% of errors. Agents that talked from the start caught 94.9%, and a single agent caught 91.1%.",
+      "why": "If you use AI to check claims or battlecards, run the reviewers separately and merge their findings at the end. It's one developer's test and the gaps are small, so try it on your own content first."
+    },
+    {
+      "title": "Worry about AI costs is rising, and agents need their own forecast",
+      "url": "https://www.sectionai.com/blog/the-top-30-questions-about-ai-transformation-answered",
+      "source": "Section (The Transformation Brief)",
+      "also_in": [],
+      "summary": "Section says cost concerns came up in 32% of its conversations with executives and AI leaders, up from 18% earlier in 2026. Its advice is to run an agent on a few dozen real examples, count failed runs and retries, and multiply the cost per run by monthly volume. Then set a spending cap and an alert.",
+      "why": "A cost-per-run figure gives you a budget number for each workflow and something to set against the time it saves."
+    }
+  ],
+  "try_this": {
+    "title": "Have two AI reviewers check the same draft separately",
+    "url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness",
+    "how": "Plant five known errors in an old battlecard, then ask two separate chats to review it without seeing each other's notes. Merge the findings in a third chat and compare the result with what one reviewer caught alone."
+  },
+  "sections": {
+    "workflows": [
+      {
+        "title": "An AI app builder was due to shut down and take its hosted sites with it",
+        "url": "https://dev.to/kunalvohra/rocketnew-is-shutting-down-on-december-31-2026-how-to-export-your-app-keep-your-data-and-move-6aa",
+        "source": "Marketing Monk",
+        "also_in": [],
+        "summary": "Rocket told users in November that it would close on December 31. Sites it hosts were set to go offline too, even those on a customer's own domain, unless the owner had already moved the code and data.",
+        "why": "For each tool your workflows depend on, write down how you would export the prompts, data and code."
+      }
+    ],
+    "governance": [
+      {
+        "title": "Follow-up: Anthropic promises privacy principles and a review of its vendors",
+        "url": "https://threadreaderapp.com/thread/2138823724597948788.html",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "After the recent data-sharing problems, the company says it will publish principles for user privacy, audit its vendor relationships and data collection, and put more staff on the work.",
+        "why": "Hold any update to your Claude data-handling guidance until the principles are out, then check them against what Legal and Security need."
+      },
+      {
+        "title": "AI labs are hiring outside safety auditors under a voluntary accord",
+        "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+        "source": "TLDR AI",
+        "also_in": [],
+        "summary": "Companies including OpenAI and Anthropic have agreed to independent audits, internal assurance teams and board-level oversight. The White House accord isn't binding, and the companies still have to define what makes a model safe.",
+        "why": "Outside audits may become a standard vendor-review question, but they won't replace your own checks on how a tool handles data."
+      }
+    ],
+    "competitive": [
+      {
+        "title": "Tavus drew a public correction by overstating a benchmark",
+        "url": "https://www.neatprompts.com/p/launch-breakdown-2026-rewind",
+        "source": "Neatprompts",
+        "also_in": [],
+        "summary": "Its video-AI demo got 21.4 million views on X. But Tavus called an NVIDIA leaderboard an \"independent test\", wording NVIDIA hadn't used, and gave inconsistent figures for older systems. A community note followed.",
+        "why": "Add a source check for benchmark claims to your battlecard process, for competitors' numbers and your own."
+      }
+    ],
+    "measurement": [
+      {
+        "title": "Take AI adoption numbers off the board deck",
+        "url": "https://www.sectionai.com/blog/the-top-30-questions-about-ai-transformation-answered",
+        "source": "Section (The Transformation Brief)",
+        "also_in": [],
+        "summary": "Domanic would keep adoption on the AI team's own dashboard. Leaders should see two or three business metrics, with the number before AI and the number now. Where possible, he compares similar teams with and without the new workflow.",
+        "why": "Record a baseline before each PMM workflow launches, because you can't rebuild it later."
+      }
+    ],
+    "enablement": [
+      {
+        "title": "Ten people with real time may beat 100 volunteer AI champions",
+        "url": "https://www.sectionai.com/blog/the-top-30-questions-about-ai-transformation-answered",
+        "source": "Section (The Transformation Brief)",
+        "also_in": [],
+        "summary": "Section now recommends \"AI catalysts\": people who know the function, can build, and get paid time to do it. They are measured on whether colleagues use what they make and whether it improves the work.",
+        "why": "If you run a champions program, ask for a fixed share of a few people's time and give each one a specific problem."
+      }
+    ],
+    "landscape": []
+  }
+}
